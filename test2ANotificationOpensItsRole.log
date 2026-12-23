@@ -1,0 +1,99 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -project AITrainingJobs.xcodeproj -scheme AITrainingJobs -destination id=8840226A-4221-483F-B96E-15FE0783427E -derivedDataPath /tmp/dd "-only-testing:AITrainingJobsUITests/ScreensTests/test2ANotificationOpensItsRole" -resultBundlePath /tmp/test2ANotificationOpensItsRole.xcresult test-without-building
+
+Writing result bundle at path:
+	/tmp/test2ANotificationOpensItsRole.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:8840226A-4221-483F-B96E-15FE0783427E, OS:26.2, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:x86_64, id:8840226A-4221-483F-B96E-15FE0783427E, OS:26.2, name:iPhone 17 Pro Max }
+2026-12-23 06:08:38.867965+0000 AITrainingJobsUITests-Runner[22656:67765] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-23 06:08:40.531.
+Test Suite 'AITrainingJobsUITests.xctest' started at 2026-12-23 06:08:40.531.
+Test Suite 'ScreensTests' started at 2026-12-23 06:08:40.531.
+Test Case '-[AITrainingJobsUITests.ScreensTests test2ANotificationOpensItsRole]' started.
+    t =     0.00s Start Test at 2026-12-23 06:08:40.533
+    t =     0.10s Set Up
+    t =     0.10s Open jobs.aitraining.app
+    t =     0.10s     Launch jobs.aitraining.app
+    t =     5.03s         Setting up automation session
+    t =     7.22s         Wait for jobs.aitraining.app to idle
+    t =    12.69s Pressing Home button
+    t =    14.23s Swipe right Application 'com.apple.springboard'
+    t =    14.24s     Wait for com.apple.springboard to idle
+    t =    14.56s     Find the Application 'com.apple.springboard'
+    t =    14.71s     Check for interrupting elements affecting " " Application
+    t =    14.82s     Synthesize event
+    t =    15.37s     Wait for com.apple.springboard to idle
+    t =    16.85s Waiting 90.0s for Any (First Match) to exist
+    t =    17.92s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    17.92s         Checking existence of `Any (First Match)`
+    t =    18.21s         Capturing element debug description
+    t =    18.94s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    18.94s         Checking existence of `Any (First Match)`
+    t =    19.17s         Capturing element debug description
+    t =    19.90s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    19.90s         Checking existence of `Any (First Match)`
+    t =    20.09s         Capturing element debug description
+    t =    20.88s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    20.88s         Checking existence of `Any (First Match)`
+    t =    21.05s         Capturing element debug description
+    t =    21.92s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    21.92s         Checking existence of `Any (First Match)`
+    t =    22.12s         Capturing element debug description
+    t =    22.86s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    22.86s         Checking existence of `Any (First Match)`
+    t =    23.05s         Capturing element debug description
+    t =    23.88s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    23.88s         Checking existence of `Any (First Match)`
+    t =    24.06s         Capturing element debug description
+    t =    24.87s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    24.87s         Checking existence of `Any (First Match)`
+    t =    25.04s         Capturing element debug description
+    t =    25.87s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    25.87s         Checking existence of `Any (First Match)`
+    t =    26.05s         Capturing element debug description
+    t =    26.88s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    26.88s         Checking existence of `Any (First Match)`
+    t =    27.06s         Capturing element debug description
+    t =    27.87s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    27.87s         Checking existence of `Any (First Match)`
+    t =    28.09s         Capturing element debug description
+    t =    28.92s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    28.92s         Checking existence of `Any (First Match)`
+    t =    29.11s         Capturing element debug description
+    t =    29.94s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    29.94s         Checking existence of `Any (First Match)`
+    t =    30.12s         Capturing element debug description
+    t =    30.95s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    30.95s         Checking existence of `Any (First Match)`
+    t =    31.76s Added attachment named '8-notification'
+    t =    31.76s Tap Any (First Match)
+    t =    31.76s     Wait for com.apple.springboard to idle
+    t =    32.48s     Find the Any (First Match)
+    t =    32.57s     Check for interrupting elements affecting "NotificationShortLookView" BannerNotification
+    t =    32.74s     Synthesize event
+    t =    33.34s     Wait for com.apple.springboard to idle
+    t =    34.29s Waiting 20.0s for "apply" Button to exist
+    t =    35.33s     Checking `Expect predicate `existsNoRetry == 1` for object "apply" Button`
+    t =    35.34s         Checking existence of `"apply" Button`
+    t =    36.73s Added attachment named '9-notification-opened'
+    t =    36.74s Tear Down
+Test Case '-[AITrainingJobsUITests.ScreensTests test2ANotificationOpensItsRole]' passed (37.082 seconds).
+Test Suite 'ScreensTests' passed at 2026-12-23 06:09:17.615.
+	 Executed 1 test, with 0 failures (0 unexpected) in 37.082 (37.084) seconds
+Test Suite 'AITrainingJobsUITests.xctest' passed at 2026-12-23 06:09:17.615.
+	 Executed 1 test, with 0 failures (0 unexpected) in 37.082 (37.084) seconds
+Test Suite 'Selected tests' passed at 2026-12-23 06:09:17.616.
+	 Executed 1 test, with 0 failures (0 unexpected) in 37.082 (37.085) seconds
+2026-12-23 06:09:18.858 xcodebuild[21729:65244] [MT] IDETestOperationsObserverDebug: 49.229 elapsed -- Testing started completed.
+2026-12-23 06:09:18.858 xcodebuild[21729:65244] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-23 06:09:18.858 xcodebuild[21729:65244] [MT] IDETestOperationsObserverDebug: 49.229 sec, +49.229 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/test2ANotificationOpensItsRole.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

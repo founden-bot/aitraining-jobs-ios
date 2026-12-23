@@ -1,0 +1,53 @@
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs.xcodeproj
+== archive
+archive exit 0
+	[Key] aps-environment
+	[Value]
+		[String] production
+-rw-r--r--  1 runner  wheel  257388 Dec 23 05:57 /tmp/out/AITrainingJobs.ipa
+== simulator
+test1RolesThatFitThenAlertsThenApply exit 0
+no push address on this simulator
+{
+  "alert.lastCheck" => 2026-12-23 06:07:35 +0000
+  "alert.on" => 1
+  "alert.pushed" => 0
+  "saved.roles" => {length = 2, bytes = 0x5b5d}
+  "watch" => {length = 302, bytes = 0x7b227265 6d6f7465 4f6e6c79 223a6661 ... 726d7322 3a5b5d7d }
+  "watch.country" => "US"
+}
+2026-12-23 06:07:35.964 Df apsd[15835:b9b9] [com.apple.apsd:courier] <APSUserCourier 0x101310e40 development 0> found cached token for topic: jobs.aitraining.app, token: (null) for info <APSAppTokenInfo 0x600000c02a60>: Topic jobs.aitraining.app Identifier 73B9438E-2F82-4DED-B85C-C02270A23925 Expira
+2026-12-23 06:07:36.111 Df AITrainingJobs[19455:e69e] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103564540> (5563A95C-0F0C-49A8-9552-ACA0D045998B)
+2026-12-23 06:08:00.524 Df apsd[15835:b9b9] [com.apple.apsd:topicManager] <APSTopicManager: 0x600003004240; development; 0>: removing topic jobs.aitraining.app for connection server <APSConnectionServer: 0x101513c00; development/com.apple.aps.usernotifications.dev/SpringBoard 0>
+2026-12-23 06:08:00.558 Df apsd[15835:b9b9] [com.apple.apsd:topicManager] <APSTopicManager: 0x600003004240; development; 0>: recategorizing topic jobs.aitraining.app from enabled to none
+2026-12-23 06:08:00.564 Df apsd[15835:b9b9] [com.apple.apsd:connectionServer] <APSConnectionServer: 0x101513c00; development/com.apple.aps.usernotifications.dev/SpringBoard 0>: connection set opportuntistic topics (jobs.aitraining.app)
+2026-12-23 06:08:00.564 Df apsd[15835:b9b9] [com.apple.apsd:topicManager] <APSTopicManager: 0x600003004240; development; 0>: adding topics (jobs.aitraining.app) for connection server <APSConnectionServer: 0x101513c00; development/com.apple.aps.usernotifications.dev/SpringBoard 0>
+2026-12-23 06:08:00.564 Df apsd[15835:b9b9] [com.apple.apsd:topicManager] <APSTopicManager: 0x600003004240; development; 0>: adding topic jobs.aitraining.app ({length = 20, bytes = 0x5c1835300a85bd715e0a93c1d88d7e18c2df1341}) for connection server <APSConnectionServer: 0x101513c00; development/com.a
+2026-12-23 06:08:00.564 Df apsd[15835:b9b9] [com.apple.apsd:topicManager] <APSTopicManager: 0x600003004240; development; 0>: recategorizing topic jobs.aitraining.app from none to opportunistic
+2026-12-23 06:08:00.566 Df apsd[15835:b9b9] [com.apple.apsd:topicManager] <APSTopicManager: 0x600003004240; development; 0>: calculated change type for jobs.aitraining.app {newTopicFilter: 2, previouslyChosenTopicFilter: 0, previousServerTopicFilter: 0 change: NewlyEnabled}
+2026-12-23 06:08:00.566 Df apsd[15835:b9b9] [com.apple.apsd:topicManager] <APSTopicManager: 0x600003004240; development; 0>: completed transaction - calculated change NewlyEnabled {topics changed: (
+    "<APSTopicState: 0x6000017b6b40> connectionServer=<APSConnectionServer: 0x101513c00; development/com.apple.aps.usernotifications.dev/SpringBoard 0>, topicName=jobs.aitraining.app, topicHash={length = 20, bytes = 0x5c1835300a85bd715e0a93c1d88d7e18c2df1341}, attributes=<<APSTopicAttributes: 0x6000
+    "<APSTopicState: 0x60000172f7c0> connectionServer=<APSConnectionServer: 0x101513c00; development/com.apple.aps.usernotifications.dev/SpringBoard 0>, topicName=jobs.aitraining.app, topicHash={length = 20, bytes = 0x5c1835300a85bd715e0a93c1d88d7e18c2df1341}, attributes=<<APSTopicAttributes: 0x6000
+Notification sent to 'jobs.aitraining.app'
+Notification sent to 'jobs.aitraining.app'
+Notification sent to 'jobs.aitraining.app'
+test2ANotificationOpensItsRole exit 0
+/tmp/steps.sh: line 41: 21728 Terminated: 15          ( for i in 1 2 3 4 5 6 7 8;
+do
+    sleep 12; xcrun simctl push "$DEV" jobs.aitraining.app scripts/notification.json; sleep 2; xcrun simctl io "$DEV" screenshot "/tmp/out/push-$i.png" > /dev/null 2>&1;
+done )
+{"aps":{"alert":{"title":"4 new roles fit what you do","body":"Registered Nurse at micro1 and 3 more"},"sound":"default","thread-id":"phone-roles"},"url":"/jobs/registered-nurse-f55d0a9959a3","roles":4,"since":"2026-12-18T06:09:19Z","role":{"id":"sample","title":"Registered Nurse","platform":"micro1","pay":"$60–$70/hr","kind":"Domain Experts","location":"Remote","remote":true}}
+Notification sent to 'jobs.aitraining.app'
+Notification sent to 'jobs.aitraining.app'
+Notification sent to 'jobs.aitraining.app'
+test2bANotificationAboutSeveralOpensThem exit 0
+/tmp/steps.sh: line 30: 24485 Terminated: 15          ( for i in 1 2 3 4 5 6 7 8;
+do
+    sleep 12; xcrun simctl push "$DEV" jobs.aitraining.app /tmp/several.json;
+done )
+test3ApplyOpensTheRolePage exit 0
+still no push address
+exit 0 after 856 s

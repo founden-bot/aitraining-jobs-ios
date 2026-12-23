@@ -1,0 +1,133 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -project AITrainingJobs.xcodeproj -scheme AITrainingJobs -destination id=8840226A-4221-483F-B96E-15FE0783427E -derivedDataPath /tmp/dd "-only-testing:AITrainingJobsUITests/ScreensTests/test1RolesThatFitThenAlertsThenApply" -resultBundlePath /tmp/test1RolesThatFitThenAlertsThenApply.xcresult test-without-building
+
+Writing result bundle at path:
+	/tmp/test1RolesThatFitThenAlertsThenApply.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:8840226A-4221-483F-B96E-15FE0783427E, OS:26.2, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:x86_64, id:8840226A-4221-483F-B96E-15FE0783427E, OS:26.2, name:iPhone 17 Pro Max }
+2026-12-23 06:05:47.063068+0000 AITrainingJobsUITests-Runner[18552:55694] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-23 06:06:07.042.
+Test Suite 'AITrainingJobsUITests.xctest' started at 2026-12-23 06:06:07.043.
+Test Suite 'ScreensTests' started at 2026-12-23 06:06:07.043.
+Test Case '-[AITrainingJobsUITests.ScreensTests test1RolesThatFitThenAlertsThenApply]' started.
+    t =     0.00s Start Test at 2026-12-23 06:06:07.044
+    t =     0.98s Set Up
+    t =     0.98s Open jobs.aitraining.app
+    t =     0.98s     Launch jobs.aitraining.app
+    t =    54.76s         Setting up automation session
+    t =    56.81s         Wait for jobs.aitraining.app to idle
+    t =    59.92s Waiting 20.0s for "said" Any to exist
+    t =    60.95s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    60.96s         Checking existence of `"said" Any`
+    t =    61.62s Added attachment named '1-what-do-you-do'
+    t =    61.62s Find the "said" Any
+    t =    61.77s Tap "said" TextField
+    t =    61.77s     Wait for jobs.aitraining.app to idle
+    t =    61.77s     Find the "said" TextField
+    t =    61.91s     Check for interrupting elements affecting "said" TextField
+    t =    62.05s     Synthesize event
+    t =    62.47s     Wait for jobs.aitraining.app to idle
+    t =    67.30s Find the "said" TextField
+    t =    68.52s Find the "said" TextField
+    t =    73.10s Find the "said" TextField
+    t =    76.97s Find the "said" TextField
+    t =    80.27s Type 'ICU nurse, 8 years' into "said" TextField
+    t =    80.27s     Wait for jobs.aitraining.app to idle
+    t =    80.28s     Find the "said" TextField
+    t =    81.32s     Check for interrupting elements affecting "said" TextField
+    t =    81.49s     Synthesize event
+    t =    82.02s     Wait for jobs.aitraining.app to idle
+    t =    82.07s Tap "show" Button
+    t =    82.07s     Wait for jobs.aitraining.app to idle
+    t =    82.11s     Find the "show" Button
+    t =    83.12s     Check for interrupting elements affecting "show" Button
+    t =    83.18s     Synthesize event
+    t =    83.54s     Wait for jobs.aitraining.app to idle
+    t =    83.84s Waiting 60.0s for Cell (Element at index 3) to exist
+    t =    84.90s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 3)`
+    t =    84.91s         Checking existence of `Cell (Element at index 3)`
+    t =    86.21s Added attachment named '2-for-you-offer'
+    t =    86.22s Tap "turn-on" Button
+    t =    86.22s     Wait for jobs.aitraining.app to idle
+    t =    86.22s     Find the "turn-on" Button
+    t =    86.55s     Check for interrupting elements affecting "turn-on" Button
+    t =    86.65s     Synthesize event
+    t =    86.99s     Wait for jobs.aitraining.app to idle
+    t =    87.00s Waiting 10.0s for "Allow" Button to exist
+    t =    88.02s     Checking `Expect predicate `existsNoRetry == 1` for object "Allow" Button`
+    t =    88.02s         Checking existence of `"Allow" Button`
+    t =    88.38s Tap "Allow" Button
+    t =    88.38s     Wait for com.apple.springboard to idle
+    t =    88.38s     Find the "Allow" Button
+    t =    88.43s     Check for interrupting elements affecting "Allow" Button
+    t =    88.49s     Synthesize event
+    t =    88.95s     Wait for com.apple.springboard to idle
+    t =    93.29s Added attachment named '3-for-you'
+    t =    93.29s Tap "Alerts" Button
+    t =    93.29s     Wait for jobs.aitraining.app to idle
+    t =    93.30s     Find the "Alerts" Button
+    t =    93.42s     Check for interrupting elements affecting "bell" Button
+    t =    93.53s     Synthesize event
+    t =    94.08s     Wait for jobs.aitraining.app to idle
+    t =    97.03s Added attachment named '5-alerts'
+    t =    97.03s Tap "For you" Button
+    t =    97.03s     Wait for jobs.aitraining.app to idle
+    t =    97.04s     Find the "For you" Button
+    t =    98.67s     Check for interrupting elements affecting "person.crop.circle.badge.checkmark" Button
+    t =    98.80s     Synthesize event
+    t =    99.17s     Wait for jobs.aitraining.app to idle
+    t =   100.48s Checking existence of `Cell (First Match)`
+    t =   100.86s Tap Cell (First Match)
+    t =   100.86s     Wait for jobs.aitraining.app to idle
+    t =   100.87s     Find the Cell (First Match)
+    t =   101.18s     Check for interrupting elements affecting Cell
+    t =   101.29s     Synthesize event
+    t =   101.60s     Wait for jobs.aitraining.app to idle
+    t =   101.86s Waiting 10.0s for "apply" Button to exist
+    t =   102.92s     Checking `Expect predicate `existsNoRetry == 1` for object "apply" Button`
+    t =   102.92s         Checking existence of `"apply" Button`
+    t =   103.44s Added attachment named '4-role'
+    t =   103.44s Tap Button (Element at index 0)
+    t =   103.44s     Wait for jobs.aitraining.app to idle
+    t =   103.44s     Find the Button (Element at index 0)
+    t =   103.51s     Check for interrupting elements affecting "BackButton" Button
+    t =   103.57s     Synthesize event
+    t =   103.91s     Wait for jobs.aitraining.app to idle
+    t =   104.42s Tap "All jobs" Button
+    t =   104.42s     Wait for jobs.aitraining.app to idle
+    t =   104.42s     Find the "All jobs" Button
+    t =   104.52s     Check for interrupting elements affecting "briefcase" Button
+    t =   104.58s     Synthesize event
+    t =   104.89s     Wait for jobs.aitraining.app to idle
+    t =   105.75s Waiting 60.0s for Cell (Element at index 3) to exist
+    t =   106.82s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 3)`
+    t =   106.83s         Checking existence of `Cell (Element at index 3)`
+    t =   108.19s Added attachment named '6-all-jobs'
+    t =   108.19s Tap "About" Button
+    t =   108.19s     Wait for jobs.aitraining.app to idle
+    t =   108.20s     Find the "About" Button
+    t =   108.34s     Check for interrupting elements affecting "info.circle" Button
+    t =   108.44s     Synthesize event
+    t =   108.77s     Wait for jobs.aitraining.app to idle
+    t =   111.60s Added attachment named '7-about'
+    t =   111.60s Tear Down
+Test Case '-[AITrainingJobsUITests.ScreensTests test1RolesThatFitThenAlertsThenApply]' passed (112.111 seconds).
+Test Suite 'ScreensTests' passed at 2026-12-23 06:07:59.155.
+	 Executed 1 test, with 0 failures (0 unexpected) in 112.111 (112.112) seconds
+Test Suite 'AITrainingJobsUITests.xctest' passed at 2026-12-23 06:07:59.156.
+	 Executed 1 test, with 0 failures (0 unexpected) in 112.111 (112.113) seconds
+Test Suite 'Selected tests' passed at 2026-12-23 06:07:59.156.
+	 Executed 1 test, with 0 failures (0 unexpected) in 112.111 (112.114) seconds
+2026-12-23 06:08:01.574 xcodebuild[16322:49737] [MT] IDETestOperationsObserverDebug: 194.934 elapsed -- Testing started completed.
+2026-12-23 06:08:01.575 xcodebuild[16322:49737] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-23 06:08:01.575 xcodebuild[16322:49737] [MT] IDETestOperationsObserverDebug: 194.934 sec, +194.934 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/test1RolesThatFitThenAlertsThenApply.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

@@ -1,0 +1,138 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -project AITrainingJobs.xcodeproj -scheme AITrainingJobs -destination id=8840226A-4221-483F-B96E-15FE0783427E -derivedDataPath /tmp/dd "-only-testing:AITrainingJobsUITests/ScreensTests/test2bANotificationAboutSeveralOpensThem" -resultBundlePath /tmp/test2bANotificationAboutSeveralOpensThem.xcresult test-without-building
+
+Writing result bundle at path:
+	/tmp/test2bANotificationAboutSeveralOpensThem.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:8840226A-4221-483F-B96E-15FE0783427E, OS:26.2, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:x86_64, id:8840226A-4221-483F-B96E-15FE0783427E, OS:26.2, name:iPhone 17 Pro Max }
+2026-12-23 06:09:38.048984+0000 AITrainingJobsUITests-Runner[25267:74574] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-23 06:09:39.528.
+Test Suite 'AITrainingJobsUITests.xctest' started at 2026-12-23 06:09:39.529.
+Test Suite 'ScreensTests' started at 2026-12-23 06:09:39.529.
+Test Case '-[AITrainingJobsUITests.ScreensTests test2bANotificationAboutSeveralOpensThem]' started.
+    t =     0.00s Start Test at 2026-12-23 06:09:39.531
+    t =     0.12s Set Up
+    t =     0.12s Open jobs.aitraining.app
+    t =     0.12s     Launch jobs.aitraining.app
+    t =     3.96s         Setting up automation session
+    t =     5.90s         Wait for jobs.aitraining.app to idle
+    t =     8.98s Waiting 60.0s for Cell (Element at index 3) to exist
+    t =    10.04s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 3)`
+    t =    10.05s         Checking existence of `Cell (Element at index 3)`
+    t =    10.25s Swipe up Target Application 'jobs.aitraining.app'
+    t =    10.25s     Wait for jobs.aitraining.app to idle
+    t =    10.25s     Find the Target Application 'jobs.aitraining.app'
+    t =    10.30s     Check for interrupting elements affecting "AI Training Jobs" Application
+    t =    10.40s         Wait for com.apple.springboard to idle
+    t =    10.48s     Found 1 interrupting element:
+    t =    10.48s         Find the "NotificationShortLookView" BannerNotification
+    t =    10.52s "NotificationShortLookView" BannerNotification from Application 'com.apple.springboard'
+    t =    10.52s     Invoking UI interruption monitors for "NotificationShortLookView" BannerNotification from Application 'com.apple.springboard'
+    t =    10.52s         Find the "NotificationShortLookView" BannerNotification
+    t =    10.56s Default interruption handler ignoring non-alert type element "NotificationShortLookView" BannerNotification.
+    t =    10.56s         Find the "NotificationShortLookView" BannerNotification
+    t =    10.59s         Default interruption handler waiting for banner notification to expire/automatically dismiss
+    t =    10.60s             Waiting 15.0s for "NotificationShortLookView" BannerNotification to not exist
+    t =    11.62s                 Checking `Expect predicate `existsNoRetry == 0` for object "NotificationShortLookView" BannerNotification`
+    t =    11.62s                     Checking existence of `"NotificationShortLookView" BannerNotification`
+    t =    11.67s                     Capturing element debug description
+    t =    11.68s                         Requesting snapshot of accessibility hierarchy for app with pid 15860
+    t =    11.76s                         Find: Descendants matching type BannerNotification
+    t =    11.76s                         Find: Identity Binding
+    t =    11.76s                         Requesting snapshot of accessibility hierarchy for app with pid 15860
+    t =    11.83s                         Find: Descendants matching type BannerNotification
+    t =    11.84s                         Requesting snapshot of accessibility hierarchy for app with pid 15860
+    t =    12.66s                 Checking `Expect predicate `existsNoRetry == 0` for object "NotificationShortLookView" BannerNotification`
+    t =    12.66s                     Checking existence of `"NotificationShortLookView" BannerNotification`
+    t =    12.70s                     Capturing element debug description
+    t =    12.70s                         Requesting snapshot of accessibility hierarchy for app with pid 15860
+    t =    12.75s                         Find: Descendants matching type BannerNotification
+    t =    12.75s                         Find: Identity Binding
+    t =    12.75s                         Requesting snapshot of accessibility hierarchy for app with pid 15860
+    t =    12.81s                         Find: Descendants matching type BannerNotification
+    t =    12.81s                         Requesting snapshot of accessibility hierarchy for app with pid 15860
+    t =    13.62s                 Checking `Expect predicate `existsNoRetry == 0` for object "NotificationShortLookView" BannerNotification`
+    t =    13.62s                     Checking existence of `"NotificationShortLookView" BannerNotification`
+    t =    13.67s                     Capturing element debug description
+    t =    13.67s                         Requesting snapshot of accessibility hierarchy for app with pid 15860
+    t =    13.75s                         Find: Descendants matching type BannerNotification
+    t =    13.75s                         Find: Identity Binding
+    t =    13.75s                         Requesting snapshot of accessibility hierarchy for app with pid 15860
+    t =    13.82s                         Find: Descendants matching type BannerNotification
+    t =    13.82s                         Requesting snapshot of accessibility hierarchy for app with pid 15860
+    t =    14.62s                 Checking `Expect predicate `existsNoRetry == 0` for object "NotificationShortLookView" BannerNotification`
+    t =    14.62s                     Checking existence of `"NotificationShortLookView" BannerNotification`
+    t =    14.65s                     Capturing element debug description
+    t =    14.65s                         Requesting snapshot of accessibility hierarchy for app with pid 15860
+    t =    14.72s                         Find: Descendants matching type BannerNotification
+    t =    14.72s                         Find: Identity Binding
+    t =    14.72s                         Requesting snapshot of accessibility hierarchy for app with pid 15860
+    t =    14.78s                         Find: Descendants matching type BannerNotification
+    t =    14.79s                         Requesting snapshot of accessibility hierarchy for app with pid 15860
+    t =    15.62s                 Checking `Expect predicate `existsNoRetry == 0` for object "NotificationShortLookView" BannerNotification`
+    t =    15.62s                     Checking existence of `"NotificationShortLookView" BannerNotification`
+    t =    15.74s                     Capturing element debug description
+    t =    15.74s                         Requesting snapshot of accessibility hierarchy for app with pid 15860
+    t =    15.86s                         Find: Descendants matching type BannerNotification
+    t =    15.86s                         Find: Identity Binding
+    t =    15.86s                         Requesting snapshot of accessibility hierarchy for app with pid 15860
+    t =    15.93s                         Find: Descendants matching type BannerNotification
+    t =    15.93s                         Requesting snapshot of accessibility hierarchy for app with pid 15860
+    t =    16.62s                 Checking `Expect predicate `existsNoRetry == 0` for object "NotificationShortLookView" BannerNotification`
+    t =    16.63s                     Checking existence of `"NotificationShortLookView" BannerNotification`
+    t =    16.67s         Verifying handling...
+    t =    16.75s Confirmed successful handling of interrupting element
+    t =    16.75s     Synthesize event
+    t =    17.19s     Wait for jobs.aitraining.app to idle
+    t =    19.29s Tap Cell (Element at index 2)
+    t =    19.30s     Wait for jobs.aitraining.app to idle
+    t =    19.39s     Find the Cell (Element at index 2)
+    t =    19.52s     Check for interrupting elements affecting Cell
+    t =    19.62s     Synthesize event
+    t =    19.97s     Wait for jobs.aitraining.app to idle
+    t =    20.36s Waiting 10.0s for "apply" Button to exist
+    t =    21.37s     Checking `Expect predicate `existsNoRetry == 1` for object "apply" Button`
+    t =    21.37s         Checking existence of `"apply" Button`
+    t =    21.62s Pressing Home button
+    t =    23.12s Swipe right Application 'com.apple.springboard'
+    t =    23.12s     Wait for com.apple.springboard to idle
+    t =    23.29s     Find the Application 'com.apple.springboard'
+    t =    23.35s     Check for interrupting elements affecting " " Application
+    t =    23.40s     Synthesize event
+    t =    23.95s     Wait for com.apple.springboard to idle
+    t =    25.56s Waiting 90.0s for Any (First Match) to exist
+    t =    26.61s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    26.61s         Checking existence of `Any (First Match)`
+    t =    27.10s Added attachment named '11-several-notification'
+    t =    27.10s Tap Any (First Match)
+    t =    27.11s     Wait for com.apple.springboard to idle
+    t =    27.11s     Find the Any (First Match)
+    t =    27.16s     Check for interrupting elements affecting "NotificationShortLookView" BannerNotification
+    t =    27.29s     Synthesize event
+    t =    27.87s     Wait for com.apple.springboard to idle
+    t =    28.80s Waiting 40.0s for StaticText (First Match) to exist
+    t =    29.88s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    29.88s         Checking existence of `StaticText (First Match)`
+    t =    30.40s Find the StaticText (First Match)
+    t =    32.09s Added attachment named '12-several-opened'
+    t =    32.09s Tear Down
+Test Case '-[AITrainingJobsUITests.ScreensTests test2bANotificationAboutSeveralOpensThem]' passed (32.404 seconds).
+Test Suite 'ScreensTests' passed at 2026-12-23 06:10:11.934.
+	 Executed 1 test, with 0 failures (0 unexpected) in 32.404 (32.405) seconds
+Test Suite 'AITrainingJobsUITests.xctest' passed at 2026-12-23 06:10:11.935.
+	 Executed 1 test, with 0 failures (0 unexpected) in 32.404 (32.406) seconds
+Test Suite 'Selected tests' passed at 2026-12-23 06:10:11.935.
+	 Executed 1 test, with 0 failures (0 unexpected) in 32.404 (32.407) seconds
+2026-12-23 06:10:13.287 xcodebuild[24487:72571] [MT] IDETestOperationsObserverDebug: 41.385 elapsed -- Testing started completed.
+2026-12-23 06:10:13.287 xcodebuild[24487:72571] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-23 06:10:13.287 xcodebuild[24487:72571] [MT] IDETestOperationsObserverDebug: 41.385 sec, +41.385 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/test2bANotificationAboutSeveralOpensThem.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

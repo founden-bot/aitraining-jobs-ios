@@ -1,0 +1,58 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -project AITrainingJobs.xcodeproj -scheme AITrainingJobs -destination id=8840226A-4221-483F-B96E-15FE0783427E -derivedDataPath /tmp/dd "-only-testing:AITrainingJobsUITests/ScreensTests/test3ApplyOpensTheRolePage" -resultBundlePath /tmp/test3ApplyOpensTheRolePage.xcresult test-without-building
+
+Writing result bundle at path:
+	/tmp/test3ApplyOpensTheRolePage.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:8840226A-4221-483F-B96E-15FE0783427E, OS:26.2, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:x86_64, id:8840226A-4221-483F-B96E-15FE0783427E, OS:26.2, name:iPhone 17 Pro Max }
+2026-12-23 06:10:36.138314+0000 AITrainingJobsUITests-Runner[28209:81981] [Default] Running tests...
+2026-12-23 06:10:36.220423+0000 AITrainingJobsUITests-Runner[28209:82065] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+    t =      nans Interface orientation changed to Portrait
+2026-12-23 06:10:37.525891+0000 AITrainingJobsUITests-Runner[28209:82062] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+Test Suite 'Selected tests' started at 2026-12-23 06:10:37.671.
+Test Suite 'AITrainingJobsUITests.xctest' started at 2026-12-23 06:10:37.672.
+Test Suite 'ScreensTests' started at 2026-12-23 06:10:37.672.
+Test Case '-[AITrainingJobsUITests.ScreensTests test3ApplyOpensTheRolePage]' started.
+    t =     0.00s Start Test at 2026-12-23 06:10:37.674
+    t =     0.12s Set Up
+    t =     0.12s Open jobs.aitraining.app
+    t =     0.12s     Launch jobs.aitraining.app
+    t =     5.66s         Setting up automation session
+    t =     7.21s         Wait for jobs.aitraining.app to idle
+    t =     9.44s Waiting 60.0s for Cell (Element at index 3) to exist
+    t =    10.48s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 3)`
+    t =    10.49s         Checking existence of `Cell (Element at index 3)`
+    t =    10.72s Tap Cell (Element at index 2)
+    t =    10.72s     Wait for jobs.aitraining.app to idle
+    t =    10.72s     Find the Cell (Element at index 2)
+    t =    10.84s     Check for interrupting elements affecting Cell
+    t =    10.94s     Synthesize event
+    t =    11.28s     Wait for jobs.aitraining.app to idle
+    t =    11.60s Tap "apply" Button
+    t =    11.60s     Wait for jobs.aitraining.app to idle
+    t =    12.60s     Find the "apply" Button
+    t =    12.93s     Check for interrupting elements affecting "apply" Button
+    t =    13.07s     Synthesize event
+    t =    13.41s     Wait for jobs.aitraining.app to idle
+    t =    13.76s Wait for com.apple.mobilesafari to become Running Foreground
+    t =    25.95s Added attachment named '10-role-page'
+    t =    25.95s Tear Down
+Test Case '-[AITrainingJobsUITests.ScreensTests test3ApplyOpensTheRolePage]' passed (26.262 seconds).
+Test Suite 'ScreensTests' passed at 2026-12-23 06:11:03.936.
+	 Executed 1 test, with 0 failures (0 unexpected) in 26.262 (26.264) seconds
+Test Suite 'AITrainingJobsUITests.xctest' passed at 2026-12-23 06:11:03.936.
+	 Executed 1 test, with 0 failures (0 unexpected) in 26.262 (26.264) seconds
+Test Suite 'Selected tests' passed at 2026-12-23 06:11:03.937.
+	 Executed 1 test, with 0 failures (0 unexpected) in 26.262 (26.266) seconds
+2026-12-23 06:11:05.391 xcodebuild[27186:79385] [MT] IDETestOperationsObserverDebug: 34.958 elapsed -- Testing started completed.
+2026-12-23 06:11:05.391 xcodebuild[27186:79385] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-23 06:11:05.391 xcodebuild[27186:79385] [MT] IDETestOperationsObserverDebug: 34.958 sec, +34.958 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/test3ApplyOpensTheRolePage.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
