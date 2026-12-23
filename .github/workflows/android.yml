@@ -19,11 +19,13 @@ jobs:
         run: |
           sudo chmod 666 /dev/kvm
           export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+          export ANDROID_AVD_HOME="$HOME/.android/avd"; mkdir -p "$ANDROID_AVD_HOME" # one place for the tool that makes the phone and the one that runs it
           IMAGE="system-images;android-35;google_apis_playstore;x86_64"
           yes | sdkmanager --install "$IMAGE" emulator platform-tools > /tmp/sdk.log 2>&1 || tail -5 /tmp/sdk.log
           echo no | avdmanager create avd -n phone -k "$IMAGE" -d pixel_7 --force
-          nohup emulator -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 6144 -cores 4 > /tmp/emulator.log 2>&1 &
-          timeout 400 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
+          nohup emulator -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 4096 -partition-size 6000 -cores 4 > /tmp/emulator.log 2>&1 &
+          sleep 15; tail -15 /tmp/emulator.log; pgrep -f qemu > /dev/null || { cat /tmp/emulator.log; exit 1; }
+          timeout 500 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done' || { tail -40 /tmp/emulator.log; exit 1; }
           mkdir -p out; bash phone.sh 2>&1 | tee out/steps.log
         env:
           GITHUB_TOKEN: ${{ github.token }}
