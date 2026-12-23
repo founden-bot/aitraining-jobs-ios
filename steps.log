@@ -1,0 +1,23 @@
+15
+    versionName=124.0.6367.219
+Wed Dec 23 13:59:54 JST 2026
+Performing Streamed Install
+Success
+package:jobs.aitraining.twa
+/tmp/flags: 1 file pushed, 0 skipped. 0.6 MB/s (63 bytes in 0.000s)
+    ID: 48f234ad-9797-4e9e-a002-96d43f9e19ff
+    Signatures: [06:41:A5:D2:AB:F8:A2:C2:9D:D1:EB:37:BB:B3:09:5F:29:88:FD:95:6B:B4:AB:B6:CD:51:73:5E:37:32:BC:D5]
+    Domain verification state:
+      aitraining.jobs: none
+picture 0-opened
+remote: 
+remote: Create a pull request for 'results-android-offer' on GitHub by visiting:        
+remote:      https://github.com/founden-bot/aitraining-jobs-ios/pull/new/results-android-offer        
+remote: 
+9222
+offer: Hear on this phone when the next one opensWhat do you do?Turn on alerts | in the box: Registered nurse, 8 years in intensive care | roles above it: 30
+picture offer
+tapped ^Allow$ at 540 1316
+offer now: Alerts are onThis phone tells you when a role opens for “Registered nurse, 8 years in intensive care”. See the 20 roles that fit now | permission: granted
+bar under the menu: Alerts are onThis phone tells you when a role opens for “Registered nurse, 8 years in intensive care”. See the 20 roles that fit now | push address: fcm.googleapis.com
+picture offer-on
