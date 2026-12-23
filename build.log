@@ -1,0 +1,499 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -project AITrainingJobs.xcodeproj -scheme AITrainingJobs -configuration Debug -destination id=84580152-07FE-46A4-9F6A-F9B165C1FE69 -derivedDataPath /tmp/dd CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO build
+
+Build settings from command line:
+    CODE_SIGN_IDENTITY = -
+    CODE_SIGNING_REQUIRED = NO
+
+note: Using codesigning identity override: -
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'AITrainingJobs' in project 'AITrainingJobs' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 9bb3bd9afc61c3a8a53cea5ae1b8a937
+Build description path: /tmp/dd/Build/Intermediates.noindex/XCBuildData/9bb3bd9afc61c3a8a53cea5ae1b8a937.xcbuilddata
+ClangStatCache /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk /tmp/dd/SDKStatCaches.noindex/iphonesimulator26.2-23C57-e244bd9a5feaf902f95f61bf06266e52.sdkstatcache
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs.xcodeproj
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -o /tmp/dd/SDKStatCaches.noindex/iphonesimulator26.2-23C57-e244bd9a5feaf902f95f61bf06266e52.sdkstatcache
+
+CreateBuildDirectory /tmp/dd/Build/Products
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs.xcodeproj
+    builtin-create-build-directory /tmp/dd/Build/Products
+
+CreateBuildDirectory /tmp/dd/Build/Intermediates.noindex
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs.xcodeproj
+    builtin-create-build-directory /tmp/dd/Build/Intermediates.noindex
+
+CreateBuildDirectory /tmp/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs.xcodeproj
+    builtin-create-build-directory /tmp/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /tmp/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs.xcodeproj
+    builtin-create-build-directory /tmp/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+WriteAuxiliaryFile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs-8cf1addaff8da4f81ed98ea41d09c634-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs.xcodeproj
+    write-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs-8cf1addaff8da4f81ed98ea41d09c634-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /tmp/dd/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs.xcodeproj
+    builtin-create-build-directory /tmp/dd/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /tmp/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs.xcodeproj
+    builtin-create-build-directory /tmp/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs_const_extract_protocols.json (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    write-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs_const_extract_protocols.json
+
+WriteAuxiliaryFile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.SwiftFileList (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    write-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.SwiftFileList
+
+WriteAuxiliaryFile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.SwiftConstValuesFileList (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    write-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.LinkFileList (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    write-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.LinkFileList
+
+WriteAuxiliaryFile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs-OutputFileMap.json (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    write-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs-OutputFileMap.json
+
+WriteAuxiliaryFile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources/Entitlements-Simulated.plist (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    write-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources/Entitlements-Simulated.plist
+
+WriteAuxiliaryFile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.hmap (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    write-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.hmap
+
+WriteAuxiliaryFile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.DependencyStaticMetadataFileList (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    write-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.DependencyMetadataFileList (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    write-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.DependencyMetadataFileList
+
+WriteAuxiliaryFile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-project-headers.hmap (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    write-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-project-headers.hmap
+
+WriteAuxiliaryFile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-own-target-headers.hmap (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    write-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-own-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-generated-files.hmap (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    write-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-generated-files.hmap
+
+WriteAuxiliaryFile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-all-target-headers.hmap (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    write-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-all-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-all-non-framework-target-headers.hmap (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    write-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-DebugDylibPath-normal-x86_64.txt (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    write-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-DebugDylibInstallName-normal-x86_64.txt (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    write-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-DebugDylibInstallName-normal-x86_64.txt
+
+MkDir /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    /bin/mkdir -p /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app
+
+ProcessProductPackaging /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Debug.entitlements /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.app-Simulated.xcent (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "ZX9KHY6763.jobs.aitraining.app";
+    "aps-environment" = development;
+}
+    
+    builtin-productPackagingUtility /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Debug.entitlements -entitlements -format xml -o /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.app-Simulated.xcent
+
+ProcessProductPackaging /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Debug.entitlements /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.app.xcent (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    
+    Entitlements:
+    
+    {
+}
+    
+    builtin-productPackagingUtility /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Debug.entitlements -entitlements -format xml -o /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.app.xcent
+
+ProcessProductPackagingDER /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.app.xcent /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.app.xcent.der (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    /usr/bin/derq query -f xml -i /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.app.xcent -o /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.app.xcent.der --raw
+
+ProcessProductPackagingDER /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.app-Simulated.xcent /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.app-Simulated.xcent.der (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    /usr/bin/derq query -f xml -i /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.app-Simulated.xcent -o /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.app-Simulated.xcent.der --raw
+
+Ld /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/__preview.dylib normal (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/tmp/dd/Build/Products/Debug-iphonesimulator -F/tmp/dd/Build/Products/Debug-iphonesimulator -install_name @rpath/AITrainingJobs.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs_dependency_info.dat -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/__preview.dylib
+
+MkDir /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_output/unthinned (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    /bin/mkdir -p /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_output/unthinned
+
+MkDir /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_output/thinned (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    /bin/mkdir -p /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Assets.xcassets (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Assets.xcassets --compile /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app --output-format human-readable-text --notices --warnings --export-dependency-info /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_dependencies --output-partial-info-plist /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 17.0 --platform iphonesimulator --bundle-identifier jobs.aitraining.app --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources/GeneratedAssetSymbols.h
+/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/PrivacyInfo.xcprivacy /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/PrivacyInfo.xcprivacy (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/PrivacyInfo.xcprivacy /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app
+
+CompileAssetCatalogVariant thinned /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Assets.xcassets (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Assets.xcassets --compile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_dependencies_thinned --output-partial-info-plist /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone18,1 --filter-for-device-os-version 26.2 --development-region en --target-device iphone --minimum-deployment-target 17.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_generated_info.plist_thinned
+/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver AITrainingJobs normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    builtin-SwiftDriver -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name AITrainingJobs -Onone -enforce-exclusivity\=checked @/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /tmp/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/dd/Build/Products/Debug-iphonesimulator -F /tmp/dd/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/dd/SDKStatCaches.noindex/iphonesimulator26.2-23C57-e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/dd/ModuleCache.noindex -sdk-module-cache-path /tmp/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-generated-files.hmap -Xcc -I/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-own-target-headers.hmap -Xcc -I/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-project-headers.hmap -Xcc -I/tmp/dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources/x86_64 -Xcc -I/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs-Swift.h -working-directory /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/_AvailabilityInternal-4ROB4XQD20T00U6GT3ZLBFCPQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/_Builtin_stdarg-7SRV3ORA182MWAVE6PBL6ZJWZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/ptrcheck-DHMT22I3LQWYP4Y8TZ17NTBMB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/_StoreKit_SwiftUI-D0J1NSAX6ZXBVSMGHK20Q4X7F.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/SwiftShims-AZ0SNEEREQUJQBLD8QAU26R8X.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/_SwiftConcurrencyShims-288OFME5H8WZ4C39JZLFHY6CM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/_DarwinFoundation1-2I234JCST9L5TVKISP4QIQETO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/_Builtin_float-CCQHHII9IS8N48NF0NMBQ3QOZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/DeveloperToolsSupport-ANJFJOSB48FRQ0OE3C5HXQ6A9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/_Builtin_stddef-DMKBL8DS6J3XHHE8RR96Y5RJV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/_Builtin_stdbool-1XQSUO8L7NY25GROMZ9B47DRY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/ptrauth-E649OGQEWET0L502XEDTNNB2W.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/_Builtin_limits-12C9M0TVR394TH6JA0PGB4HXU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/ExtensionFoundation-3VXSLBK163FLP6BLTWRQYKIO9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/_DarwinFoundation2-1TB5ZG240SMLWXZTM5JTOWMUD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/_Builtin_stdint-9L3AS30L2G3JXTHCGKRFM76Z9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/_Builtin_tgmath-8GPUGTXAFJBV5IPVRDHLEUKPJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/sys_types-CK68ZUYNIRP4ZBEKB8N59NUIR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/_Builtin_stdatomic-7A86DUQXW9TQJI1HJR1RZBBHG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/_DarwinFoundation3-68BWQ2P20QHQDX07Y8CRT9CN1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/_Builtin_intrinsics-CPPU0CQYSCFYPQP8X6T3ZPVU1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/_Builtin_inttypes-3FRWU3Z6VXBF3U32QSNKE4ZCF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/Darwin-ECDZ0MTR0IL57XKVVDUQ1D931.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/ObjectiveC-D6FJYNGEXAKD9QCFM941SESJG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/MachO-BGLSXBBKAXLR2GF5VCE22ZAOD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/simd-85WJ7V9VVQSGIVR58J4V2HVDS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/os_object-1KWVEGA50PVO76J4GY0GKP1BU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/os_workgroup-BM73NEHY5STFWF23GCC1S4SMX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/Dispatch-3Q9O3WZ0SUENYY8EMLJQ6KMSX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/XPC-17XEWJSG1JQZF5Q5ALZU7GOD9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/dnssd-A3KLNEKQJACWFOBXT1RIF6IGA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/CoreFoundation-5ASBFARLSWQHS57F7ZOZQWWOL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/os-3TAZF6L02NYHGPL1ASAYQGKZY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/CFNetwork-2R1L3VDHH1XB7W3H0FIZUMSGD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/CoreGraphics-BVMOOBDDFQ1U8UGW8OS2MAZVI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/Security-92DSEOUKI1ZW6AIFPVPUP2F63.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/ImageIO-7QQ664CFHSK0RJNT2Y7O3A7LQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/CoreText-1OOHAJUVCV1UYJG1BL57T7FA0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/Foundation-EROIT0VOTXXGF5TAGEE3OTXAW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/Spatial-8MSO71RRE3SW3SL294GMGTAWA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/FileProvider-6OHQBDLMRADUNOG8LXNE00Q12.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/OSLog-86AHBII4U6NXXE834PUSX955T.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/OpenGLES-7SCZF1NATMYUMBJ76I7O8NE8I.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/DataDetection-CA06SS2DP8G9PZDXI47RX7PU7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/IOSurface-CO2I7XPVAPXTDWAFLH200MX8E.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/UniformTypeIdentifiers-1QLX9ZYZ32QQ5JPXX8NMGB6LA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/CoreTransferable-3WJK0Q8A9B7JSI33O1MI5C7LO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/Accessibility-IC4GXY3KP4ESDMQ4Q1K1IGD6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/Metal-CVN472AWSS9HDNU1ZJ6VKGLYH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/BackgroundTasks-EPQ0PWGJTVQBGBVC9WVNDNEG9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/LocalAuthentication-7L8BXIOHJQ7E2BQRHEGVKGICO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/UserNotifications-46J28JV1XU5B7U9IVMNFFZV46.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/Symbols-18TV45GA3MY36RRH53ZD2FTUJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/UIUtilities-9ZR81066KPSH1942IP7TCHE9Z.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/CoreData-3KKZB8XN9XVS0YYMUWNE5MA93.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/Network-EIYSJ4V1AZQAEA20IBMDS2LO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/BackgroundAssets-8FT3TXX3KTSUDRIGI2R5CATDF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/CoreVideo-9QENGBLGJYDTRT08U305H3Y08.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/QuartzCore-ELQ0C0R8BE2DWSTPSAWKQKH03.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/CoreImage-6VBQ1VNY3JLKPARX7KCA3AOM4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/SwiftUICore-2NTB1BP9RQ26ON13FHNZXK65E.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/UIKit-76GW8N33MG785UOR8E625MNK2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/SwiftUI-2YOKGTU8UIPPXA982BSU8CQI1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/StoreKit-ALBZ45GTXVPDXKVUFFK1JDFLM.pcm
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ AITrainingJobs (in target 'AITrainingJobs' from project 'AITrainingJobs')
+
+EmitSwiftModule normal x86_64 (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    
+
+SwiftCompile normal x86_64 Compiling\ Store.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Store.swift /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'AITrainingJobs' from project 'AITrainingJobs')
+
+SwiftCompile normal x86_64 /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Store.swift (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    
+
+SwiftCompile normal x86_64 /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    
+
+SwiftCompile normal x86_64 Compiling\ Models.swift,\ Screens.swift /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Models.swift /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Screens.swift (in target 'AITrainingJobs' from project 'AITrainingJobs')
+
+SwiftCompile normal x86_64 /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Models.swift (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Screens.swift (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    
+
+SwiftCompile normal x86_64 Compiling\ ForYouView.swift,\ JobsAPI.swift /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/ForYouView.swift /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/JobsAPI.swift (in target 'AITrainingJobs' from project 'AITrainingJobs')
+
+SwiftCompile normal x86_64 /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/ForYouView.swift (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/JobsAPI.swift (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for AITrainingJobs (in target 'AITrainingJobs' from project 'AITrainingJobs')
+
+SwiftDriver\ Compilation\ Requirements AITrainingJobs normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name AITrainingJobs -Onone -enforce-exclusivity\=checked @/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /tmp/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/dd/Build/Products/Debug-iphonesimulator -F /tmp/dd/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/dd/SDKStatCaches.noindex/iphonesimulator26.2-23C57-e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/dd/ModuleCache.noindex -sdk-module-cache-path /tmp/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-generated-files.hmap -Xcc -I/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-own-target-headers.hmap -Xcc -I/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-project-headers.hmap -Xcc -I/tmp/dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources/x86_64 -Xcc -I/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs-Swift.h -working-directory /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Store.swift, GeneratedAssetSymbols.swift (in target 'AITrainingJobs' from project 'AITrainingJobs')
+
+SwiftCompile normal x86_64 Compiling\ Alerts.swift,\ App.swift,\ BoardView.swift /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Alerts.swift /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/App.swift /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/BoardView.swift (in target 'AITrainingJobs' from project 'AITrainingJobs')
+
+SwiftCompile normal x86_64 /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Alerts.swift (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/App.swift (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/BoardView.swift (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    
+
+SwiftMergeGeneratedHeaders /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources/AITrainingJobs-Swift.h /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs-Swift.h (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    builtin-swiftHeaderTool -arch x86_64 /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs-Swift.h -o /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources/AITrainingJobs-Swift.h
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Models.swift, Screens.swift (in target 'AITrainingJobs' from project 'AITrainingJobs')
+
+Copy /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.swiftmodule (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.swiftmodule /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.swiftdoc (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.swiftdoc /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.swiftmodule/x86_64-apple-ios-simulator.abi.json /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.abi.json (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.abi.json /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.swiftsourceinfo (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.swiftsourceinfo /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling ForYouView.swift, JobsAPI.swift (in target 'AITrainingJobs' from project 'AITrainingJobs')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Alerts.swift, App.swift, BoardView.swift (in target 'AITrainingJobs' from project 'AITrainingJobs')
+
+SwiftDriver\ Compilation AITrainingJobs normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    builtin-Swift-Compilation -- /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name AITrainingJobs -Onone -enforce-exclusivity\=checked @/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /tmp/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/dd/Build/Products/Debug-iphonesimulator -F /tmp/dd/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/dd/SDKStatCaches.noindex/iphonesimulator26.2-23C57-e244bd9a5feaf902f95f61bf06266e52.sdkstatcache -output-file-map /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/dd/ModuleCache.noindex -sdk-module-cache-path /tmp/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.swiftmodule -validate-clang-modules-once -clang-build-session-file /tmp/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-generated-files.hmap -Xcc -I/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-own-target-headers.hmap -Xcc -I/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-project-headers.hmap -Xcc -I/tmp/dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources/x86_64 -Xcc -I/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs-Swift.h -working-directory /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios -experimental-emit-module-separately -disable-cmo
+
+Ld /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/AITrainingJobs.debug.dylib normal (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/tmp/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/dd/Build/Products/Debug-iphonesimulator -F/tmp/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/dd/Build/Products/Debug-iphonesimulator -filelist /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.LinkFileList -install_name @rpath/AITrainingJobs.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.swiftmodule @/tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -Xlinker -no_adhoc_codesign -o /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/AITrainingJobs.debug.dylib
+
+ConstructStubExecutorLinkFileList /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-ExecutorLinkFileList-normal-x86_64.txt (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    construct-stub-executor-link-file-list /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/AITrainingJobs.debug.dylib /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'AITrainingJobs' from project 'AITrainingJobs')
+
+Ld /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/AITrainingJobs normal (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.0-simulator -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -O0 -L/tmp/dd/Build/Products/Debug-iphonesimulator -F/tmp/dd/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs-ExecutorLinkFileList-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.app-Simulated.xcent.der /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/AITrainingJobs.debug.dylib -Xlinker -no_adhoc_codesign -o /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/AITrainingJobs
+
+LinkAssetCatalog /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Assets.xcassets (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    builtin-linkAssetCatalog --thinned /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_output/thinned --thinned-dependencies /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_generated_info.plist_thinned --unthinned /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_output/unthinned --unthinned-dependencies /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_generated_info.plist_unthinned --output /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app --plist-output /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_generated_info.plist
+note: Emplaced /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/AppIcon76x76@2x~ipad.png (in target 'AITrainingJobs' from project 'AITrainingJobs')
+note: Emplaced /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/AppIcon60x60@2x.png (in target 'AITrainingJobs' from project 'AITrainingJobs')
+note: Emplaced /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/Assets.car (in target 'AITrainingJobs' from project 'AITrainingJobs')
+
+ProcessInfoPlistFile /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/Info.plist /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Info.plist (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    builtin-infoPlistUtility /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs/Info.plist -producttype com.apple.product-type.application -genpkginfo /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/assetcatalog_generated_info.plist -o /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/Info.plist
+
+ExtractAppIntentsMetadata (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name AITrainingJobs --sdk-root /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk --xcode-version 17C529 --platform-family iOS --deployment-target 17.0 --bundle-identifier jobs.aitraining.app --output /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app --target-triple x86_64-apple-ios17.0-simulator --binary-file /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/AITrainingJobs --dependency-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs_dependency_info.dat --stringsdata-file /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.SwiftFileList --metadata-file-list /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.DependencyMetadataFileList --static-metadata-file-list /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/Objects-normal/x86_64/AITrainingJobs.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-23 16:19:14.194 appintentsmetadataprocessor[11257:38635] Starting appintentsmetadataprocessor export
+2026-12-23 16:19:14.213 appintentsmetadataprocessor[11257:38635] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/AITrainingJobs.debug.dylib --scan-folder /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/Frameworks --scan-folder /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/PlugIns --scan-folder /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/SystemExtensions --scan-folder /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/Extensions --platform iphonesimulator --toolchain /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+AppIntentsSSUTraining (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/Info.plist --temp-dir-path /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/ssu --bundle-id jobs.aitraining.app --product-path /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app --extracted-metadata-path /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/Metadata.appintents --metadata-file-list /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.DependencyMetadataFileList --archive-ssu-assets
+2026-12-23 16:19:14.359 appintentsnltrainingprocessor[11273:38680] Parsing options for appintentsnltrainingprocessor
+2026-12-23 16:19:14.372 appintentsnltrainingprocessor[11273:38680] No AppShortcuts found - Skipping.
+
+CodeSign /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/AITrainingJobs.debug.dylib (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/AITrainingJobs.debug.dylib
+
+CodeSign /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/__preview.dylib (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app/__preview.dylib
+
+CodeSign /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --entitlements /tmp/dd/Build/Intermediates.noindex/AITrainingJobs.build/Debug-iphonesimulator/AITrainingJobs.build/AITrainingJobs.app.xcent --timestamp\=none --generate-entitlement-der /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app
+
+RegisterExecutionPolicyException /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    builtin-RegisterExecutionPolicyException /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app
+
+Validate /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    builtin-validationUtility /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app (in target 'AITrainingJobs' from project 'AITrainingJobs')
+    cd /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios
+    /usr/bin/touch -c /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app
+
+** BUILD SUCCEEDED **
+
