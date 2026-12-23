@@ -64,11 +64,11 @@ if (what === "say") {
   console.log(arg, "opens", href, kept ? "| kept: yes" : "");
   if (href) { await run(`location.assign(${JSON.stringify(href)})`); await wait(9000); }
   if (arg === "search") {
-    const box = `document.querySelector('[placeholder^="Describe"]')`;
+    const box = `[...document.querySelectorAll("input,textarea")].find((e) => /^Describe the job you want/.test(e.getAttribute("aria-label") ?? e.labels?.[0]?.textContent ?? ""))`;
     await press(box); await wait(800); await send("Input.insertText", { text: "Registered nurse, 8 years in intensive care" }); await wait(1500);
   }
   if (arg === "jobs") {
-    console.log("list:", await run(`(() => { const e = document.querySelector("main ul li [data-role-id], main ul li h3, main ul li h4") ?? document.querySelectorAll("main ul li")[0]; if (!e) return "none"; window.scrollTo(0, e.getBoundingClientRect().top + scrollY - 260); return e.textContent.slice(0, 60); })()`)); await wait(1500);
+    console.log("list:", await run(`(() => { const e = document.getElementById("live-roles")?.querySelector("ul li, ol li"); if (!e) return "none"; window.scrollTo(0, e.getBoundingClientRect().top + scrollY - 200); return e.textContent.slice(0, 60); })()`)); await wait(1500);
   }
 }
 ws.close(); process.exit(0);
