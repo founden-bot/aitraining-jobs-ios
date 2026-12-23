@@ -1,6 +1,7 @@
 #!/bin/bash
 # Sends the app to its build repository (founden-bot/aitraining-jobs-ios, public: no key, partner term or payout goes in
-# it), whose Mac builds it. $1: the commit's words. What came out: scripts/results.sh.
+# it), whose Mac builds it. $1: the commit's words; $2: the branch (main), or push-address (scripts/push-address.sh: which
+# of GitHub's Macs gives a simulator a push address, results-push-<image>). What came out: scripts/results.sh.
 set -e
 cd "$(dirname "$0")/.."
 REPO="${TMPDIR:-/tmp}/aitraining-jobs-ios"
@@ -14,5 +15,5 @@ git add -A
 git -c user.name="founden-bot" -c user.email="founden-bot@users.noreply.github.com" commit -qm "${1:-Update the app}
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>" || true
-git -c http.postBuffer=157286400 -c http.extraHeader="Authorization: Bearer $FOUNDEN_API_TOKEN" push -qf "$URL" main
+git -c http.postBuffer=157286400 -c http.extraHeader="Authorization: Bearer $FOUNDEN_API_TOKEN" push -qf "$URL" "main:${2:-main}"
 git log --oneline | head -1

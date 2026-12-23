@@ -1,0 +1,15 @@
+# Which of GitHub's Macs gives a simulator an address at Apple's push service, and what our server then sends it.
+name: push-address
+on:
+  push: { branches: [push-address] }
+permissions: { contents: write }
+concurrency: { group: push-address, cancel-in-progress: true }
+jobs:
+  phone:
+    strategy: { fail-fast: false, matrix: { image: [macos-26, macos-26-intel, macos-15-intel, macos-14] } }
+    runs-on: "${{ matrix.image }}"
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/push-address.sh
+        env: { GH_TOKEN: "${{ github.token }}", RESULTS: "results-push-${{ matrix.image }}", XCODEGEN: 2.49.1 }
