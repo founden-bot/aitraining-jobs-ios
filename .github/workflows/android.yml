@@ -25,7 +25,9 @@ jobs:
           echo no | avdmanager create avd -n phone -k "$IMAGE" -d pixel_7 --force
           nohup emulator -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 4096 -partition-size 6000 -cores 4 > /tmp/emulator.log 2>&1 &
           sleep 15; tail -15 /tmp/emulator.log; pgrep -f qemu > /dev/null || { cat /tmp/emulator.log; exit 1; }
-          timeout 500 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done' || { tail -40 /tmp/emulator.log; exit 1; }
+          up() { [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ]; } # adb answers with an error until the phone is up
+          for i in $(seq 1 250); do up && break; sleep 2; done; up || { adb devices; tail -40 /tmp/emulator.log; exit 1; }
+          date -u +"the phone is up %T"
           mkdir -p out; bash phone.sh 2>&1 | tee out/steps.log
         env:
           GITHUB_TOKEN: ${{ github.token }}
