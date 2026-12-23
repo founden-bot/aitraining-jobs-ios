@@ -1,0 +1,56 @@
+15
+    versionName=124.0.6367.219
+Wed Dec 23 11:54:51 JST 2026
+Performing Streamed Install
+Success
+package:jobs.aitraining.twa
+/tmp/flags: 1 file pushed, 0 skipped. 0.6 MB/s (63 bytes in 0.000s)
+    ID: c61e054f-917f-407b-a150-3fa4bcae9d30
+    Signatures: [06:41:A5:D2:AB:F8:A2:C2:9D:D1:EB:37:BB:B3:09:5F:29:88:FD:95:6B:B4:AB:B6:CD:51:73:5E:37:32:BC:D5]
+    Domain verification state:
+      aitraining.jobs: verified
+picture 0-opened
+9222
+standalone: true | permission: default
+typed: Registered nurse, 8 years in intensive care
+tapped ^Allow$ at 540 1316
+bar says: Alerts are on. See the 20 roles that fit now | permission: granted
+push address: fcm.googleapis.com
+alerts asked, exit 0
+picture alerts-on
+for-you opens /?ai=Registered+nurse%2C+8+years+in+intensive+care&label=ICU+registered+nurse+roles&fits=Nursing%7ERegistered+Nurse%7CCritical+Care+Nurse+Expert%7CIntensive+Care+Unit+Nurse%7CNurse+Practitioner%7CClinical+Nurse+Specialist&kw=nurse&country=US | kept: yes
+picture for-you
+role opens /jobs/registered-nurse-f55d0a9959a3 | kept: yes
+picture role
+search opens /?src=installed-app | kept: yes
+picture search
+jobs opens /?src=installed-app | kept: yes
+Warning: Detected unsettled top-level await at file:///home/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/drive.mjs:71
+    console.log("list:", await run(`(() => { const e = document.getElementById("live-roles")?.querySelector("ul li, ol li"); if (!e) return "none"; window.scrollTo(0, e.getBoundingClientRect().top + scrollY - 200); return e.textContent.slice(0, 60); })()`)); await wait(1500);
+                         ^
+
+
+
+picture jobs
+no page of ours is open
+picture alerts-home
+picture alerts
+closed: 0
+card: On this device, without an accountOn for “Registered nurse, 8 years in intensive care”. ChangeTurn off
+card now: On this device, without an accountOn for “Any paid AI training work”. See the 3,739 roles that fit nowChangeTurn off
+picture changed
+03:17:52 waiting
+03:37:54 waiting
+03:57:56 waiting
+04:17:58 waiting
+04:38:01 waiting
+04:58:03 waiting
+05:18:05 waiting
+notification at 2026-12-23 05:30:07
+                android.title=String (4 new roles fit what you do)
+                android.text=String (Audio & Music Production (Must own MacBook) at Mercor ($40–$140/hr) and 3 more)
+                android.title=null
+picture notification
+tapped (New role|roles? fit|new role) at 456 737
+picture notification-opened
+on screen: AI Training Jobs &amp; Remote AI Trainer Roles ($20-$200/hr) https://aitraining.jobs/?ai=Any+paid+AI+training+work&country=US&utm_source=push&utm_medium=push&utm_campaign=phone-roles
