@@ -1,0 +1,34 @@
+# Our Play app in an Android emulator: what a person sees, their alerts turned on, and the notification our server sends.
+name: android
+on:
+  push:
+    branches: [android, android-pictures, android-offer]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: "${{ github.ref_name }}", cancel-in-progress: true }
+jobs:
+  phone:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - name: Phone
+        run: |
+          sudo chmod 666 /dev/kvm
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+          export ANDROID_AVD_HOME="$HOME/.android/avd"; mkdir -p "$ANDROID_AVD_HOME" # one place for the tool that makes the phone and the one that runs it
+          IMAGE="system-images;android-35;google_apis_playstore;x86_64"
+          yes | sdkmanager --install "$IMAGE" emulator platform-tools > /tmp/sdk.log 2>&1 || tail -5 /tmp/sdk.log
+          echo no | avdmanager create avd -n phone -k "$IMAGE" -d pixel_7 --force
+          nohup emulator -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 4096 -partition-size 6000 -cores 4 > /tmp/emulator.log 2>&1 &
+          sleep 15; tail -15 /tmp/emulator.log; pgrep -f qemu > /dev/null || { cat /tmp/emulator.log; exit 1; }
+          up() { [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ]; } # adb answers with an error until the phone is up
+          for i in $(seq 1 250); do up && break; sleep 2; done; up || { adb devices; tail -40 /tmp/emulator.log; exit 1; }
+          date -u +"the phone is up %T"
+          mkdir -p out; bash phone.sh 2>&1 | tee out/steps.log
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PICTURES_ONLY: ${{ github.ref_name == 'android-pictures' && '1' || '' }}
