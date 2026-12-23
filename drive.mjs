@@ -24,7 +24,7 @@ const run = async (expression) => { const r = await send("Runtime.evaluate", { e
 const until = async (expression, s) => { for (let i = 0; i < s; i++) { const v = await run(expression); if (v) return v; await wait(1000); } return null; };
 const BAR = `document.querySelector('section[aria-label="New roles on this phone"]')`;
 const press = async (find) => {
-  const at = await run(`(() => { const e = ${find}; if (!e) return null; e.scrollIntoView({ block: "center" }); const r = e.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; })()`);
+  const at = await run(`(() => { const e = ${find}; if (!e) return null; e.scrollIntoView({ block: "center" }); const r = e.getBoundingClientRect(); const v = window.visualViewport; return [r.x + r.width / 2 - (v?.offsetLeft ?? 0), r.y + r.height / 2 - (v?.offsetTop ?? 0)]; })()`);
   if (!Array.isArray(at)) return false;
   await send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: at[0], y: at[1] }] });
   await send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
