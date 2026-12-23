@@ -1,0 +1,41 @@
+15
+    versionName=124.0.6367.219
+Wed Dec 23 16:06:15 JST 2026
+Performing Streamed Install
+Success
+package:jobs.aitraining.twa
+/tmp/flags: 1 file pushed, 0 skipped. 0.7 MB/s (63 bytes in 0.000s)
+    ID: a7b53f62-a408-40cd-8686-7941bda891f7
+    Signatures: [06:41:A5:D2:AB:F8:A2:C2:9D:D1:EB:37:BB:B3:09:5F:29:88:FD:95:6B:B4:AB:B6:CD:51:73:5E:37:32:BC:D5]
+    Domain verification state:
+      aitraining.jobs: verified
+picture 0-opened
+9222
+standalone: true | permission: default
+typed: Registered nurse, 8 years in intensive care
+tapped ^Allow$ at 540 1316
+bar says: Alerts are on. See the 20 roles that fit now | permission: granted
+push address: fcm.googleapis.com
+alerts asked, exit 0
+picture alerts-on
+for-you opens /?ai=Registered+nurse%2C+8+years+in+intensive+care&label=ICU+registered+nurse+roles&fits=Nursing%7ERegistered+Nurse%7CCritical+Care+Nurse+Expert%7CIntensive+Care+Unit+Nurse%7CNurse+Practitioner%7CClinical+Nurse+Specialist&kw=nurse&country=US#live-roles | kept: yes
+picture for-you
+role opens /jobs/registered-nurse-f55d0a9959a3 | kept: yes
+picture role
+search opens /?src=installed-app | kept: yes
+picture search
+jobs opens /?src=installed-app | kept: yes
+list: Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook
+picture jobs
+no page of ours is open
+picture alerts-home
+picture alerts
+closed: 0
+several: {"title": "3 new roles fit what you do", "body": "Registered Nurse at micro1 and 2 more", "url": "/?ai=Registered+nurse%2C+8+years+in+intensive+care&label=ICU+registered+nurse+roles&fits=Nursing%7ERegistered+Nurse%7CCritical+Care+Nurse+Expert%7CIntensive+Care+Unit+Nurse%7CNurse+Practitioner%7CClinical+Nurse+Specialist&kw=nurse&country=US&added=2026-12-18#live-roles", "tag": "phone-roles"}
+handed to the worker: 0 ok
+picture several
+tapped new roles fit at 456 737
+picture several-opened
+on screen: AI Training Jobs &amp; Remote AI Trainer Roles ($20-$200/hr) https://aitraining.jobs/?src=android-app
+list: Registered Nurse (opens the job details) micro1 · Remote New · Details $60–$70/hr Above-typical pay Nurse Practitioner/Physician Assistant (opens the job details) micro1 · Remote · 4d ago · Details $50–$75/hr Above-typical pay Nurse Practitioner/Physician Assistant (opens the job details) Weekday · Remote · 2d ago · Details $50–$75/hr Above-typical pay Top networks in United States Apply to 2 or 3 active networks to beat screening queues Compare all 89 platforms → micro1 Registered Nurse Screen: The Zara AI interview 2 roles match your search Platform pay · $50–$180/hr Typical pay, live Apply (opens in new tab) AfterQuery Biochemistry & Molecular Biology Expert Screen: interview + skills che | top of the list on screen: 96
+forgotten by the site: 200
