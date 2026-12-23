@@ -1,0 +1,46 @@
+#!/bin/bash
+# The person's way through the app on a phone, and then the wait for what our server sends it.
+set -uo pipefail
+P=jobs.aitraining.twa
+shot() { adb exec-out screencap -p > "out/$1.png"; echo "picture $1"; }
+tap() { # taps the first thing on screen whose words match $1
+  adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1; adb exec-out cat /sdcard/ui.xml > /tmp/ui.xml
+  local at; at=$(python3 -c "
+import re,sys
+for n in re.findall(r'<node [^>]*>', open('/tmp/ui.xml').read()):
+    t=re.search(r' text=\"([^\"]*)\"',n).group(1); d=re.search(r'content-desc=\"([^\"]*)\"',n).group(1)
+    if re.search(sys.argv[1], t) or re.search(sys.argv[1], d):
+        a=list(map(int,re.findall(r'\d+',re.search(r'bounds=\"([^\"]*)\"',n).group(1)))); print((a[0]+a[2])//2,(a[1]+a[3])//2); break" "$1")
+  [ -n "$at" ] && adb shell input tap $at && echo "tapped $1 at $at"
+}
+adb root > /dev/null 2>&1; adb shell getprop ro.build.version.release; adb shell dumpsys package com.android.chrome | grep -m1 versionName
+adb shell cmd alarm set-timezone "${ZONE:-Asia/Tokyo}"; adb shell date
+adb shell settings put global window_animation_scale 0; adb shell settings put global transition_animation_scale 0
+# The status bar of a store picture: the hour, a full battery and signal, nothing else.
+adb shell settings put global sysui_demo_allowed 1
+demo() { adb shell am broadcast -a com.android.systemui.demo -e command "$@" > /dev/null; }
+adb install -r app.apk; adb shell pm list packages | grep "$P"
+echo 'chrome --disable-fre --no-default-browser-check --no-first-run' > /tmp/flags; adb push /tmp/flags /data/local/tmp/chrome-command-line > /dev/null; adb shell am set-debug-app --persistent com.android.chrome
+adb shell pm verify-app-links --re-verify $P; sleep 8; adb shell pm get-app-links $P | tail -4
+until curl -s https://aitraining.jobs/apps | grep -q "app for iPhone and Android"; do echo "the site's new version is not live yet $(date -u +%T)"; sleep 60; done
+demo enter; demo clock -e hhmm 0941; demo battery -e level 100 -e plugged false; demo network -e wifi show -e level 4 -e mobile show -e level 4 -e datatype none; demo notifications -e visible false
+adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 > /dev/null 2>&1; sleep 35; shot 0-opened
+adb forward tcp:9222 localabstract:chrome_devtools_remote
+node drive.mjs say "${SAID:-I am a doctor, nurse, engineer, accountant or lawyer, or I write good English}" &
+D=$!; for i in $(seq 1 20); do sleep 3; tap '^Allow$' && break; done; wait $D; echo "alerts asked, exit $?"
+sleep 3; shot alerts-on
+for v in for-you role search jobs; do node drive.mjs open $v; sleep 6; shot $v; done
+bash send.sh "alerts on"
+adb shell input keyevent KEYCODE_HOME; demo exit
+# Our server looks every hour at :19 for a role that fits.
+for i in $(seq 1 ${WAIT_MINUTES:-280}); do
+  adb shell dumpsys notification --noredact > /tmp/n.txt
+  if grep -q "NotificationRecord.*pkg=$P" /tmp/n.txt; then
+    date -u +"notification at %F %T"; grep -A60 "NotificationRecord.*pkg=$P" /tmp/n.txt | grep -E "android.title=|android.text=" | head -4
+    adb shell cmd statusbar expand-notifications; sleep 3; shot notification
+    tap '(New role|roles? fit|new role)'; sleep 20; shot notification-opened; node drive.mjs where; bash send.sh "notified"; exit 0
+  fi
+  [ $((i % 20)) = 0 ] && { date -u +"%T waiting"; bash send.sh waiting; }
+  sleep 60
+done
+bash send.sh "no notification"
