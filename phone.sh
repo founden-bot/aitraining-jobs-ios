@@ -51,7 +51,7 @@ print(json.dumps({'title':'3 new roles fit what you do','body':'Registered Nurse
 echo "several: $SEVERAL"; node drive.mjs push "$SEVERAL"
 adb shell input keyevent KEYCODE_HOME; sleep 2; adb shell cmd statusbar expand-notifications; sleep 3; shot several
 tap 'new roles fit'; sleep 20; shot several-opened; node drive.mjs where; node drive.mjs list; bash send.sh "several"
-[ -n "${PICTURES_ONLY:-}" ] && exit 0
+[ -n "${PICTURES_ONLY:-}" ] && { node drive.mjs forget; bash send.sh "done"; exit 0; } # a test phone never stays on the live list
 # Then any paid work, so that a role the board really gains reaches this phone within hours.
 node drive.mjs change "${THEN:-Any paid AI training work}"; shot changed; bash send.sh "alerts on"
 adb shell input keyevent KEYCODE_HOME; demo exit

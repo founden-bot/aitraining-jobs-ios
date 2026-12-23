@@ -6,6 +6,7 @@
 //   node drive.mjs clear                           closes the app's notifications
 //   node drive.mjs change "<what the person does>" changes what the alerts are for, on /apps
 //   node drive.mjs where                           the address on screen
+//   node drive.mjs forget                          ends this phone's alerts, here and on the live site
 //   node drive.mjs list                            the first words of the list of roles on screen
 const [what, arg] = process.argv.slice(2);
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -54,6 +55,8 @@ if (what === "say") {
   console.log("bar under the menu:", await run(`${BAR}?.className.includes("border-b") ? ${BAR}.textContent : "gone"`), "| push address:", await run(`navigator.serviceWorker.ready.then((r) => r.pushManager.getSubscription()).then((s) => s ? new URL(s.endpoint).host : "none")`));
 } else if (what === "list") {
   console.log("list:", await run(`(() => { const s = document.getElementById("live-roles"); return s ? s.innerText.replace(/\\s+/g, " ").slice(0, 700) + " | top of the list on screen: " + Math.round(s.getBoundingClientRect().top) : "no list"; })()`));
+} else if (what === "forget") {
+  console.log("forgotten by the site:", await run(`navigator.serviceWorker.ready.then((r) => r.pushManager.getSubscription()).then(async (s) => { if (!s) return "no address"; const r = await fetch("/api/v1/app/alerts", { method: "DELETE", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ endpoint: s.endpoint }) }); await s.unsubscribe(); return r.status; })`));
 } else if (what === "clear") {
   console.log("closed:", await run(`navigator.serviceWorker.ready.then((r) => r.getNotifications()).then((l) => (l.forEach((n) => n.close()), l.length))`));
 } else if (what === "push") {
