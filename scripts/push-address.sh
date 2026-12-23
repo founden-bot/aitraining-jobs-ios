@@ -29,9 +29,8 @@ B="$P -configuration Debug -destination id=$DEV -derivedDataPath /tmp/dd CODE_SI
 xcodebuild $B build > /tmp/out/build.log 2>&1 || { grep -E "error:" /tmp/out/build.log | sort -u | head -30; sent "no build"; exit 1; }
 date -u +"built %T"; xcrun simctl install "$DEV" /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app
 codesign -d --entitlements - /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app 2>/dev/null | grep -A3 aps
-xcrun simctl spawn "$DEV" defaults write jobs.aitraining.app alert.on -bool true # with alerts on, the app asks Apple for its address at every launch
 address() { plutil -extract "push\.token" raw "$(xcrun simctl get_app_container "$DEV" jobs.aitraining.app data)/Library/Preferences/jobs.aitraining.app.plist" 2>/dev/null | grep -E '^[0-9a-f]{64,200}$'; }
-for i in $(seq 1 12); do [ -n "$(address)" ] && break; xcrun simctl terminate "$DEV" jobs.aitraining.app > /dev/null 2>&1; xcrun simctl launch "$DEV" jobs.aitraining.app > /dev/null; sleep 12; done
+for i in $(seq 1 12); do [ -n "$(address)" ] && break; xcrun simctl terminate "$DEV" jobs.aitraining.app > /dev/null 2>&1; xcrun simctl launch "$DEV" jobs.aitraining.app -alert.on YES > /dev/null; sleep 12; done # with alerts on, the app asks Apple for its address at every launch
 if [ -z "$(address)" ]; then
   echo "NO ADDRESS on this Mac"
   xcrun simctl spawn "$DEV" log show --last 6m --style compact --predicate 'process == "apsd" AND (messageType == error OR eventMessage CONTAINS[c] "identity" OR eventMessage CONTAINS[c] "activation" OR eventMessage CONTAINS "connect")' 2>/dev/null | cut -c1-260 | awk '!s[substr($0,60)]++' | tail -14
