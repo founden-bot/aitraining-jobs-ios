@@ -1,5 +1,7 @@
 #!/bin/bash
 # The person's way through the app on a phone, and then the wait for what our server sends it.
+# app.apk is our own signed build (the upload key, which the site vouches for in assetlinks.json): Google Play's copy of the
+# same app opens the Play Store instead of itself when it was not installed from there (its copy protection).
 set -uo pipefail
 P=jobs.aitraining.twa
 shot() { adb exec-out screencap -p > "out/$1.png"; echo "picture $1"; }
@@ -22,13 +24,12 @@ demo() { adb shell am broadcast -a com.android.systemui.demo -e command "$@" > /
 adb install -r app.apk; adb shell pm list packages | grep "$P"
 echo 'chrome --disable-fre --no-default-browser-check --no-first-run' > /tmp/flags; adb push /tmp/flags /data/local/tmp/chrome-command-line > /dev/null; adb shell am set-debug-app --persistent com.android.chrome
 adb shell pm verify-app-links --re-verify $P; sleep 8; adb shell pm get-app-links $P | tail -4
-bash send.sh "app installed"
 demo enter; demo clock -e hhmm 0941; demo battery -e level 100 -e plugged false; demo network -e wifi show -e level 4 -e mobile show -e level 4 -e datatype none; demo notifications -e visible false
 adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 > /dev/null 2>&1; sleep 35; shot 0-opened; bash send.sh opened
 adb forward tcp:9222 localabstract:chrome_devtools_remote
 node drive.mjs say "${SAID:-I am a doctor, nurse, engineer, accountant or lawyer, or I write good English}" &
 D=$!; for i in $(seq 1 20); do sleep 3; tap '^Allow$' && break; done; wait $D; echo "alerts asked, exit $?"
-sleep 3; shot alerts-on
+sleep 3; shot alerts-on; bash send.sh asked
 for v in for-you role search jobs; do node drive.mjs open $v; sleep 6; shot $v; done
 bash send.sh "alerts on"
 adb shell input keyevent KEYCODE_HOME; demo exit
