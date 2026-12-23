@@ -27,11 +27,18 @@ adb shell pm verify-app-links --re-verify $P; sleep 8; adb shell pm get-app-link
 demo enter; demo clock -e hhmm 0941; demo battery -e level 100 -e plugged false; demo network -e wifi show -e level 4 -e mobile show -e level 4 -e datatype none; demo notifications -e visible false
 adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 > /dev/null 2>&1; sleep 35; shot 0-opened; bash send.sh opened
 adb forward tcp:9222 localabstract:chrome_devtools_remote
-node drive.mjs say "${SAID:-I am a doctor, nurse, engineer, accountant or lawyer, or I write good English}" &
+node drive.mjs say "${SAID:-Registered nurse, 8 years in intensive care}" &
 D=$!; for i in $(seq 1 20); do sleep 3; tap '^Allow$' && break; done; wait $D; echo "alerts asked, exit $?"
 sleep 3; shot alerts-on; bash send.sh asked
 for v in for-you role search jobs; do node drive.mjs open $v; sleep 6; shot $v; done
-bash send.sh "alerts on"
+# A store picture of the notification: our server's own words for a role that is open today, given to the app's own worker.
+adb shell input keyevent KEYCODE_HOME; sleep 2
+node drive.mjs push '{"title":"New role for you: $60–$70/hr","body":"Registered Nurse at micro1","url":"/jobs/registered-nurse-f55d0a9959a3","tag":"phone-roles"}'
+sleep 2; shot alerts-home; adb shell cmd statusbar expand-notifications; sleep 3; shot alerts; adb shell cmd statusbar collapse; sleep 2
+adb shell am start -n "$(adb shell cmd package resolve-activity --brief $P | tail -1 | tr -d '\r')" > /dev/null; sleep 6
+node drive.mjs clear; bash send.sh "pictures"
+# Then any paid work, so that a role the board really gains reaches this phone within hours.
+node drive.mjs change "${THEN:-Any paid AI training work}"; shot changed; bash send.sh "alerts on"
 adb shell input keyevent KEYCODE_HOME; demo exit
 # Our server looks every hour at :19 for a role that fits.
 for i in $(seq 1 ${WAIT_MINUTES:-280}); do
