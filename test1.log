@@ -1,0 +1,134 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project AITrainingJobs.xcodeproj -scheme AITrainingJobs -destination id=8060E8D6-ADAF-40E7-B4A5-AB3667C76B6F -derivedDataPath /tmp/dd "-only-testing:AITrainingJobsUITests/ScreensTests/test1RolesThatFitThenAlertsThenApply" test-without-building
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:8060E8D6-ADAF-40E7-B4A5-AB3667C76B6F, OS:26.5, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:x86_64, id:8060E8D6-ADAF-40E7-B4A5-AB3667C76B6F, OS:26.5, name:iPhone 17 Pro }
+2026-12-23 15:57:12.550125+0900 AITrainingJobsUITests-Runner[8140:29115] [Default] Running tests...
+2026-12-23 15:57:12.645591+0900 AITrainingJobsUITests-Runner[8140:29581] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-23 15:57:12.689458+0900 AITrainingJobsUITests-Runner[8140:29581] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+objc[8140]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10a0a8310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10a150398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+Test Suite 'Selected tests' started at 2026-12-23 15:57:32.929.
+Test Suite 'AITrainingJobsUITests.xctest' started at 2026-12-23 15:57:32.930.
+Test Suite 'ScreensTests' started at 2026-12-23 15:57:32.930.
+Test Case '-[AITrainingJobsUITests.ScreensTests test1RolesThatFitThenAlertsThenApply]' started.
+    t =     0.00s Start Test at 2026-12-23 15:57:32.932
+    t =     1.23s Set Up
+    t =     1.24s Open jobs.aitraining.app
+    t =     1.24s     Launch jobs.aitraining.app
+2026-12-23 15:57:36.710 xcodebuild[5900:22778] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-23 15:57:36.710 xcodebuild[5900:22778] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    13.09s         Setting up automation session
+    t =    15.62s         Wait for jobs.aitraining.app to idle
+    t =    48.30s Waiting 20.0s for "said" Any to exist
+    t =    49.35s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    49.35s         Checking existence of `"said" Any`
+    t =    68.30s Added attachment named '1-what-do-you-do'
+    t =    68.31s Find the "said" Any
+    t =    68.80s Tap "said" TextField
+    t =    68.80s     Wait for jobs.aitraining.app to idle
+    t =    68.83s     Find the "said" TextField
+    t =    69.22s     Check for interrupting elements affecting "said" TextField
+    t =    69.52s     Synthesize event
+    t =    70.02s     Wait for jobs.aitraining.app to idle
+    t =    74.63s Find the "said" TextField
+    t =    77.33s Find the "said" TextField
+    t =    77.84s Find the "said" TextField
+    t =    78.70s Find the "said" TextField
+    t =    79.26s Type 'ICU nurse, 8 years' into "said" TextField
+    t =    79.26s     Wait for jobs.aitraining.app to idle
+    t =    79.26s     Find the "said" TextField
+    t =    79.77s     Check for interrupting elements affecting "said" TextField
+    t =    83.39s     Synthesize event
+    t =    84.26s     Wait for jobs.aitraining.app to idle
+    t =    84.55s Tap "show" Button
+    t =    84.55s     Wait for jobs.aitraining.app to idle
+    t =    84.56s     Find the "show" Button
+    t =    84.85s     Check for interrupting elements affecting "show" Button
+    t =    84.93s     Synthesize event
+    t =    85.24s     Wait for jobs.aitraining.app to idle
+    t =    86.07s Waiting 60.0s for Cell (Element at index 3) to exist
+    t =    87.15s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 3)`
+    t =    87.15s         Checking existence of `Cell (Element at index 3)`
+    t =    89.44s Added attachment named '2-for-you-offer'
+    t =    89.44s Tap "turn-on" Button
+    t =    89.44s     Wait for jobs.aitraining.app to idle
+    t =    89.45s     Find the "turn-on" Button
+    t =    92.23s     Check for interrupting elements affecting "turn-on" Button
+    t =    92.37s     Synthesize event
+    t =    92.71s     Wait for jobs.aitraining.app to idle
+    t =    92.72s Waiting 10.0s for "Allow" Button to exist
+    t =    93.77s     Checking `Expect predicate `existsNoRetry == 1` for object "Allow" Button`
+    t =    93.77s         Checking existence of `"Allow" Button`
+    t =    96.48s Tap "Allow" Button
+    t =    96.48s     Wait for com.apple.springboard to idle
+    t =    96.62s     Find the "Allow" Button
+    t =    96.72s     Check for interrupting elements affecting "Allow" Button
+    t =    96.89s     Synthesize event
+    t =    97.50s     Wait for com.apple.springboard to idle
+    t =   101.84s Added attachment named '3-for-you'
+    t =   101.84s Tap "Alerts" Button
+    t =   101.84s     Wait for jobs.aitraining.app to idle
+    t =   101.85s     Find the "Alerts" Button
+    t =   102.02s     Check for interrupting elements affecting "bell" Button
+    t =   102.11s     Synthesize event
+    t =   102.67s     Wait for jobs.aitraining.app to idle
+    t =   105.39s Added attachment named '5-alerts'
+    t =   105.39s Tap "For you" Button
+    t =   105.39s     Wait for jobs.aitraining.app to idle
+    t =   105.39s     Find the "For you" Button
+    t =   105.50s     Check for interrupting elements affecting "person.crop.circle.badge.checkmark" Button
+    t =   105.55s     Synthesize event
+    t =   105.89s     Wait for jobs.aitraining.app to idle
+    t =   107.22s Checking existence of `Cell (First Match)`
+    t =   107.35s Tap Cell (First Match)
+    t =   107.35s     Wait for jobs.aitraining.app to idle
+    t =   107.35s     Find the Cell (First Match)
+    t =   107.53s     Check for interrupting elements affecting Cell
+    t =   107.66s     Synthesize event
+    t =   107.97s     Wait for jobs.aitraining.app to idle
+    t =   137.99s Waiting 10.0s for "apply" Button to exist
+    t =   139.01s     Checking `Expect predicate `existsNoRetry == 1` for object "apply" Button`
+    t =   139.02s         Checking existence of `"apply" Button`
+    t =   139.66s Added attachment named '4-role'
+    t =   139.68s Tap Button (Element at index 0)
+    t =   139.68s     Wait for jobs.aitraining.app to idle
+    t =   140.14s     Find the Button (Element at index 0)
+    t =   140.28s     Check for interrupting elements affecting "BackButton" Button
+    t =   140.38s     Synthesize event
+    t =   140.72s     Wait for jobs.aitraining.app to idle
+    t =   141.92s Tap "All jobs" Button
+    t =   141.92s     Wait for jobs.aitraining.app to idle
+    t =   141.94s     Find the "All jobs" Button
+    t =   142.05s     Check for interrupting elements affecting "briefcase" Button
+    t =   142.12s     Synthesize event
+    t =   142.44s     Wait for jobs.aitraining.app to idle
+    t =   144.76s Waiting 60.0s for Cell (Element at index 3) to exist
+    t =   145.82s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 3)`
+    t =   145.82s         Checking existence of `Cell (Element at index 3)`
+    t =   147.24s Added attachment named '6-all-jobs'
+    t =   147.24s Tap "About" Button
+    t =   147.24s     Wait for jobs.aitraining.app to idle
+    t =   147.24s     Find the "About" Button
+    t =   147.51s     Check for interrupting elements affecting "info.circle" Button
+    t =   147.65s     Synthesize event
+    t =   147.98s     Wait for jobs.aitraining.app to idle
+    t =   150.70s Added attachment named '7-about'
+    t =   150.71s Tear Down
+Test Case '-[AITrainingJobsUITests.ScreensTests test1RolesThatFitThenAlertsThenApply]' passed (151.182 seconds).
+Test Suite 'ScreensTests' passed at 2026-12-23 16:00:04.115.
+	 Executed 1 test, with 0 failures (0 unexpected) in 151.182 (151.185) seconds
+Test Suite 'AITrainingJobsUITests.xctest' passed at 2026-12-23 16:00:04.116.
+	 Executed 1 test, with 0 failures (0 unexpected) in 151.182 (151.186) seconds
+Test Suite 'Selected tests' passed at 2026-12-23 16:00:04.116.
+	 Executed 1 test, with 0 failures (0 unexpected) in 151.182 (151.187) seconds
+2026-12-23 16:00:06.030 xcodebuild[5900:22778] [MT] IDETestOperationsObserverDebug: 226.439 elapsed -- Testing started completed.
+2026-12-23 16:00:06.030 xcodebuild[5900:22778] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-23 16:00:06.030 xcodebuild[5900:22778] [MT] IDETestOperationsObserverDebug: 226.439 sec, +226.439 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/dd/Logs/Test/Test-AITrainingJobs-2026.12.23_15-56-15-+0900.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

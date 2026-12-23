@@ -1,0 +1,19 @@
+Wed Dec 23 06:50:42 UTC 2026
+26.7.3 arm64 virtual=1 Apple M1 (Virtual) VirtualMac2,1
+Xcode 26.6
+walk exit 0
+NO ADDRESS on this Mac
+2026-12-23 16:03:18.253 Df apsd[1402:1eba] [com.apple.apsd:stream] <APSNWTCPStream: 0x1013a1080>: we have an identity available, connect to server!
+2026-12-23 16:03:18.253 Df apsd[1402:1eba] [com.apple.apsd:stream] <APSNWTCPStream: 0x1013a1080> _connectToServerWithPeerName: courier.sandbox.push.apple.com and port: 5223 forceWWANInterface? NO
+2026-12-23 16:03:18.254 Df apsd[1402:11128] [com.apple.network:connection] [C2591 Hostname#b1fbd442:5223 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.000s
+2026-12-23 16:03:18.254 Df apsd[1402:11128] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C2591] reporting state preparing
+2026-12-23 16:03:18.258 Df apsd[1402:11128] [com.apple.network:connection] [C2591.1.1 IPv4#10374142:5223 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.004s
+2026-12-23 16:03:18.305 Df apsd[1402:11128] [com.apple.network:connection] nw_flow_connected [C2591.1.1 IPv4#10374142:5223 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (socket)
+2026-12-23 16:03:18.359 Df apsd[1402:11128] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C2591.1.1:1][0x1011839e0] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) al
+2026-12-23 16:03:18.359 Df apsd[1402:11128] [com.apple.network:connection] nw_flow_connected [C2591.1.1 IPv4#10374142:5223 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+2026-12-23 16:03:18.360 Df apsd[1402:11128] [com.apple.network:connection] [C2591.1.1 IPv4#10374142:5223 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.106s
+2026-12-23 16:03:18.360 Df apsd[1402:11128] [com.apple.network:connection] [C2591.1 Hostname#b1fbd442:5223 ready resolver (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.106s
+2026-12-23 16:03:18.362 Df apsd[1402:11128] [com.apple.network:connection] nw_flow_connected [C2591 IPv4#10374142:5223 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (endpoint_flow)
+2026-12-23 16:03:18.362 Df apsd[1402:11128] [com.apple.network:connection] [C2591 IPv4#10374142:5223 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.108s
+2026-12-23 16:03:18.362 Df apsd[1402:11128] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C2591] reporting state ready
+2026-12-23 16:03:18.363 Df apsd[1402:1eba] [com.apple.apsd:stream] <APSNWTCPStream: 0x1013a1080>: Current connection is offloaded? NO
