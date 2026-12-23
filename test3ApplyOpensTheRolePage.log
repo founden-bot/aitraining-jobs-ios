@@ -1,0 +1,61 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project AITrainingJobs.xcodeproj -scheme AITrainingJobs -destination id=5BE88E82-DDE6-4997-8300-42700B0FD914 -derivedDataPath /tmp/dd "-only-testing:AITrainingJobsUITests/ScreensTests/test3ApplyOpensTheRolePage" -resultBundlePath /tmp/test3ApplyOpensTheRolePage.xcresult test-without-building
+
+Writing result bundle at path:
+	/tmp/test3ApplyOpensTheRolePage.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:5BE88E82-DDE6-4997-8300-42700B0FD914, OS:26.5, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:x86_64, id:5BE88E82-DDE6-4997-8300-42700B0FD914, OS:26.5, name:iPhone 17 Pro Max }
+2026-12-23 01:49:42.956062+0000 AITrainingJobsUITests-Runner[85075:471308] [Default] Running tests...
+2026-12-23 01:49:43.052554+0000 AITrainingJobsUITests-Runner[85075:471478] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-23 01:49:44.103.
+Test Suite 'AITrainingJobsUITests.xctest' started at 2026-12-23 01:49:44.104.
+Test Suite 'ScreensTests' started at 2026-12-23 01:49:44.104.
+Test Case '-[AITrainingJobsUITests.ScreensTests test3ApplyOpensTheRolePage]' started.
+    t =     0.00s Start Test at 2026-12-23 01:49:44.105
+    t =     0.05s Set Up
+    t =     0.06s Open jobs.aitraining.app
+    t =     0.06s     Launch jobs.aitraining.app
+2026-12-23 01:49:44.311 xcodebuild[84471:469893] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-23 01:49:44.311 xcodebuild[84471:469893] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-23 01:49:44.212649+0000 AITrainingJobsUITests-Runner[85075:471468] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+objc[85075]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10b58c310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10a10c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     3.41s         Setting up automation session
+    t =     5.01s         Wait for jobs.aitraining.app to idle
+    t =     7.12s Waiting 60.0s for Cell (Element at index 3) to exist
+    t =     8.16s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 3)`
+    t =     8.16s         Checking existence of `Cell (Element at index 3)`
+    t =     8.38s Tap Cell (Element at index 2)
+    t =     8.38s     Wait for jobs.aitraining.app to idle
+    t =     8.39s     Find the Cell (Element at index 2)
+    t =     8.47s     Check for interrupting elements affecting Cell
+    t =     8.54s     Synthesize event
+    t =     8.87s     Wait for jobs.aitraining.app to idle
+    t =     8.99s Tap "apply" Button
+    t =     8.99s     Wait for jobs.aitraining.app to idle
+    t =    10.01s     Find the "apply" Button
+    t =    10.65s     Check for interrupting elements affecting "apply" Button
+    t =    10.76s     Synthesize event
+    t =    11.06s     Wait for jobs.aitraining.app to idle
+    t =    11.07s Wait for com.apple.mobilesafari to become Running Foreground
+    t =    23.82s Added attachment named '10-role-page'
+    t =    23.82s Tear Down
+Test Case '-[AITrainingJobsUITests.ScreensTests test3ApplyOpensTheRolePage]' passed (24.065 seconds).
+Test Suite 'ScreensTests' passed at 2026-12-23 01:50:08.171.
+	 Executed 1 test, with 0 failures (0 unexpected) in 24.065 (24.067) seconds
+Test Suite 'AITrainingJobsUITests.xctest' passed at 2026-12-23 01:50:08.171.
+	 Executed 1 test, with 0 failures (0 unexpected) in 24.065 (24.067) seconds
+Test Suite 'Selected tests' passed at 2026-12-23 01:50:08.171.
+	 Executed 1 test, with 0 failures (0 unexpected) in 24.065 (24.068) seconds
+2026-12-23 01:50:08.656 xcodebuild[84471:469893] [MT] IDETestOperationsObserverDebug: 29.364 elapsed -- Testing started completed.
+2026-12-23 01:50:08.656 xcodebuild[84471:469893] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-23 01:50:08.656 xcodebuild[84471:469893] [MT] IDETestOperationsObserverDebug: 29.364 sec, +29.364 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/test3ApplyOpensTheRolePage.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

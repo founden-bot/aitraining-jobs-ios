@@ -1,0 +1,45 @@
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs.xcodeproj
+== archive
+archive exit 0
+	[Key] aps-environment
+	[Value]
+		[String] production
+-rw-r--r--  1 runner  wheel  245883 Dec 23 01:45 /tmp/out/AITrainingJobs.ipa
+== simulator
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to boot device in current state: Booted
+test1RolesThatFitThenAlertsThenApply exit 0
+no push address on this simulator
+{
+  "alert.lastCheck" => 2026-12-23 01:48:16 +0000
+  "alert.on" => true
+  "alert.pushed" => false
+  "saved.roles" => {length = 2, bytes = 0x5b5d}
+  "watch" => {length = 302, bytes = 0x7b226c6162656c223a22494355206e75 ... 207965617273227d}
+  "watch.country" => "US"
+}
+2026-12-23 01:48:17.114 Df AITrainingJobs[80870:705a4] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1060e0200> (556F6F9A-786D-4DFE-9E92-10A890CB1C5C)
+2026-12-23 01:48:39.763 Df apsd[78964:6ebe9] [com.apple.apsd:topicManager] <APSTopicManager: 0x1040a4780; development; 0>: removing topic jobs.aitraining.app for connection server <APSConnectionServer: 0x1043b8140; development/com.apple.aps.usernotifications.dev/SpringBoard 0>
+2026-12-23 01:48:39.763 Df apsd[78964:6ebe9] [com.apple.apsd:topicManager] <APSTopicManager: 0x1040a4780; development; 0>: recategorizing topic jobs.aitraining.app from enabled to none
+2026-12-23 01:48:39.763 Df apsd[78964:6ebe9] [com.apple.apsd:connectionServer] <APSConnectionServer: 0x1043b8140; development/com.apple.aps.usernotifications.dev/SpringBoard 0>: connection set opportuntistic topics (jobs.aitraining.app)
+2026-12-23 01:48:39.763 Df apsd[78964:6ebe9] [com.apple.apsd:topicManager] <APSTopicManager: 0x1040a4780; development; 0>: adding topics (jobs.aitraining.app) for connection server <APSConnectionServer: 0x1043b8140; development/com.apple.aps.usernotifications.dev/SpringBoard 0>
+2026-12-23 01:48:39.763 Df apsd[78964:6ebe9] [com.apple.apsd:topicManager] <APSTopicManager: 0x1040a4780; development; 0>: adding topic jobs.aitraining.app ({length = 20, bytes = 0x5c1835300a85bd715e0a93c1d88d7e18c2df1341}) for connection server <APSConnectionServer: 0x1043b8140; development/com.app
+2026-12-23 01:48:39.763 Df apsd[78964:6ebe9] [com.apple.apsd:topicManager] <APSTopicManager: 0x1040a4780; development; 0>: recategorizing topic jobs.aitraining.app from none to opportunistic
+2026-12-23 01:48:39.763 Df apsd[78964:6ebe9] [com.apple.apsd:topicManager] <APSTopicManager: 0x1040a4780; development; 0>: calculated change type for jobs.aitraining.app {newTopicFilter: 2, previouslyChosenTopicFilter: 0, previousServerTopicFilter: 0 change: NewlyEnabled}
+2026-12-23 01:48:39.764 Df apsd[78964:6ebe9] [com.apple.apsd:topicManager] <APSTopicManager: 0x1040a4780; development; 0>: completed transaction - calculated change NewlyEnabled {topics changed: (
+    "<APSTopicState: 0x1040865c0> connectionServer=<APSConnectionServer: 0x1043b8140; development/com.apple.aps.usernotifications.dev/SpringBoard 0>, topicName=jobs.aitraining.app, topicHash={length = 20, bytes = 0x5c1835300a85bd715e0a93c1d88d7e18c2df1341}, attributes=<<APSTopicAttributes: 0x1042355
+    "<APSTopicState: 0x104086d80> connectionServer=<APSConnectionServer: 0x1043b8140; development/com.apple.aps.usernotifications.dev/SpringBoard 0>, topicName=jobs.aitraining.app, topicHash={length = 20, bytes = 0x5c1835300a85bd715e0a93c1d88d7e18c2df1341}, attributes=<<APSTopicAttributes: 0x104235e
+)}
+Notification sent to 'jobs.aitraining.app'
+Notification sent to 'jobs.aitraining.app'
+test2ANotificationOpensItsRole exit 0
+/tmp/steps.sh: line 30: 83034 Terminated: 15          ( for i in 1 2 3 4 5 6 7 8;
+do
+    sleep 12; xcrun simctl push "$DEV" jobs.aitraining.app scripts/notification.json; sleep 2; xcrun simctl io "$DEV" screenshot "/tmp/out/push-$i.png" > /dev/null 2>&1;
+done )
+test3ApplyOpensTheRolePage exit 0
+still no push address
+exit 0 after 309 s
