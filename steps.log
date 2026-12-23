@@ -1,0 +1,19 @@
+Wed Dec 23 07:07:27 UTC 2026
+26.7.3 x86_64 virtual=1 Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz Macmini6,2
+Xcode 26.6
+built 07:19:45
+NO ADDRESS on this Mac
+2026-12-23 16:24:13.648 Df apsd[4906:d2b8] [com.apple.network:connection] nw_flow_connected [C5360.1.1 IPv4#1bb0ca00:5223 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (socket)
+2026-12-23 16:24:13.727 Df apsd[4906:d2b8] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C5360.1.1:1][0x107f34890] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alp
+2026-12-23 16:24:13.727 Df apsd[4906:d2b8] [com.apple.network:connection] nw_flow_connected [C5360.1.1 IPv4#1bb0ca00:5223 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+2026-12-23 16:24:13.727 Df apsd[4906:d2b8] [com.apple.network:connection] [C5360.1.1 IPv4#1bb0ca00:5223 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.155s
+2026-12-23 16:24:13.727 Df apsd[4906:d2b8] [com.apple.network:connection] [C5360.1 Hostname#e762e966:5223 ready resolver (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.155s
+2026-12-23 16:24:13.728 Df apsd[4906:d2b8] [com.apple.network:connection] nw_flow_connected [C5360 IPv4#1bb0ca00:5223 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (endpoint_flow)
+2026-12-23 16:24:13.728 Df apsd[4906:d2b8] [com.apple.network:connection] [C5360 IPv4#1bb0ca00:5223 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.155s
+2026-12-23 16:24:13.728 Df apsd[4906:d2b8] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C5360] reporting state ready
+2026-12-23 16:24:13.730 Df apsd[4906:4dad] [com.apple.apsd:courier] <APSUserCourier 0x1089154a0 development 0> begin tracking protocol connection <APSCourierConnectionProtocolConnection: 0x108a20ac0; NonCellular>
+2026-12-23 16:24:13.739 Df apsd[4906:4dad] [com.apple.apsd:courier] <APSUserCourier 0x1089154a0 development 0> clearing tracking of protocol connection <APSCourierConnectionProtocolConnection: 0x108a20ac0; NonCellular>
+2026-12-23 16:24:13.754 Df apsd[4906:d2b8] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C5360] reporting state cancelled
+2026-12-23 16:24:13.761 Df apsd[4906:d2b8] [com.apple.network:connection] [C5361 Hostname#ebacf548:5223 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.001s
+2026-12-23 16:24:13.761 Df apsd[4906:d2b8] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C5361] reporting state preparing
+2026-12-23 16:24:13.766 Df apsd[4906:d2b8] [com.apple.network:connection] [C5361.1.1 IPv4#1bb0ca00:5223 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.006s
