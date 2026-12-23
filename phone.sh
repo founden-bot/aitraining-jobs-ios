@@ -22,9 +22,9 @@ demo() { adb shell am broadcast -a com.android.systemui.demo -e command "$@" > /
 adb install -r app.apk; adb shell pm list packages | grep "$P"
 echo 'chrome --disable-fre --no-default-browser-check --no-first-run' > /tmp/flags; adb push /tmp/flags /data/local/tmp/chrome-command-line > /dev/null; adb shell am set-debug-app --persistent com.android.chrome
 adb shell pm verify-app-links --re-verify $P; sleep 8; adb shell pm get-app-links $P | tail -4
-until curl -s https://aitraining.jobs/apps | grep -q "app for iPhone and Android"; do echo "the site's new version is not live yet $(date -u +%T)"; sleep 60; done
+bash send.sh "app installed"
 demo enter; demo clock -e hhmm 0941; demo battery -e level 100 -e plugged false; demo network -e wifi show -e level 4 -e mobile show -e level 4 -e datatype none; demo notifications -e visible false
-adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 > /dev/null 2>&1; sleep 35; shot 0-opened
+adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 > /dev/null 2>&1; sleep 35; shot 0-opened; bash send.sh opened
 adb forward tcp:9222 localabstract:chrome_devtools_remote
 node drive.mjs say "${SAID:-I am a doctor, nurse, engineer, accountant or lawyer, or I write good English}" &
 D=$!; for i in $(seq 1 20); do sleep 3; tap '^Allow$' && break; done; wait $D; echo "alerts asked, exit $?"
