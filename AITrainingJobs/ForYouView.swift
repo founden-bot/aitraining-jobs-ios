@@ -38,7 +38,7 @@ final class ForYouModel {
             Task { await Alerts.sync() }
             return true
         } catch {
-            if mine == generation { self.error = error.localizedDescription }
+            if mine == generation, (error as? URLError)?.code != .cancelled { self.error = error.localizedDescription }
             return false
         }
     }
@@ -107,13 +107,14 @@ struct ForYouView: View {
             guard let since = store.alertedSince else { return }
             path = []
             await model.showAlerted(since: since)
-            store.alertedSince = nil
+            if !Task.isCancelled { store.alertedSince = nil }
         }
         .task(id: store.linkedWords) {
             guard let words = store.linkedWords else { return }
             path = []
             _ = await model.say(words, country: store.country.isEmpty ? "ALL" : store.country)
-            store.linkedWords = nil
+            // iOS may take the screen down and put it back as the app starts: the words then wait for its next try.
+            if !Task.isCancelled { store.linkedWords = nil }
         }
     }
 
