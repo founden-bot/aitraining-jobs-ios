@@ -190,6 +190,12 @@ final class ScreensTests: XCTestCase {
         keep("30-new-roles")
         app.buttons["Show all"].firstMatch.tap()
         XCTAssertTrue(heading.waitForNonExistence(timeout: 20), "and every role is back")
+        app.open(link("new", "since", "2099-01-01"))
+        let early = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", "Roles first listed from January 1")).firstMatch
+        XCTAssertTrue(early.waitForExistence(timeout: 60), "opened before its first day, the link says when it starts")
+        keep("31-before-the-first-day")
+        app.buttons["Show all"].firstMatch.tap()
+        XCTAssertTrue(app.cells.element(boundBy: 4).waitForExistence(timeout: 60), "every role is listed again")
         app.open(link("new", "since", "not-a-day"))
         sleep(2)
         XCTAssertFalse(heading.exists, "a link that names no day changes nothing")

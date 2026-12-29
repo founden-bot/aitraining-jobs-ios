@@ -78,7 +78,12 @@ struct BoardView: View {
                 if let error = model.error, model.roles.isEmpty {
                     ContentUnavailableView("Could not load roles", systemImage: "wifi.exclamationmark", description: Text(error))
                 } else if !model.loading && model.roles.isEmpty {
-                    ContentUnavailableView("No roles match", systemImage: "magnifyingglass", description: Text("Try fewer filters or another search."))
+                    if let since = model.filter.since, let day = RoleFilter.date(since), day > Date() {
+                        // The link of an App Store event can be opened before its first day.
+                        ContentUnavailableView("Starts \(RoleFilter.said(since))", systemImage: "calendar", description: Text("Roles first listed from \(RoleFilter.said(since)) on gather here as they open. Until then, Show all lists every open role."))
+                    } else {
+                        ContentUnavailableView("No roles match", systemImage: "magnifyingglass", description: Text("Try fewer filters or another search."))
+                    }
                 }
 
                 ForEach(model.roles) { role in
