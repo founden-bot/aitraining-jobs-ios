@@ -1,0 +1,6 @@
+coding|Software engineer
+medicine|Physician or nurse
+law|Attorney or paralegal
+finance|Accountant or financial analyst
+science|Biologist, chemist, physicist or mathematician
+languages|Translator or linguist
