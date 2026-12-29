@@ -1,0 +1,133 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project AITrainingJobs.xcodeproj -scheme AITrainingJobs -destination id=841ABD24-B6C9-421B-A1DA-AF75DFD7C874 -derivedDataPath /tmp/dd "-only-testing:AITrainingJobsUITests/ScreensTests/test6NewRolesLinkAndOwnWordsKept" -resultBundlePath /tmp/ipad-test6NewRolesLinkAndOwnWordsKept.xcresult test-without-building
+
+Writing result bundle at path:
+	/tmp/ipad-test6NewRolesLinkAndOwnWordsKept.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:841ABD24-B6C9-421B-A1DA-AF75DFD7C874, OS:26.5, name:iPad Pro 13-inch (M5) }
+{ platform:iOS Simulator, arch:x86_64, id:841ABD24-B6C9-421B-A1DA-AF75DFD7C874, OS:26.5, name:iPad Pro 13-inch (M5) }
+2026-12-29 16:16:15.916246+0000 AITrainingJobsUITests-Runner[30596:616399] [Default] Running tests...
+2026-12-29 16:16:15.978795+0000 AITrainingJobsUITests-Runner[30596:616399] [UIKit App Config] Update the Info.plist: Launch screens will soon be required.
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-29 16:16:17.198.
+Test Suite 'AITrainingJobsUITests.xctest' started at 2026-12-29 16:16:17.199.
+Test Suite 'ScreensTests' started at 2026-12-29 16:16:17.199.
+Test Case '-[AITrainingJobsUITests.ScreensTests test6NewRolesLinkAndOwnWordsKept]' started.
+    t =     0.00s Start Test at 2026-12-29 16:16:17.200
+    t =     0.04s Set Up
+2026-12-29 16:16:17.597 xcodebuild[30556:616139] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 16:16:17.597 xcodebuild[30556:616139] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     0.04s Open jobs.aitraining.app
+    t =     0.05s     Launch jobs.aitraining.app
+objc[30596]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1062a8310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x1059ec398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     3.59s         Setting up automation session
+    t =     5.79s         Wait for jobs.aitraining.app to idle
+    t =     8.39s Open jobs.aitraining.app with URL aitrainingjobs://new?since=2026-12-22
+    t =     8.39s     Launch jobs.aitraining.app
+2026-12-29 16:16:25.593 xcodebuild[30556:616139] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 16:16:25.593 xcodebuild[30556:616139] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     9.51s         Setting up automation session
+    t =    11.18s         Wait for jobs.aitraining.app to idle
+    t =    15.17s Waiting 30.0s for StaticText (First Match) to exist
+    t =    16.22s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    16.22s         Checking existence of `StaticText (First Match)`
+    t =    16.54s Waiting 60.0s for Cell (Element at index 4) to exist
+    t =    17.57s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 4)`
+    t =    17.57s         Checking existence of `Cell (Element at index 4)`
+    t =    18.99s Added attachment named '30-new-roles'
+    t =    19.00s Tap "Show all" Button
+    t =    19.00s     Wait for jobs.aitraining.app to idle
+    t =    19.00s     Find the "Show all" Button
+    t =    19.17s     Check for interrupting elements affecting "since" Button
+    t =    19.32s         Wait for com.apple.springboard to idle
+    t =    19.37s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    19.37s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    19.38s     Synthesize event
+    t =    19.69s     Wait for jobs.aitraining.app to idle
+    t =    20.01s Waiting 20.0s for StaticText (First Match) to not exist
+    t =    21.05s     Checking `Expect predicate `existsNoRetry == 0` for object StaticText (First Match)`
+    t =    21.05s         Checking existence of `StaticText (First Match)`
+    t =    21.34s Open jobs.aitraining.app with URL aitrainingjobs://new?since=2099-01-01
+    t =    21.34s     Launch jobs.aitraining.app
+2026-12-29 16:16:38.542 xcodebuild[30556:616139] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 16:16:38.542 xcodebuild[30556:616139] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    21.86s         Setting up automation session
+    t =    23.71s         Wait for jobs.aitraining.app to idle
+    t =    27.39s Waiting 60.0s for StaticText (First Match) to exist
+    t =    28.42s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    28.42s         Checking existence of `StaticText (First Match)`
+    t =    29.02s Added attachment named '31-before-the-first-day'
+    t =    29.02s Tap "Show all" Button
+    t =    29.02s     Wait for jobs.aitraining.app to idle
+    t =    29.09s     Find the "Show all" Button
+    t =    29.24s     Check for interrupting elements affecting "since" Button
+    t =    29.32s         Wait for com.apple.springboard to idle
+    t =    29.37s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    29.37s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    29.38s     Synthesize event
+    t =    29.69s     Wait for jobs.aitraining.app to idle
+    t =    29.70s Waiting 60.0s for Cell (Element at index 4) to exist
+    t =    30.75s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 4)`
+    t =    30.75s         Checking existence of `Cell (Element at index 4)`
+    t =    30.89s Open jobs.aitraining.app with URL aitrainingjobs://new?since=not-a-day
+    t =    30.89s     Launch jobs.aitraining.app
+2026-12-29 16:16:48.094 xcodebuild[30556:616139] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 16:16:48.094 xcodebuild[30556:616139] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    31.73s         Setting up automation session
+    t =    33.85s         Wait for jobs.aitraining.app to idle
+    t =    38.48s Checking existence of `StaticText (First Match)`
+    t =    39.00s Checking existence of `"For you" Button`
+    t =    39.33s Tap "For you" Button
+    t =    39.33s     Wait for jobs.aitraining.app to idle
+    t =    39.39s     Find the "For you" Button
+    t =    39.43s     Check for interrupting elements affecting "person.crop.circle.badge.checkmark" Button
+    t =    39.53s         Wait for com.apple.springboard to idle
+    t =    39.58s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    39.58s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    39.59s     Synthesize event
+    t =    39.91s     Wait for jobs.aitraining.app to idle
+    t =    40.69s Waiting 4.0s for "said" Any to exist
+    t =    41.70s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    41.70s         Checking existence of `"said" Any`
+    t =    42.40s         Capturing element debug description
+    t =    42.70s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    42.70s         Checking existence of `"said" Any`
+    t =    43.46s         Capturing element debug description
+    t =    43.75s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    43.75s         Checking existence of `"said" Any`
+    t =    44.21s         Capturing element debug description
+    t =    44.70s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    44.70s         Checking existence of `"said" Any`
+    t =    45.02s         Capturing element debug description
+    t =    45.02s     Checking existence of `"said" Any`
+    t =    45.66s Collecting debug information to assist test failure triage
+    t =    45.66s     Requesting snapshot of accessibility hierarchy for app with pid 32092
+    t =    45.80s Waiting 60.0s for "change" Button to exist
+    t =    46.83s     Checking `Expect predicate `existsNoRetry == 1` for object "change" Button`
+    t =    46.83s         Checking existence of `"change" Button`
+    t =    46.96s Open jobs.aitraining.app with URL aitrainingjobs://for-you?say=Forklift%20driver
+    t =    46.96s     Launch jobs.aitraining.app
+2026-12-29 16:17:04.161 xcodebuild[30556:616139] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 16:17:04.161 xcodebuild[30556:616139] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    47.60s         Setting up automation session
+    t =    49.55s         Wait for jobs.aitraining.app to idle
+    t =    55.69s Checking existence of `"Forklift driver" StaticText`
+    t =    55.91s Tear Down
+Test Case '-[AITrainingJobsUITests.ScreensTests test6NewRolesLinkAndOwnWordsKept]' passed (56.183 seconds).
+Test Suite 'ScreensTests' passed at 2026-12-29 16:17:13.383.
+	 Executed 1 test, with 0 failures (0 unexpected) in 56.183 (56.184) seconds
+Test Suite 'AITrainingJobsUITests.xctest' passed at 2026-12-29 16:17:13.384.
+	 Executed 1 test, with 0 failures (0 unexpected) in 56.183 (56.185) seconds
+Test Suite 'Selected tests' passed at 2026-12-29 16:17:13.384.
+	 Executed 1 test, with 0 failures (0 unexpected) in 56.183 (56.186) seconds
+2026-12-29 16:17:13.853 xcodebuild[30556:616139] [MT] IDETestOperationsObserverDebug: 60.529 elapsed -- Testing started completed.
+2026-12-29 16:17:13.853 xcodebuild[30556:616139] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-29 16:17:13.853 xcodebuild[30556:616139] [MT] IDETestOperationsObserverDebug: 60.529 sec, +60.529 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/ipad-test6NewRolesLinkAndOwnWordsKept.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

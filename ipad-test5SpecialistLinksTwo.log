@@ -1,0 +1,273 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project AITrainingJobs.xcodeproj -scheme AITrainingJobs -destination id=841ABD24-B6C9-421B-A1DA-AF75DFD7C874 -derivedDataPath /tmp/dd "-only-testing:AITrainingJobsUITests/ScreensTests/test5SpecialistLinksTwo" -resultBundlePath /tmp/ipad-test5SpecialistLinksTwo.xcresult test-without-building
+
+Writing result bundle at path:
+	/tmp/ipad-test5SpecialistLinksTwo.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:841ABD24-B6C9-421B-A1DA-AF75DFD7C874, OS:26.5, name:iPad Pro 13-inch (M5) }
+{ platform:iOS Simulator, arch:x86_64, id:841ABD24-B6C9-421B-A1DA-AF75DFD7C874, OS:26.5, name:iPad Pro 13-inch (M5) }
+2026-12-29 16:14:33.505050+0000 AITrainingJobsUITests-Runner[25679:604297] [Default] Running tests...
+2026-12-29 16:14:33.546809+0000 AITrainingJobsUITests-Runner[25679:604297] [UIKit App Config] Update the Info.plist: Launch screens will soon be required.
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-29 16:14:34.675.
+Test Suite 'AITrainingJobsUITests.xctest' started at 2026-12-29 16:14:34.676.
+Test Suite 'ScreensTests' started at 2026-12-29 16:14:34.676.
+Test Case '-[AITrainingJobsUITests.ScreensTests test5SpecialistLinksTwo]' started.
+    t =     0.00s Start Test at 2026-12-29 16:14:34.678
+    t =     0.03s Set Up
+    t =     0.04s Open jobs.aitraining.app
+    t =     0.04s     Launch jobs.aitraining.app
+2026-12-29 16:14:34.848 xcodebuild[25128:602931] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 16:14:34.848 xcodebuild[25128:602931] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.89s         Setting up automation session
+objc[25679]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x107dc0310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x107d44398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     4.25s         Wait for jobs.aitraining.app to idle
+    t =     6.58s Waiting 30.0s for "said" Any to exist
+    t =     7.60s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =     7.61s         Checking existence of `"said" Any`
+    t =     7.87s Open jobs.aitraining.app with URL aitrainingjobs://for-you?say=Accountant%20or%20financial%20analyst
+    t =     7.88s     Launch jobs.aitraining.app
+2026-12-29 16:14:42.567 xcodebuild[25128:602931] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 16:14:42.567 xcodebuild[25128:602931] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     8.82s         Setting up automation session
+    t =    11.12s         Wait for jobs.aitraining.app to idle
+    t =    13.75s Waiting 60.0s for "Accountant or financial analyst" StaticText to exist
+    t =    14.78s     Checking `Expect predicate `existsNoRetry == 1` for object "Accountant or financial analyst" StaticText`
+    t =    14.78s         Checking existence of `"Accountant or financial analyst" StaticText`
+    t =    15.20s Waiting 60.0s for Cell (Element at index 3) to exist
+    t =    16.22s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 3)`
+    t =    16.22s         Checking existence of `Cell (Element at index 3)`
+    t =    17.63s Added attachment named '20-finance-you'
+    t =    17.63s Checking existence of `Cell (First Match)`
+    t =    17.74s Tap Cell (First Match)
+    t =    17.74s     Wait for jobs.aitraining.app to idle
+    t =    17.74s     Find the Cell (First Match)
+    t =    17.85s     Check for interrupting elements affecting Cell
+    t =    17.94s         Wait for com.apple.springboard to idle
+    t =    17.99s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    17.99s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    18.00s     Synthesize event
+    t =    18.32s     Wait for jobs.aitraining.app to idle
+    t =    18.54s Waiting 10.0s for "apply" Button to exist
+    t =    19.57s     Checking `Expect predicate `existsNoRetry == 1` for object "apply" Button`
+    t =    19.57s         Checking existence of `"apply" Button`
+    t =    21.15s Added attachment named '20-finance-role'
+    t =    21.15s Tap Button (Element at index 0)
+    t =    21.15s     Wait for jobs.aitraining.app to idle
+    t =    21.15s     Find the Button (Element at index 0)
+    t =    21.25s     Check for interrupting elements affecting "BackButton" Button
+    t =    21.34s         Wait for com.apple.springboard to idle
+    t =    21.37s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    21.37s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    21.38s     Synthesize event
+    t =    21.69s     Wait for jobs.aitraining.app to idle
+    t =    22.32s Tap "change" Button
+    t =    22.32s     Wait for jobs.aitraining.app to idle
+    t =    22.33s     Find the "change" Button
+    t =    22.55s     Check for interrupting elements affecting "change" Button
+    t =    22.66s         Wait for com.apple.springboard to idle
+    t =    22.69s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    22.69s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    22.70s     Synthesize event
+    t =    23.01s     Wait for jobs.aitraining.app to idle
+    t =    23.47s Waiting 10.0s for "said" Any to exist
+    t =    24.51s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    24.51s         Checking existence of `"said" Any`
+    t =    26.08s Added attachment named '20-finance-say'
+    t =    26.08s Tap "Cancel" Button
+    t =    26.08s     Wait for jobs.aitraining.app to idle
+    t =    26.09s     Find the "Cancel" Button
+    t =    26.23s     Check for interrupting elements affecting "Cancel" Button
+    t =    26.37s         Wait for com.apple.springboard to idle
+    t =    26.42s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    26.42s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    26.43s     Synthesize event
+    t =    26.75s     Wait for jobs.aitraining.app to idle
+    t =    27.42s Checking existence of `"Alerts" Button`
+    t =    27.72s Tap "Alerts" Button
+    t =    27.72s     Wait for jobs.aitraining.app to idle
+    t =    27.72s     Find the "Alerts" Button
+    t =    27.75s     Check for interrupting elements affecting "bell" Button
+    t =    27.88s         Wait for com.apple.springboard to idle
+    t =    27.92s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    27.93s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    27.93s     Synthesize event
+    t =    28.25s     Wait for jobs.aitraining.app to idle
+    t =    31.38s Added attachment named '20-finance-alerts'
+    t =    31.38s Open jobs.aitraining.app
+    t =    31.38s     Launch jobs.aitraining.app
+    t =    31.38s         Terminate jobs.aitraining.app:25782
+2026-12-29 16:15:07.120 xcodebuild[25128:602931] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 16:15:07.120 xcodebuild[25128:602931] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    33.13s         Setting up automation session
+    t =    34.93s         Wait for jobs.aitraining.app to idle
+    t =    37.32s Waiting 30.0s for "said" Any to exist
+    t =    38.34s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    38.34s         Checking existence of `"said" Any`
+    t =    38.51s Open jobs.aitraining.app with URL aitrainingjobs://for-you?say=Biologist,%20chemist,%20physicist%20or%20mathematician
+    t =    38.51s     Launch jobs.aitraining.app
+2026-12-29 16:15:13.196 xcodebuild[25128:602931] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 16:15:13.196 xcodebuild[25128:602931] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    39.46s         Setting up automation session
+    t =    41.13s         Wait for jobs.aitraining.app to idle
+    t =    43.50s Waiting 60.0s for "Biologist, chemist, physicist or mathematician" StaticText to exist
+    t =    44.56s     Checking `Expect predicate `existsNoRetry == 1` for object "Biologist, chemist, physicist or mathematician" StaticText`
+    t =    44.56s         Checking existence of `"Biologist, chemist, physicist or mathematician" StaticText`
+    t =    44.87s Waiting 60.0s for Cell (Element at index 3) to exist
+    t =    45.87s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 3)`
+    t =    45.87s         Checking existence of `Cell (Element at index 3)`
+    t =    47.21s Added attachment named '20-science-you'
+    t =    47.21s Checking existence of `Cell (First Match)`
+    t =    47.31s Tap Cell (First Match)
+    t =    47.31s     Wait for jobs.aitraining.app to idle
+    t =    47.31s     Find the Cell (First Match)
+    t =    47.41s     Check for interrupting elements affecting Cell
+    t =    47.50s         Wait for com.apple.springboard to idle
+    t =    47.53s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    47.53s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    47.54s     Synthesize event
+    t =    47.85s     Wait for jobs.aitraining.app to idle
+    t =    48.11s Waiting 10.0s for "apply" Button to exist
+    t =    49.16s     Checking `Expect predicate `existsNoRetry == 1` for object "apply" Button`
+    t =    49.16s         Checking existence of `"apply" Button`
+    t =    50.70s Added attachment named '20-science-role'
+    t =    50.70s Tap Button (Element at index 0)
+    t =    50.70s     Wait for jobs.aitraining.app to idle
+    t =    50.70s     Find the Button (Element at index 0)
+    t =    50.79s     Check for interrupting elements affecting "BackButton" Button
+    t =    50.88s         Wait for com.apple.springboard to idle
+    t =    50.91s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    50.91s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    50.92s     Synthesize event
+    t =    51.23s     Wait for jobs.aitraining.app to idle
+    t =    51.85s Tap "change" Button
+    t =    51.85s     Wait for jobs.aitraining.app to idle
+    t =    51.86s     Find the "change" Button
+    t =    52.02s     Check for interrupting elements affecting "change" Button
+    t =    52.12s         Wait for com.apple.springboard to idle
+    t =    52.15s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    52.15s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    52.15s     Synthesize event
+    t =    52.45s     Wait for jobs.aitraining.app to idle
+    t =    52.77s Waiting 10.0s for "said" Any to exist
+    t =    53.80s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    53.80s         Checking existence of `"said" Any`
+    t =    55.18s Added attachment named '20-science-say'
+    t =    55.19s Tap "Cancel" Button
+    t =    55.19s     Wait for jobs.aitraining.app to idle
+    t =    55.19s     Find the "Cancel" Button
+    t =    55.26s     Check for interrupting elements affecting "Cancel" Button
+    t =    55.37s         Wait for com.apple.springboard to idle
+    t =    55.40s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    55.41s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    55.41s     Synthesize event
+    t =    55.71s     Wait for jobs.aitraining.app to idle
+    t =    56.38s Checking existence of `"Alerts" Button`
+    t =    56.58s Tap "Alerts" Button
+    t =    56.58s     Wait for jobs.aitraining.app to idle
+    t =    56.58s     Find the "Alerts" Button
+    t =    56.61s     Check for interrupting elements affecting "bell" Button
+    t =    56.69s         Wait for com.apple.springboard to idle
+    t =    56.72s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    56.72s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    56.72s     Synthesize event
+    t =    57.03s     Wait for jobs.aitraining.app to idle
+    t =    60.06s Added attachment named '20-science-alerts'
+    t =    60.06s Open jobs.aitraining.app
+    t =    60.06s     Launch jobs.aitraining.app
+    t =    60.06s         Terminate jobs.aitraining.app:27487
+2026-12-29 16:15:35.838 xcodebuild[25128:602931] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 16:15:35.838 xcodebuild[25128:602931] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    61.41s         Setting up automation session
+    t =    62.84s         Wait for jobs.aitraining.app to idle
+    t =    64.81s Waiting 30.0s for "said" Any to exist
+    t =    65.84s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    65.84s         Checking existence of `"said" Any`
+    t =    66.06s Open jobs.aitraining.app with URL aitrainingjobs://for-you?say=Translator%20or%20linguist
+    t =    66.06s     Launch jobs.aitraining.app
+2026-12-29 16:15:40.759 xcodebuild[25128:602931] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 16:15:40.759 xcodebuild[25128:602931] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    67.59s         Setting up automation session
+    t =    68.63s         Wait for jobs.aitraining.app to idle
+    t =    70.83s Waiting 60.0s for "Translator or linguist" StaticText to exist
+    t =    71.83s     Checking `Expect predicate `existsNoRetry == 1` for object "Translator or linguist" StaticText`
+    t =    71.83s         Checking existence of `"Translator or linguist" StaticText`
+    t =    72.21s Waiting 60.0s for Cell (Element at index 3) to exist
+    t =    73.24s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 3)`
+    t =    73.24s         Checking existence of `Cell (Element at index 3)`
+    t =    74.60s Added attachment named '20-languages-you'
+    t =    74.60s Checking existence of `Cell (First Match)`
+    t =    74.67s Tap Cell (First Match)
+    t =    74.67s     Wait for jobs.aitraining.app to idle
+    t =    74.67s     Find the Cell (First Match)
+    t =    74.76s     Check for interrupting elements affecting Cell
+    t =    74.83s         Wait for com.apple.springboard to idle
+    t =    74.86s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    74.86s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    74.87s     Synthesize event
+    t =    75.17s     Wait for jobs.aitraining.app to idle
+    t =    75.41s Waiting 10.0s for "apply" Button to exist
+    t =    76.46s     Checking `Expect predicate `existsNoRetry == 1` for object "apply" Button`
+    t =    76.46s         Checking existence of `"apply" Button`
+    t =    77.93s Added attachment named '20-languages-role'
+    t =    77.93s Tap Button (Element at index 0)
+    t =    77.93s     Wait for jobs.aitraining.app to idle
+    t =    77.93s     Find the Button (Element at index 0)
+    t =    78.02s     Check for interrupting elements affecting "BackButton" Button
+    t =    78.10s         Wait for com.apple.springboard to idle
+    t =    78.13s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    78.13s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    78.14s     Synthesize event
+    t =    78.45s     Wait for jobs.aitraining.app to idle
+    t =    79.06s Tap "change" Button
+    t =    79.06s     Wait for jobs.aitraining.app to idle
+    t =    79.07s     Find the "change" Button
+    t =    79.22s     Check for interrupting elements affecting "change" Button
+    t =    79.31s         Wait for com.apple.springboard to idle
+    t =    79.34s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    79.34s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    79.34s     Synthesize event
+    t =    79.64s     Wait for jobs.aitraining.app to idle
+    t =    79.88s Waiting 10.0s for "said" Any to exist
+    t =    80.93s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    80.93s         Checking existence of `"said" Any`
+    t =    82.31s Added attachment named '20-languages-say'
+    t =    82.31s Tap "Cancel" Button
+    t =    82.31s     Wait for jobs.aitraining.app to idle
+    t =    82.32s     Find the "Cancel" Button
+    t =    82.38s     Check for interrupting elements affecting "Cancel" Button
+    t =    82.48s         Wait for com.apple.springboard to idle
+    t =    82.51s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    82.51s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    82.51s     Synthesize event
+    t =    82.81s     Wait for jobs.aitraining.app to idle
+    t =    83.48s Checking existence of `"Alerts" Button`
+    t =    83.67s Tap "Alerts" Button
+    t =    83.67s     Wait for jobs.aitraining.app to idle
+    t =    83.67s     Find the "Alerts" Button
+    t =    83.70s     Check for interrupting elements affecting "bell" Button
+    t =    83.78s         Wait for com.apple.springboard to idle
+    t =    83.81s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    83.81s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    83.82s     Synthesize event
+    t =    84.13s     Wait for jobs.aitraining.app to idle
+    t =    87.15s Added attachment named '20-languages-alerts'
+    t =    87.15s Tear Down
+Test Case '-[AITrainingJobsUITests.ScreensTests test5SpecialistLinksTwo]' passed (87.555 seconds).
+Test Suite 'ScreensTests' passed at 2026-12-29 16:16:02.233.
+	 Executed 1 test, with 0 failures (0 unexpected) in 87.555 (87.557) seconds
+Test Suite 'AITrainingJobsUITests.xctest' passed at 2026-12-29 16:16:02.234.
+	 Executed 1 test, with 0 failures (0 unexpected) in 87.555 (87.558) seconds
+Test Suite 'Selected tests' passed at 2026-12-29 16:16:02.234.
+	 Executed 1 test, with 0 failures (0 unexpected) in 87.555 (87.559) seconds
+2026-12-29 16:16:02.936 xcodebuild[25128:602931] [MT] IDETestOperationsObserverDebug: 92.157 elapsed -- Testing started completed.
+2026-12-29 16:16:02.937 xcodebuild[25128:602931] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-29 16:16:02.937 xcodebuild[25128:602931] [MT] IDETestOperationsObserverDebug: 92.157 sec, +92.157 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/ipad-test5SpecialistLinksTwo.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

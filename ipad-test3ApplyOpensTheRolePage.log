@@ -1,0 +1,105 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project AITrainingJobs.xcodeproj -scheme AITrainingJobs -destination id=841ABD24-B6C9-421B-A1DA-AF75DFD7C874 -derivedDataPath /tmp/dd "-only-testing:AITrainingJobsUITests/ScreensTests/test3ApplyOpensTheRolePage" -resultBundlePath /tmp/ipad-test3ApplyOpensTheRolePage.xcresult test-without-building
+
+Writing result bundle at path:
+	/tmp/ipad-test3ApplyOpensTheRolePage.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:841ABD24-B6C9-421B-A1DA-AF75DFD7C874, OS:26.5, name:iPad Pro 13-inch (M5) }
+{ platform:iOS Simulator, arch:x86_64, id:841ABD24-B6C9-421B-A1DA-AF75DFD7C874, OS:26.5, name:iPad Pro 13-inch (M5) }
+2026-12-29 16:17:26.672247+0000 AITrainingJobsUITests-Runner[34218:625230] [Default] Running tests...
+2026-12-29 16:17:26.719802+0000 AITrainingJobsUITests-Runner[34218:625230] [UIKit App Config] Update the Info.plist: Launch screens will soon be required.
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-29 16:17:27.752.
+Test Suite 'AITrainingJobsUITests.xctest' started at 2026-12-29 16:17:27.753.
+Test Suite 'ScreensTests' started at 2026-12-29 16:17:27.753.
+Test Case '-[AITrainingJobsUITests.ScreensTests test3ApplyOpensTheRolePage]' started.
+    t =     0.00s Start Test at 2026-12-29 16:17:27.754
+    t =     0.04s Set Up
+    t =     0.04s Open jobs.aitraining.app
+    t =     0.04s     Launch jobs.aitraining.app
+2026-12-29 16:17:27.969 xcodebuild[34048:624682] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 16:17:27.969 xcodebuild[34048:624682] [MT] IDELaunchParametersSnapshot: no debugger version
+objc[34218]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x107dc0310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x107d20398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     2.29s         Setting up automation session
+    t =     4.46s         Wait for jobs.aitraining.app to idle
+    t =     7.27s Waiting 60.0s for Cell (Element at index 3) to exist
+    t =     8.33s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 3)`
+    t =     8.33s         Checking existence of `Cell (Element at index 3)`
+    t =     8.68s Tap Cell (Element at index 2)
+    t =     8.68s     Wait for jobs.aitraining.app to idle
+    t =     9.02s     Find the Cell (Element at index 2)
+    t =     9.16s     Check for interrupting elements affecting Cell
+    t =     9.28s         Wait for com.apple.springboard to idle
+    t =     9.36s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =     9.36s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =     9.37s     Synthesize event
+    t =     9.70s     Wait for jobs.aitraining.app to idle
+    t =    10.23s Tap "apply" Button
+    t =    10.23s     Wait for jobs.aitraining.app to idle
+    t =    11.24s     Find the "apply" Button
+    t =    11.55s     Check for interrupting elements affecting "apply" Button
+    t =    11.80s         Wait for com.apple.springboard to idle
+    t =    11.86s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    11.86s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    11.87s     Synthesize event
+    t =    12.19s     Wait for jobs.aitraining.app to idle
+    t =    12.54s Wait for com.apple.mobilesafari to become Running Foreground
+    t =    25.01s Added attachment named '10-role-page'
+    t =    25.02s Open jobs.aitraining.app
+    t =    25.02s     Activate jobs.aitraining.app
+    t =    25.37s         Wait for jobs.aitraining.app to idle
+    t =    30.25s Added attachment named '13-back-from-one'
+    t =    30.25s Tap Button (Element at index 0)
+    t =    30.25s     Wait for jobs.aitraining.app to idle
+    t =    30.25s     Find the Button (Element at index 0)
+    t =    30.37s     Check for interrupting elements affecting "BackButton" Button
+    t =    30.51s         Wait for com.apple.springboard to idle
+    t =    30.58s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    30.59s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    30.60s     Synthesize event
+    t =    30.93s     Wait for jobs.aitraining.app to idle
+    t =    31.70s Tap Cell (Element at index 3)
+    t =    31.70s     Wait for jobs.aitraining.app to idle
+    t =    31.71s     Find the Cell (Element at index 3)
+    t =    31.93s     Check for interrupting elements affecting Cell
+    t =    32.12s         Wait for com.apple.springboard to idle
+    t =    32.18s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    32.19s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    32.20s     Synthesize event
+    t =    32.51s     Wait for jobs.aitraining.app to idle
+    t =    32.75s Waiting 10.0s for "apply" Button to exist
+    t =    33.80s     Checking `Expect predicate `existsNoRetry == 1` for object "apply" Button`
+    t =    33.81s         Checking existence of `"apply" Button`
+    t =    34.03s Tap "apply" Button
+    t =    34.03s     Wait for jobs.aitraining.app to idle
+    t =    34.04s     Find the "apply" Button
+    t =    34.26s     Check for interrupting elements affecting "apply" Button
+    t =    34.46s         Wait for com.apple.springboard to idle
+    t =    34.51s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    34.51s Ignoring failure to get hierarchy for remote element in process 53131 (Error getting main window kAXErrorServerNotFound)
+    t =    34.52s     Synthesize event
+    t =    35.26s     Wait for jobs.aitraining.app to idle
+    t =    35.42s Wait for com.apple.mobilesafari to become Running Foreground
+    t =    38.44s Open jobs.aitraining.app
+    t =    38.44s     Activate jobs.aitraining.app
+    t =    38.85s         Wait for jobs.aitraining.app to idle
+    t =    44.37s Added attachment named '14-back-from-two'
+    t =    44.37s Tear Down
+Test Case '-[AITrainingJobsUITests.ScreensTests test3ApplyOpensTheRolePage]' passed (44.648 seconds).
+Test Suite 'ScreensTests' passed at 2026-12-29 16:18:12.403.
+	 Executed 1 test, with 0 failures (0 unexpected) in 44.648 (44.650) seconds
+Test Suite 'AITrainingJobsUITests.xctest' passed at 2026-12-29 16:18:12.404.
+	 Executed 1 test, with 0 failures (0 unexpected) in 44.648 (44.651) seconds
+Test Suite 'Selected tests' passed at 2026-12-29 16:18:12.404.
+	 Executed 1 test, with 0 failures (0 unexpected) in 44.648 (44.652) seconds
+2026-12-29 16:18:13.276 xcodebuild[34048:624682] [MT] IDETestOperationsObserverDebug: 48.937 elapsed -- Testing started completed.
+2026-12-29 16:18:13.276 xcodebuild[34048:624682] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-29 16:18:13.276 xcodebuild[34048:624682] [MT] IDETestOperationsObserverDebug: 48.937 sec, +48.937 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/ipad-test3ApplyOpensTheRolePage.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

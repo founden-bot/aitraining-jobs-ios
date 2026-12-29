@@ -1,0 +1,101 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project AITrainingJobs.xcodeproj -scheme AITrainingJobs -destination id=5BE88E82-DDE6-4997-8300-42700B0FD914 -derivedDataPath /tmp/dd "-only-testing:AITrainingJobsUITests/ScreensTests/test2bANotificationAboutSeveralOpensThem" -resultBundlePath /tmp/test2bANotificationAboutSeveralOpensThem.xcresult test-without-building
+
+Writing result bundle at path:
+	/tmp/test2bANotificationAboutSeveralOpensThem.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:5BE88E82-DDE6-4997-8300-42700B0FD914, OS:26.5, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:x86_64, id:5BE88E82-DDE6-4997-8300-42700B0FD914, OS:26.5, name:iPhone 17 Pro Max }
+2026-12-29 15:59:17.138861+0000 AITrainingJobsUITests-Runner[89086:511262] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-29 15:59:18.545.
+Test Suite 'AITrainingJobsUITests.xctest' started at 2026-12-29 15:59:18.545.
+Test Suite 'ScreensTests' started at 2026-12-29 15:59:18.545.
+Test Case '-[AITrainingJobsUITests.ScreensTests test2bANotificationAboutSeveralOpensThem]' started.
+    t =     0.00s Start Test at 2026-12-29 15:59:18.547
+    t =     0.16s Set Up
+    t =     0.17s Open jobs.aitraining.app
+    t =     0.17s     Launch jobs.aitraining.app
+2026-12-29 15:59:19.311 xcodebuild[88203:509087] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 15:59:19.311 xcodebuild[88203:509087] [MT] IDELaunchParametersSnapshot: no debugger version
+objc[89086]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x109e78310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x109f20398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     4.92s         Setting up automation session
+    t =     6.61s         Wait for jobs.aitraining.app to idle
+    t =    19.33s Waiting 60.0s for Cell (Element at index 3) to exist
+    t =    20.42s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 3)`
+    t =    20.42s         Checking existence of `Cell (Element at index 3)`
+    t =    20.76s Swipe up Target Application 'jobs.aitraining.app'
+    t =    20.76s     Wait for jobs.aitraining.app to idle
+    t =    20.76s     Find the Target Application 'jobs.aitraining.app'
+    t =    20.92s     Check for interrupting elements affecting "AI Training Jobs" Application
+    t =    21.79s     Synthesize event
+    t =    22.41s     Wait for jobs.aitraining.app to idle
+    t =    24.55s Tap Cell (Element at index 2)
+    t =    24.55s     Wait for jobs.aitraining.app to idle
+    t =    24.56s     Find the Cell (Element at index 2)
+    t =    24.84s     Check for interrupting elements affecting Cell
+    t =    25.10s         Wait for com.apple.springboard to idle
+    t =    25.24s     Synthesize event
+    t =    25.67s     Wait for jobs.aitraining.app to idle
+    t =    26.34s Waiting 10.0s for "apply" Button to exist
+    t =    27.42s     Checking `Expect predicate `existsNoRetry == 1` for object "apply" Button`
+    t =    27.43s         Checking existence of `"apply" Button`
+    t =    29.47s Pressing Home button
+    t =    31.07s Swipe right Application 'com.apple.springboard'
+    t =    31.07s     Wait for com.apple.springboard to idle
+    t =    31.26s     Find the Application 'com.apple.springboard'
+    t =    31.46s     Check for interrupting elements affecting " " Application
+    t =    31.58s     Synthesize event
+    t =    32.58s     Wait for com.apple.springboard to idle
+    t =    33.95s Waiting 90.0s for Any (First Match) to exist
+    t =    34.98s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    34.99s         Checking existence of `Any (First Match)`
+    t =    35.42s         Capturing element debug description
+    t =    36.04s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    36.04s         Checking existence of `Any (First Match)`
+    t =    36.23s         Capturing element debug description
+    t =    36.96s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    36.96s         Checking existence of `Any (First Match)`
+    t =    37.21s         Capturing element debug description
+    t =    37.96s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    37.96s         Checking existence of `Any (First Match)`
+    t =    38.21s         Capturing element debug description
+    t =    38.96s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    38.96s         Checking existence of `Any (First Match)`
+    t =    39.27s         Capturing element debug description
+    t =    40.00s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    40.00s         Checking existence of `Any (First Match)`
+    t =    40.26s         Capturing element debug description
+    t =    41.00s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    41.01s         Checking existence of `Any (First Match)`
+    t =    41.89s Added attachment named '11-several-notification'
+    t =    41.89s Tap Any (First Match)
+    t =    41.89s     Wait for com.apple.springboard to idle
+    t =    41.90s     Find the Any (First Match)
+    t =    42.14s     Check for interrupting elements affecting "NotificationShortLookView" BannerNotification
+    t =    42.51s     Synthesize event
+    t =    43.58s     Wait for com.apple.springboard to idle
+    t =    44.24s Waiting 40.0s for StaticText (First Match) to exist
+    t =    45.24s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    45.24s         Checking existence of `StaticText (First Match)`
+    t =    46.52s Find the StaticText (First Match)
+    t =    48.35s Added attachment named '12-several-opened'
+    t =    48.36s Tear Down
+Test Case '-[AITrainingJobsUITests.ScreensTests test2bANotificationAboutSeveralOpensThem]' passed (48.823 seconds).
+Test Suite 'ScreensTests' passed at 2026-12-29 16:00:07.370.
+	 Executed 1 test, with 0 failures (0 unexpected) in 48.823 (48.825) seconds
+Test Suite 'AITrainingJobsUITests.xctest' passed at 2026-12-29 16:00:07.372.
+	 Executed 1 test, with 0 failures (0 unexpected) in 48.823 (48.827) seconds
+Test Suite 'Selected tests' passed at 2026-12-29 16:00:07.373.
+	 Executed 1 test, with 0 failures (0 unexpected) in 48.823 (48.828) seconds
+2026-12-29 16:00:09.105 xcodebuild[88203:509087] [MT] IDETestOperationsObserverDebug: 62.844 elapsed -- Testing started completed.
+2026-12-29 16:00:09.106 xcodebuild[88203:509087] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-29 16:00:09.106 xcodebuild[88203:509087] [MT] IDETestOperationsObserverDebug: 62.844 sec, +62.844 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/test2bANotificationAboutSeveralOpensThem.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

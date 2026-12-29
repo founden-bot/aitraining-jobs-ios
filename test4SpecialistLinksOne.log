@@ -1,0 +1,227 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project AITrainingJobs.xcodeproj -scheme AITrainingJobs -destination id=5BE88E82-DDE6-4997-8300-42700B0FD914 -derivedDataPath /tmp/dd "-only-testing:AITrainingJobsUITests/ScreensTests/test4SpecialistLinksOne" -resultBundlePath /tmp/test4SpecialistLinksOne.xcresult test-without-building
+
+Writing result bundle at path:
+	/tmp/test4SpecialistLinksOne.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:5BE88E82-DDE6-4997-8300-42700B0FD914, OS:26.5, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:x86_64, id:5BE88E82-DDE6-4997-8300-42700B0FD914, OS:26.5, name:iPhone 17 Pro Max }
+2026-12-29 16:04:21.873884+0000 AITrainingJobsUITests-Runner[1830:543393] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-29 16:04:23.797.
+Test Suite 'AITrainingJobsUITests.xctest' started at 2026-12-29 16:04:23.799.
+Test Suite 'ScreensTests' started at 2026-12-29 16:04:23.800.
+Test Case '-[AITrainingJobsUITests.ScreensTests test4SpecialistLinksOne]' started.
+    t =     0.00s Start Test at 2026-12-29 16:04:23.802
+    t =     0.24s Set Up
+    t =     0.25s Open jobs.aitraining.app
+    t =     0.25s     Launch jobs.aitraining.app
+2026-12-29 16:04:26.344 xcodebuild[760:540871] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 16:04:26.344 xcodebuild[760:540871] [MT] IDELaunchParametersSnapshot: no debugger version
+objc[1830]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x109b3c310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x109b70398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     8.43s         Setting up automation session
+    t =    11.05s         Wait for jobs.aitraining.app to idle
+    t =    14.98s Waiting 30.0s for "said" Any to exist
+    t =    16.02s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    16.02s         Checking existence of `"said" Any`
+    t =    16.69s Open jobs.aitraining.app with URL aitrainingjobs://for-you?say=Software%20engineer
+    t =    16.69s     Launch jobs.aitraining.app
+2026-12-29 16:04:40.507 xcodebuild[760:540871] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 16:04:40.507 xcodebuild[760:540871] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    18.25s         Setting up automation session
+    t =    19.82s         Wait for jobs.aitraining.app to idle
+    t =    22.36s Waiting 60.0s for "Software engineer" StaticText to exist
+    t =    23.45s     Checking `Expect predicate `existsNoRetry == 1` for object "Software engineer" StaticText`
+    t =    23.45s         Checking existence of `"Software engineer" StaticText`
+    t =    24.15s Waiting 60.0s for Cell (Element at index 3) to exist
+    t =    25.20s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 3)`
+    t =    25.20s         Checking existence of `Cell (Element at index 3)`
+    t =    26.71s Added attachment named '20-coding-you'
+    t =    26.71s Checking existence of `Cell (First Match)`
+    t =    27.00s Tap Cell (First Match)
+    t =    27.00s     Wait for jobs.aitraining.app to idle
+    t =    27.00s     Find the Cell (First Match)
+    t =    27.16s     Check for interrupting elements affecting Cell
+    t =    27.27s     Synthesize event
+    t =    27.64s     Wait for jobs.aitraining.app to idle
+    t =    28.05s Waiting 10.0s for "apply" Button to exist
+    t =    29.10s     Checking `Expect predicate `existsNoRetry == 1` for object "apply" Button`
+    t =    29.10s         Checking existence of `"apply" Button`
+    t =    31.02s Added attachment named '20-coding-role'
+    t =    31.02s Tap Button (Element at index 0)
+    t =    31.02s     Wait for jobs.aitraining.app to idle
+    t =    31.02s     Find the Button (Element at index 0)
+    t =    31.17s     Check for interrupting elements affecting "BackButton" Button
+    t =    31.25s     Synthesize event
+    t =    31.57s     Wait for jobs.aitraining.app to idle
+    t =    32.19s Tap "change" Button
+    t =    32.19s     Wait for jobs.aitraining.app to idle
+    t =    32.26s     Find the "change" Button
+    t =    32.82s     Check for interrupting elements affecting "change" Button
+    t =    32.91s     Synthesize event
+    t =    33.23s     Wait for jobs.aitraining.app to idle
+    t =    33.67s Waiting 10.0s for "said" Any to exist
+    t =    34.73s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    34.73s         Checking existence of `"said" Any`
+    t =    36.54s Added attachment named '20-coding-say'
+    t =    36.54s Tap "Cancel" Button
+    t =    36.54s     Wait for jobs.aitraining.app to idle
+    t =    36.57s     Find the "Cancel" Button
+    t =    36.86s     Check for interrupting elements affecting "Cancel" Button
+    t =    37.01s     Synthesize event
+    t =    37.36s     Wait for jobs.aitraining.app to idle
+    t =    38.02s Checking existence of `"Alerts" Button`
+    t =    38.18s Tap "Alerts" Button
+    t =    38.18s     Wait for jobs.aitraining.app to idle
+    t =    38.18s     Find the "Alerts" Button
+    t =    38.25s     Check for interrupting elements affecting "Alerts" Button
+    t =    38.34s     Synthesize event
+    t =    38.68s     Wait for jobs.aitraining.app to idle
+    t =    41.57s Added attachment named '20-coding-alerts'
+    t =    41.57s Open jobs.aitraining.app
+    t =    41.57s     Launch jobs.aitraining.app
+    t =    41.57s         Terminate jobs.aitraining.app:3043
+2026-12-29 16:05:06.374 xcodebuild[760:540871] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 16:05:06.375 xcodebuild[760:540871] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    43.42s         Setting up automation session
+    t =    45.45s         Wait for jobs.aitraining.app to idle
+    t =    47.95s Waiting 30.0s for "said" Any to exist
+    t =    49.02s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    49.02s         Checking existence of `"said" Any`
+    t =    50.15s Open jobs.aitraining.app with URL aitrainingjobs://for-you?say=Physician%20or%20nurse
+    t =    50.15s     Launch jobs.aitraining.app
+2026-12-29 16:05:14.049 xcodebuild[760:540871] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 16:05:14.050 xcodebuild[760:540871] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    51.67s         Setting up automation session
+    t =    53.67s         Wait for jobs.aitraining.app to idle
+    t =    56.15s Waiting 60.0s for "Physician or nurse" StaticText to exist
+    t =    57.20s     Checking `Expect predicate `existsNoRetry == 1` for object "Physician or nurse" StaticText`
+    t =    57.20s         Checking existence of `"Physician or nurse" StaticText`
+    t =    58.02s Waiting 60.0s for Cell (Element at index 3) to exist
+    t =    59.08s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 3)`
+    t =    59.08s         Checking existence of `Cell (Element at index 3)`
+    t =    60.38s Added attachment named '20-medicine-you'
+    t =    60.38s Checking existence of `Cell (First Match)`
+    t =    60.54s Tap Cell (First Match)
+    t =    60.54s     Wait for jobs.aitraining.app to idle
+    t =    60.55s     Find the Cell (First Match)
+    t =    60.66s     Check for interrupting elements affecting Cell
+    t =    60.74s     Synthesize event
+    t =    61.05s     Wait for jobs.aitraining.app to idle
+    t =    61.23s Waiting 10.0s for "apply" Button to exist
+    t =    62.27s     Checking `Expect predicate `existsNoRetry == 1` for object "apply" Button`
+    t =    62.28s         Checking existence of `"apply" Button`
+    t =    64.41s Added attachment named '20-medicine-role'
+    t =    64.41s Tap Button (Element at index 0)
+    t =    64.41s     Wait for jobs.aitraining.app to idle
+    t =    64.41s     Find the Button (Element at index 0)
+    t =    64.60s     Check for interrupting elements affecting "BackButton" Button
+    t =    64.72s     Synthesize event
+    t =    65.07s     Wait for jobs.aitraining.app to idle
+    t =    65.67s Tap "change" Button
+    t =    65.67s     Wait for jobs.aitraining.app to idle
+    t =    65.69s     Find the "change" Button
+    t =    66.21s     Check for interrupting elements affecting "change" Button
+    t =    66.29s     Synthesize event
+    t =    66.61s     Wait for jobs.aitraining.app to idle
+    t =    66.88s Waiting 10.0s for "said" Any to exist
+    t =    67.92s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    67.92s         Checking existence of `"said" Any`
+    t =    69.51s Added attachment named '20-medicine-say'
+    t =    69.51s Tap "Cancel" Button
+    t =    69.51s     Wait for jobs.aitraining.app to idle
+    t =    69.51s     Find the "Cancel" Button
+    t =    69.58s     Check for interrupting elements affecting "Cancel" Button
+    t =    69.74s     Synthesize event
+    t =    70.04s     Wait for jobs.aitraining.app to idle
+    t =    70.71s Checking existence of `"Alerts" Button`
+    t =    70.76s Tap "Alerts" Button
+    t =    70.76s     Wait for jobs.aitraining.app to idle
+    t =    70.76s     Find the "Alerts" Button
+    t =    70.79s     Check for interrupting elements affecting "Alerts" Button
+    t =    70.87s     Synthesize event
+    t =    71.19s     Wait for jobs.aitraining.app to idle
+    t =    73.79s Added attachment named '20-medicine-alerts'
+    t =    73.79s Open jobs.aitraining.app
+    t =    73.79s     Launch jobs.aitraining.app
+    t =    73.79s         Terminate jobs.aitraining.app:4148
+2026-12-29 16:05:38.672 xcodebuild[760:540871] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 16:05:38.672 xcodebuild[760:540871] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    75.85s         Setting up automation session
+    t =    77.29s         Wait for jobs.aitraining.app to idle
+    t =    79.54s Waiting 30.0s for "said" Any to exist
+    t =    80.57s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    80.57s         Checking existence of `"said" Any`
+    t =    81.61s Open jobs.aitraining.app with URL aitrainingjobs://for-you?say=Attorney%20or%20paralegal
+    t =    81.61s     Launch jobs.aitraining.app
+2026-12-29 16:05:45.419 xcodebuild[760:540871] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 16:05:45.419 xcodebuild[760:540871] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    82.50s         Setting up automation session
+    t =    84.24s         Wait for jobs.aitraining.app to idle
+    t =    86.81s Waiting 60.0s for "Attorney or paralegal" StaticText to exist
+    t =    87.83s     Checking `Expect predicate `existsNoRetry == 1` for object "Attorney or paralegal" StaticText`
+    t =    87.84s         Checking existence of `"Attorney or paralegal" StaticText`
+    t =    88.52s Waiting 60.0s for Cell (Element at index 3) to exist
+    t =    89.57s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 3)`
+    t =    89.57s         Checking existence of `Cell (Element at index 3)`
+    t =    91.03s Added attachment named '20-law-you'
+    t =    91.03s Checking existence of `Cell (First Match)`
+    t =    91.49s Tap Cell (First Match)
+    t =    91.49s     Wait for jobs.aitraining.app to idle
+    t =    91.49s     Find the Cell (First Match)
+    t =    91.79s     Check for interrupting elements affecting Cell
+    t =    91.91s     Synthesize event
+    t =    92.24s     Wait for jobs.aitraining.app to idle
+    t =    92.55s Waiting 10.0s for "apply" Button to exist
+    t =    93.60s     Checking `Expect predicate `existsNoRetry == 1` for object "apply" Button`
+    t =    93.60s         Checking existence of `"apply" Button`
+    t =    95.43s Added attachment named '20-law-role'
+    t =    95.43s Tap Button (Element at index 0)
+    t =    95.44s     Wait for jobs.aitraining.app to idle
+    t =    95.44s     Find the Button (Element at index 0)
+    t =    95.68s     Check for interrupting elements affecting "BackButton" Button
+    t =    95.85s     Synthesize event
+    t =    96.35s     Wait for jobs.aitraining.app to idle
+    t =    96.93s Tap "change" Button
+    t =    96.93s     Wait for jobs.aitraining.app to idle
+    t =    96.94s     Find the "change" Button
+    t =    97.38s     Check for interrupting elements affecting "change" Button
+    t =    97.57s     Synthesize event
+    t =    97.90s     Wait for jobs.aitraining.app to idle
+    t =    98.54s Waiting 10.0s for "said" Any to exist
+    t =    99.59s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    99.59s         Checking existence of `"said" Any`
+    t =   101.30s Added attachment named '20-law-say'
+    t =   101.30s Tap "Cancel" Button
+    t =   101.30s     Wait for jobs.aitraining.app to idle
+    t =   101.32s     Find the "Cancel" Button
+    t =   101.46s     Check for interrupting elements affecting "Cancel" Button
+    t =   101.73s     Synthesize event
+    t =   102.06s     Wait for jobs.aitraining.app to idle
+    t =   102.82s Checking existence of `"Alerts" Button`
+    t =   102.96s Tap "Alerts" Button
+    t =   102.96s     Wait for jobs.aitraining.app to idle
+    t =   102.96s     Find the "Alerts" Button
+    t =   103.04s     Check for interrupting elements affecting "Alerts" Button
+    t =   103.16s     Synthesize event
+    t =   103.49s     Wait for jobs.aitraining.app to idle
+    t =   106.63s Added attachment named '20-law-alerts'
+    t =   106.64s Tear Down
+Test Case '-[AITrainingJobsUITests.ScreensTests test4SpecialistLinksOne]' passed (107.259 seconds).
+Test Suite 'ScreensTests' passed at 2026-12-29 16:06:11.063.
+	 Executed 1 test, with 0 failures (0 unexpected) in 107.259 (107.263) seconds
+Test Suite 'AITrainingJobsUITests.xctest' passed at 2026-12-29 16:06:11.064.
+	 Executed 1 test, with 0 failures (0 unexpected) in 107.259 (107.265) seconds
+Test Suite 'Selected tests' passed at 2026-12-29 16:06:11.066.
+	 Executed 1 test, with 0 failures (0 unexpected) in 107.259 (107.268) seconds
+2026-12-29 16:06:13.701 xcodebuild[760:540871] [MT] IDETestOperationsObserverDebug: 121.280 elapsed -- Testing started completed.
+2026-12-29 16:06:13.702 xcodebuild[760:540871] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-29 16:06:13.702 xcodebuild[760:540871] [MT] IDETestOperationsObserverDebug: 121.280 sec, +121.280 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/test4SpecialistLinksOne.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

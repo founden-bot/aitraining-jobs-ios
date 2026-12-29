@@ -1,0 +1,66 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project AITrainingJobs.xcodeproj -scheme AITrainingJobs -destination id=5BE88E82-DDE6-4997-8300-42700B0FD914 -derivedDataPath /tmp/dd "-only-testing:AITrainingJobsUITests/ScreensTests/test2ANotificationOpensItsRole" -resultBundlePath /tmp/test2ANotificationOpensItsRole.xcresult test-without-building
+
+Writing result bundle at path:
+	/tmp/test2ANotificationOpensItsRole.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:5BE88E82-DDE6-4997-8300-42700B0FD914, OS:26.5, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:x86_64, id:5BE88E82-DDE6-4997-8300-42700B0FD914, OS:26.5, name:iPhone 17 Pro Max }
+2026-12-29 15:58:04.899148+0000 AITrainingJobsUITests-Runner[85389:501877] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-29 15:58:07.128.
+Test Suite 'AITrainingJobsUITests.xctest' started at 2026-12-29 15:58:07.128.
+Test Suite 'ScreensTests' started at 2026-12-29 15:58:07.128.
+Test Case '-[AITrainingJobsUITests.ScreensTests test2ANotificationOpensItsRole]' started.
+    t =     0.02s Start Test at 2026-12-29 15:58:07.147
+    t =     0.27s Set Up
+    t =     0.27s Open jobs.aitraining.app
+    t =     0.27s     Launch jobs.aitraining.app
+2026-12-29 15:58:13.617 xcodebuild[84208:499077] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-29 15:58:13.618 xcodebuild[84208:499077] [MT] IDELaunchParametersSnapshot: no debugger version
+objc[85389]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x107bb4310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x107be8398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =    11.34s         Setting up automation session
+    t =    18.65s         Wait for jobs.aitraining.app to idle
+    t =    24.58s Pressing Home button
+    t =    27.02s Swipe right Application 'com.apple.springboard'
+    t =    27.02s     Wait for com.apple.springboard to idle
+    t =    27.62s     Find the Application 'com.apple.springboard'
+    t =    27.85s     Check for interrupting elements affecting " " Application
+    t =    27.98s     Synthesize event
+    t =    28.91s     Wait for com.apple.springboard to idle
+    t =    30.13s Waiting 90.0s for Any (First Match) to exist
+    t =    31.17s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    31.17s         Checking existence of `Any (First Match)`
+    t =    32.76s         Capturing element debug description
+    t =    33.17s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    33.17s         Checking existence of `Any (First Match)`
+    t =    33.63s Added attachment named '8-notification'
+    t =    33.64s Tap Any (First Match)
+    t =    33.64s     Wait for com.apple.springboard to idle
+    t =    33.90s     Find the Any (First Match)
+    t =    33.96s     Check for interrupting elements affecting "NotificationShortLookView" BannerNotification
+    t =    34.08s     Synthesize event
+    t =    34.95s     Wait for com.apple.springboard to idle
+    t =    35.73s Waiting 20.0s for "apply" Button to exist
+    t =    36.80s     Checking `Expect predicate `existsNoRetry == 1` for object "apply" Button`
+    t =    36.80s         Checking existence of `"apply" Button`
+    t =    38.26s Added attachment named '9-notification-opened'
+    t =    38.26s Tear Down
+Test Case '-[AITrainingJobsUITests.ScreensTests test2ANotificationOpensItsRole]' passed (38.597 seconds).
+Test Suite 'ScreensTests' passed at 2026-12-29 15:58:45.738.
+	 Executed 1 test, with 0 failures (0 unexpected) in 38.597 (38.609) seconds
+Test Suite 'AITrainingJobsUITests.xctest' passed at 2026-12-29 15:58:45.739.
+	 Executed 1 test, with 0 failures (0 unexpected) in 38.597 (38.610) seconds
+Test Suite 'Selected tests' passed at 2026-12-29 15:58:45.739.
+	 Executed 1 test, with 0 failures (0 unexpected) in 38.597 (38.611) seconds
+2026-12-29 15:58:47.354 xcodebuild[84208:499077] [MT] IDETestOperationsObserverDebug: 62.252 elapsed -- Testing started completed.
+2026-12-29 15:58:47.354 xcodebuild[84208:499077] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-29 15:58:47.354 xcodebuild[84208:499077] [MT] IDETestOperationsObserverDebug: 62.252 sec, +62.252 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/test2ANotificationOpensItsRole.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
