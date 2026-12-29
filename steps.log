@@ -1,0 +1,37 @@
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/AITrainingJobs.xcodeproj
+== archive
+archive exit 0
+	[Key] aps-environment
+	[Value]
+		[String] production
+-rw-r--r--  1 runner  wheel  277932 Dec 29 15:40 /tmp/out/AITrainingJobs.ipa
+remote: 
+remote: Create a pull request for 'results-macos-26-intel' on GitHub by visiting:        
+remote:      https://github.com/founden-bot/aitraining-jobs-ios/pull/new/results-macos-26-intel        
+remote: 
+== simulator
+test1RolesThatFitThenAlertsThenApply exit 0
+no push address on this simulator
+{
+  "alert.lastCheck" => 2026-12-29 15:55:46 +0000
+  "alert.on" => true
+  "alert.pushed" => false
+  "saved.roles" => {length = 2, bytes = 0x5b5d}
+  "watch" => {length = 279, bytes = 0x7b226c6162656c223a22494355206e75 ... 6e75727365225d7d}
+  "watch.country" => "US"
+}
+Timestamp               Ty Process[PID:TID]
+2026-12-29 15:59:54.063 Df apsd[12625:ab1a] [com.apple.apsd:topicManager] <APSTopicManager: 0x10bf0b0e0; development; 0>: removing topic jobs.aitraining.app for connection server <APSConnectionServer: 0x10d932790; development/com.apple.aps.usernotifications.dev/SpringBoard 0>
+2026-12-29 15:59:54.063 Df apsd[12625:ab1a] [com.apple.apsd:topicManager] <APSTopicManager: 0x10bf0b0e0; development; 0>: recategorizing topic jobs.aitraining.app from enabled to none
+2026-12-29 15:59:54.064 Df apsd[12625:ab1a] [com.apple.apsd:connectionServer] <APSConnectionServer: 0x10d932790; development/com.apple.aps.usernotifications.dev/SpringBoard 0>: connection set opportuntistic topics (jobs.aitraining.app)
+2026-12-29 15:59:54.064 Df apsd[12625:ab1a] [com.apple.apsd:topicManager] <APSTopicManager: 0x10bf0b0e0; development; 0>: adding topics (jobs.aitraining.app) for connection server <APSConnectionServer: 0x10d932790; development/com.apple.aps.usernotifications.dev/SpringBoard 0>
+2026-12-29 15:59:54.064 Df apsd[12625:ab1a] [com.apple.apsd:topicManager] <APSTopicManager: 0x10bf0b0e0; development; 0>: adding topic jobs.aitraining.app ({length = 20, bytes = 0x5c1835300a85bd715e0a93c1d88d7e18c2df1341}) for connection server <APSConnectionServer: 0x10d932790; development/com.appl
+2026-12-29 15:59:54.064 Df apsd[12625:ab1a] [com.apple.apsd:topicManager] <APSTopicManager: 0x10bf0b0e0; development; 0>: recategorizing topic jobs.aitraining.app from none to opportunistic
+2026-12-29 15:59:54.064 Df apsd[12625:ab1a] [com.apple.apsd:topicManager] <APSTopicManager: 0x10bf0b0e0; development; 0>: calculated change type for jobs.aitraining.app {newTopicFilter: 2, previouslyChosenTopicFilter: 0, previousServerTopicFilter: 0 change: NewlyEnabled}
+2026-12-29 15:59:54.064 Df apsd[12625:ab1a] [com.apple.apsd:topicManager] <APSTopicManager: 0x10bf0b0e0; development; 0>: completed transaction - calculated change NewlyEnabled {topics changed: (
+    "<APSTopicState: 0x10bf38ef0> connectionServer=<APSConnectionServer: 0x10d932790; development/com.apple.aps.usernotifications.dev/SpringBoard 0>, topicName=jobs.aitraining.app, topicHash={length = 20, bytes = 0x5c1835300a85bd715e0a93c1d88d7e18c2df1341}, attributes=<<APSTopicAttributes: 0x10d9a0d
+    "<APSTopicState: 0x10b92a720> connectionServer=<APSConnectionServer: 0x10d932790; development/com.apple.aps.usernotifications.dev/SpringBoard 0>, topicName=jobs.aitraining.app, topicHash={length = 20, bytes = 0x5c1835300a85bd715e0a93c1d88d7e18c2df1341}, attributes=<<APSTopicAttributes: 0x10b9408
+)}
