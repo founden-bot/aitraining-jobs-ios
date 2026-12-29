@@ -1,4 +1,5 @@
 import Foundation
+import os
 
 /// AITraining.jobs, as the app reads it: the roles that fit what a person says they do, the whole board, and this phone's
 /// alert. Every request says it comes from the app (`src`). There is no account.
@@ -77,14 +78,27 @@ enum JobsAPI {
         try JSONSerialization.jsonObject(with: JSONEncoder().encode(value))
     }
 
+    /// A phone's first request after a start can hang on a connection that never opens, so one that brings nothing in 12
+    /// seconds, or whose connection breaks, is asked once more. Every request here may be sent twice without harm.
+    private static func answer(to first: URLRequest) async throws -> (Data, URLResponse) {
+        var request = first
+        request.timeoutInterval = 12
+        do {
+            return try await URLSession.shared.data(for: request)
+        } catch let error as URLError where [.timedOut, .networkConnectionLost, .cannotConnectToHost, .secureConnectionFailed].contains(error.code) {
+            Logger(subsystem: "jobs.aitraining.app", category: "network").error("asked again: \(error.localizedDescription, privacy: .public)")
+            request.timeoutInterval = 30
+            return try await URLSession.shared.data(for: request)
+        }
+    }
+
     private static func send(_ path: String, _ method: String, _ body: [String: Any]) async throws -> Data {
         var request = URLRequest(url: site.appending(path: "api/v1/app/\(path)"))
         request.httpMethod = method
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.setValue("application/json", forHTTPHeaderField: "Accept")
         request.httpBody = try JSONSerialization.data(withJSONObject: body.merging(["src": source]) { a, _ in a })
-        request.timeoutInterval = 30
-        let (data, response) = try await URLSession.shared.data(for: request)
+        let (data, response) = try await answer(to: request)
         if let http = response as? HTTPURLResponse, !(200..<300).contains(http.statusCode) {
             struct Refusal: Decodable { let error: String? }
             if let words = (try? JSONDecoder().decode(Refusal.self, from: data))?.error { throw Failure.said(words) }

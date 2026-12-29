@@ -7,6 +7,11 @@ final class ScreensTests: XCTestCase {
 
     override func setUp() { continueAfterFailure = false }
 
+    /// What stood on the screen when a test failed.
+    override func tearDown() {
+        if (testRun?.failureCount ?? 0) > 0 { keep("90-failed-\(name.split(separator: " ").last?.prefix(5) ?? "")") }
+    }
+
     private func keep(_ name: String) {
         let shot = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
         shot.name = name

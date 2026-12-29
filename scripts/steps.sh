@@ -27,7 +27,8 @@ for r in sorted(d, reverse=True):
 xcrun simctl boot "$DEV"; xcrun simctl bootstatus "$DEV" -b > /dev/null
 xcrun simctl status_bar "$DEV" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3
 xcodebuild $P -configuration Debug -destination "id=$DEV" -derivedDataPath /tmp/dd CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO build-for-testing > /tmp/out/build.log 2>&1 || { grep -E "error:" /tmp/out/build.log | sort -u | head -30; exit 1; }
-run() { xcodebuild $P -destination "id=$DEV" -derivedDataPath /tmp/dd -only-testing:"AITrainingJobsUITests/ScreensTests/$1" -resultBundlePath "/tmp/$1.xcresult" test-without-building > "/tmp/out/$1.log" 2>&1; echo "$1 exit $?"; grep -E "error:|failed" "/tmp/out/$1.log" | sort -u | head -8; xcrun xcresulttool export attachments --path "/tmp/$1.xcresult" --output-path "/tmp/att-$1" > /dev/null 2>&1; python3 scripts/pictures.py "/tmp/att-$1" /tmp/out; }
+said() { xcrun simctl spawn "$DEV" log show --last 6m --style compact --predicate 'subsystem == "jobs.aitraining.app" AND category == "network"' 2>/dev/null | grep "asked again" | cut -c1-200 | tail -5; }
+run() { xcodebuild $P -destination "id=$DEV" -derivedDataPath /tmp/dd -only-testing:"AITrainingJobsUITests/ScreensTests/$1" -resultBundlePath "/tmp/$1.xcresult" test-without-building > "/tmp/out/$1.log" 2>&1; echo "$1 exit $?"; grep -E "error:|failed" "/tmp/out/$1.log" | sort -u | head -8; xcrun xcresulttool export attachments --path "/tmp/$1.xcresult" --output-path "/tmp/att-$1" > /dev/null 2>&1; python3 scripts/pictures.py "/tmp/att-$1" /tmp/out; said; }
 rm -rf /tmp/*.xcresult /tmp/att-*
 xcrun simctl uninstall "$DEV" jobs.aitraining.app # each pass is a new phone: no words, no alerts, permission not asked yet
 xcrun simctl terminate "$DEV" com.apple.mobilesafari 2>/dev/null; xcrun simctl shutdown "$DEV"; xcrun simctl boot "$DEV"; xcrun simctl bootstatus "$DEV" -b > /dev/null # and no app before it to go back to
@@ -36,16 +37,17 @@ run test1RolesThatFitThenAlertsThenApply
 DATA=$(xcrun simctl get_app_container "$DEV" jobs.aitraining.app data)
 plutil -extract "push\.token" raw "$DATA/Library/Preferences/jobs.aitraining.app.plist" > /tmp/token 2>/dev/null && echo "push address: $(wc -c < /tmp/token) characters" || { echo "no push address on this simulator"; plutil -p "$DATA/Library/Preferences/jobs.aitraining.app.plist" | cut -c1-120 | head; xcrun simctl spawn "$DEV" log show --last 4m --style compact --predicate '(subsystem == "jobs.aitraining.app") OR (process == "AITrainingJobs" AND eventMessage CONTAINS[c] "push") OR (process == "apsd" AND eventMessage CONTAINS "jobs.aitraining.app")' 2>/dev/null | cut -c1-300 | tail -12; }
 bash /tmp/send.sh screens
-run test6NewRolesLinkAndOwnWordsKept
-run test4SpecialistLinksOne
-run test5SpecialistLinksTwo
-bash /tmp/send.sh specialists
 ( for i in 1 2 3 4 5 6 7 8; do sleep 12; xcrun simctl push "$DEV" jobs.aitraining.app scripts/notification.json; sleep 2; xcrun simctl io "$DEV" screenshot "/tmp/out/push-$i.png" > /dev/null 2>&1; done ) &
 run test2ANotificationOpensItsRole; kill %1 2>/dev/null
 sed -E 's/"roles":1/"roles":4,"since":"'"$(date -u -v-5d +%Y-%m-%dT%H:%M:%SZ)"'"/; s/New role for you: [^"]*/4 new roles fit what you do/; s/(Registered Nurse at micro1)/\1 and 3 more/' scripts/notification.json > /tmp/several.json; cat /tmp/several.json; echo
 ( for i in 1 2 3 4 5 6 7 8; do sleep 12; xcrun simctl push "$DEV" jobs.aitraining.app /tmp/several.json; done ) &
 run test2bANotificationAboutSeveralOpensThem; kill %1 2>/dev/null
 run test3ApplyOpensTheRolePage
+# After the alerts: those are about the nurse of the first walk, and these change what the phone looks for.
+run test6NewRolesLinkAndOwnWordsKept
+run test4SpecialistLinksOne
+run test5SpecialistLinksTwo
+bash /tmp/send.sh specialists
 plutil -extract "push\.token" raw "$(xcrun simctl get_app_container "$DEV" jobs.aitraining.app data)/Library/Preferences/jobs.aitraining.app.plist" > /tmp/token 2>/dev/null && echo "push address at the end: $(wc -c < /tmp/token) characters" || echo "still no push address"
 # The link as the App Store opens it: on a phone that has never opened the app.
 xcrun simctl uninstall "$DEV" jobs.aitraining.app; xcrun simctl install "$DEV" /tmp/dd/Build/Products/Debug-iphonesimulator/AITrainingJobs.app
@@ -67,5 +69,6 @@ for t in test1RolesThatFitThenAlertsThenApply test4SpecialistLinksOne test5Speci
   rm -rf "/tmp/ipad-$t.xcresult" "/tmp/ipad-att-$t"
   xcodebuild $P -destination "id=$DEV" -derivedDataPath /tmp/dd -only-testing:"AITrainingJobsUITests/ScreensTests/$t" -resultBundlePath "/tmp/ipad-$t.xcresult" test-without-building > "/tmp/out/ipad-$t.log" 2>&1; echo "ipad $t exit $?"
   grep -E "error:|failed" "/tmp/out/ipad-$t.log" | sort -u | head -8
-  xcrun xcresulttool export attachments --path "/tmp/ipad-$t.xcresult" --output-path "/tmp/ipad-att-$t" > /dev/null 2>&1; python3 scripts/pictures.py "/tmp/ipad-att-$t" /tmp/out/ipad
+  xcrun xcresulttool export attachments --path "/tmp/ipad-$t.xcresult" --output-path "/tmp/ipad-att-$t" > /dev/null 2>&1; python3 scripts/pictures.py "/tmp/ipad-att-$t" /tmp/out/ipad; said
+  bash /tmp/send.sh "ipad-$t"
 done
