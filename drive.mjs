@@ -63,10 +63,11 @@ if (what === "say") {
   console.log("notes hidden:", await run(`(() => { const says = (e) => /^\\S.{0,40} will ask if .{0,60}referred you/.test(e.textContent.trim()); const l = [...document.querySelectorAll("main *")].filter((e) => says(e) && !says(e.parentElement)); l.forEach((e) => (e.style.display = "none")); return l.length; })()`)); await wait(500);
 } else if (what === "page") {
   await run(`location.assign(${JSON.stringify(arg)})`); await wait(11000);
-  console.log("page:", await until(`(document.querySelectorAll('#live-roles a[href^="/jobs/"]').length > 3) && document.getElementById("live-roles").innerText.replace(/\\s+/g, " ").slice(0, 160)`, 40), "|", await run("Math.round(scrollY)"));
+  const list = await until(`(document.querySelectorAll('#live-roles a[href^="/jobs/"]').length > 3) && document.getElementById("live-roles").innerText.replace(/\\s+/g, " ").slice(0, 160)`, 40);
+  console.log("page:", list, "|", await run("Math.round(scrollY)")); if (!list) process.exit(4);
 } else if (what === "first") {
   const href = await run(`document.querySelector('#live-roles a[href^="/jobs/"]')?.getAttribute("href")`);
-  console.log("first role:", href); await run(`location.assign(${JSON.stringify(href)})`); await wait(9000);
+  console.log("first role:", href); if (!href) process.exit(4); await run(`location.assign(${JSON.stringify(href)})`); await wait(9000);
 } else if (what === "clear") {
   console.log("closed:", await run(`navigator.serviceWorker.ready.then((r) => r.getNotifications()).then((l) => (l.forEach((n) => n.close()), l.length))`));
 } else if (what === "push") {
@@ -93,7 +94,7 @@ if (what === "say") {
     const box = `[...document.querySelectorAll("input,textarea")].find((e) => /^Describe the job you want/.test(e.getAttribute("aria-label") ?? e.labels?.[0]?.textContent ?? ""))`;
     const said = words || "Registered nurse, 8 years in intensive care";
     for (let i = 0; i < 4 && (await run(`${box}?.value`)) !== said; i++) { await press(box); await wait(2500); await run(`${box}?.focus()`); await run(`${box}?.select()`); await send("Input.insertText", { text: said }); await wait(1500); }
-    console.log("typed:", await run(`${box}?.value`));
+    const typed = await run(`${box}?.value`); console.log("typed:", typed); if (typed !== said) process.exit(4);
   }
   if (arg === "jobs") {
     console.log("list:", await run(`(() => { const e = document.getElementById("live-roles")?.querySelector("ul li, ol li"); if (!e) return "none"; window.scrollTo(0, e.getBoundingClientRect().top + scrollY - 200); return e.textContent.slice(0, 60); })()`)); await wait(1500);

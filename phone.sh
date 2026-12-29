@@ -32,12 +32,16 @@ if [ "${GITHUB_REF_NAME:-}" = android-offer ]; then
   sleep 25; shot offer; for i in $(seq 1 25); do sleep 2; tap '^Allow$' && break; done; wait $D; sleep 2; shot offer-on; bash send.sh "offer"; exit 0
 fi
 if [ "${GITHUB_REF_NAME:-}" = android-fields ]; then # the screens of each specialist listing (store-apps/listing/pages.py `say`)
-  tap '^(Not now|No thanks|Close)$'
-  while IFS='|' read -r key words; do
+  # Each field starts from a fresh app (Chrome can close between two pages), and a screen that is not ours is no picture of it.
+  field() {
+    adb shell am force-stop com.android.chrome; adb shell am force-stop $P; adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 > /dev/null 2>&1; sleep 20
+    node drive.mjs page "$page" && sleep 3 && node drive.mjs private && shot "$key-you" && node drive.mjs first && sleep 3 && node drive.mjs private && shot "$key-role" && node drive.mjs open search "$words" && sleep 3 && shot "$key-say" && node drive.mjs where
+  }
+  while IFS='|' read -r -u 3 key words; do
     page=$(curl -s -X POST -H "Content-Type: application/json" -d "{\"said\":\"$words\",\"country\":\"US\",\"limit\":1}" https://aitraining.jobs/api/v1/app/roles | python3 -c "import sys,json; print(json.load(sys.stdin)['page'])")
-    node drive.mjs page "$page" < /dev/null; sleep 4; node drive.mjs private < /dev/null; shot "$key-you"; node drive.mjs first < /dev/null; sleep 4; node drive.mjs private < /dev/null; shot "$key-role"; node drive.mjs open search "$words" < /dev/null; sleep 3; shot "$key-say"
-    bash send.sh "$key" < /dev/null
-  done < fields.txt
+    for go in 1 2 3; do field && { echo "field $key ok"; break; }; echo "field $key stopped, try $go"; adb logcat -d -b crash | tail -12; done
+    bash send.sh "$key"
+  done 3< fields.txt
   bash send.sh done; exit 0
 fi
 node drive.mjs say "${SAID:-Registered nurse, 8 years in intensive care}" &
