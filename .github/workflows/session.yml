@@ -1,0 +1,23 @@
+name: session
+on:
+  workflow_dispatch:
+    inputs:
+      image: { type: string, default: macos-15 }
+run-name: "session ${{ inputs.image }}"
+permissions: { contents: write }
+concurrency: { group: "session-${{ inputs.image }}", cancel-in-progress: true }
+env: { XCODEGEN: 2.49.1 }
+jobs:
+  session:
+    runs-on: "${{ inputs.image }}"
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: |
+          curl -sL https://github.com/yonaskolb/XcodeGen/releases/download/$XCODEGEN/xcodegen.zip -o /tmp/x.zip && unzip -q /tmp/x.zip -d /tmp/x
+          X=$(ls -d /Applications/Xcode_*.app 2>/dev/null | grep -viE "beta|rc" | sort -V | tail -1); sudo xcode-select -s "$X"; xcodebuild -version
+          xcrun simctl list devices available | grep -E "Pro Max|iOS"
+      - name: Build each push until none comes for ten minutes
+        run: bash scripts/session.sh
+        env: { GH_TOKEN: "${{ github.token }}", RESULTS: "results-${{ inputs.image }}" }
