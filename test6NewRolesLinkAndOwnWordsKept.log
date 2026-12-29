@@ -1,0 +1,103 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -project AITrainingJobs.xcodeproj -scheme AITrainingJobs -destination id=4F60AE27-106E-4044-91EA-CF82B8ACCBAB -derivedDataPath /tmp/dd "-only-testing:AITrainingJobsUITests/ScreensTests/test6NewRolesLinkAndOwnWordsKept" -resultBundlePath /tmp/test6NewRolesLinkAndOwnWordsKept.xcresult test-without-building
+
+Writing result bundle at path:
+	/tmp/test6NewRolesLinkAndOwnWordsKept.xcresult
+
+2026-12-29 16:12:35.212919+0000 AITrainingJobsUITests-Runner[33560:96992] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-29 16:12:40.440.
+Test Suite 'AITrainingJobsUITests.xctest' started at 2026-12-29 16:12:40.441.
+Test Suite 'ScreensTests' started at 2026-12-29 16:12:40.442.
+Test Case '-[AITrainingJobsUITests.ScreensTests test6NewRolesLinkAndOwnWordsKept]' started.
+    t =     0.01s Start Test at 2026-12-29 16:12:40.450
+    t =     0.04s Set Up
+    t =     0.05s Open jobs.aitraining.app
+    t =     0.05s     Launch jobs.aitraining.app
+    t =    15.21s         Setting up automation session
+    t =    22.55s         Wait for jobs.aitraining.app to idle
+    t =    28.09s Open jobs.aitraining.app with URL aitrainingjobs://new?since=2026-12-22
+    t =    28.10s     Launch jobs.aitraining.app
+    t =    30.32s         Setting up automation session
+    t =    35.29s         Wait for jobs.aitraining.app to idle
+    t =    46.16s Waiting 30.0s for StaticText (First Match) to exist
+    t =    47.17s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    47.17s         Checking existence of `StaticText (First Match)`
+    t =    48.13s Waiting 60.0s for Cell (Element at index 4) to exist
+    t =    49.13s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 4)`
+    t =    49.13s         Checking existence of `Cell (Element at index 4)`
+    t =    51.08s Added attachment named '30-new-roles'
+    t =    51.09s Tap "Show all" Button
+    t =    51.09s     Wait for jobs.aitraining.app to idle
+    t =    51.10s     Find the "Show all" Button
+    t =    52.06s     Check for interrupting elements affecting "since" Button
+    t =    52.51s     Synthesize event
+    t =    52.88s     Wait for jobs.aitraining.app to idle
+    t =    53.21s Waiting 20.0s for StaticText (First Match) to not exist
+    t =    54.26s     Checking `Expect predicate `existsNoRetry == 0` for object StaticText (First Match)`
+    t =    54.26s         Checking existence of `StaticText (First Match)`
+    t =    55.43s Open jobs.aitraining.app with URL aitrainingjobs://new?since=2099-01-01
+    t =    55.43s     Launch jobs.aitraining.app
+    t =    57.74s         Setting up automation session
+    t =    62.77s         Wait for jobs.aitraining.app to idle
+    t =    70.83s Waiting 60.0s for StaticText (First Match) to exist
+    t =    71.85s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    71.85s         Checking existence of `StaticText (First Match)`
+    t =    72.92s Added attachment named '31-before-the-first-day'
+    t =    72.93s Tap "Show all" Button
+    t =    72.93s     Wait for jobs.aitraining.app to idle
+    t =    72.94s     Find the "Show all" Button
+    t =    73.54s     Check for interrupting elements affecting "since" Button
+    t =    73.81s     Synthesize event
+    t =    74.17s     Wait for jobs.aitraining.app to idle
+    t =    74.81s Waiting 60.0s for Cell (Element at index 4) to exist
+    t =    75.86s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 4)`
+    t =    75.86s         Checking existence of `Cell (Element at index 4)`
+    t =    76.28s Open jobs.aitraining.app with URL aitrainingjobs://new?since=not-a-day
+    t =    76.28s     Launch jobs.aitraining.app
+    t =    78.79s         Setting up automation session
+    t =    83.89s         Wait for jobs.aitraining.app to idle
+    t =    89.96s Checking existence of `StaticText (First Match)`
+    t =    91.02s Checking existence of `"For you" Button`
+    t =    91.12s Tap "For you" Button
+    t =    91.12s     Wait for jobs.aitraining.app to idle
+    t =    91.13s     Find the "For you" Button
+    t =    91.19s     Check for interrupting elements affecting "person.crop.circle.badge.checkmark" Button
+    t =    91.48s     Synthesize event
+    t =    91.88s     Wait for jobs.aitraining.app to idle
+    t =    92.97s Waiting 4.0s for "said" Any to exist
+    t =    93.99s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    94.00s         Checking existence of `"said" Any`
+    t =    96.03s         Capturing element debug description
+    t =    96.97s     Checking `Expect predicate `existsNoRetry == 1` for object "said" Any`
+    t =    96.97s         Checking existence of `"said" Any`
+    t =    97.26s         Capturing element debug description
+    t =    97.27s     Checking existence of `"said" Any`
+    t =   100.78s Collecting debug information to assist test failure triage
+    t =   100.78s     Requesting snapshot of accessibility hierarchy for app with pid 35832
+    t =   101.37s Waiting 60.0s for "change" Button to exist
+    t =   102.40s     Checking `Expect predicate `existsNoRetry == 1` for object "change" Button`
+    t =   102.40s         Checking existence of `"change" Button`
+    t =   102.87s Open jobs.aitraining.app with URL aitrainingjobs://for-you?say=Forklift%20driver
+    t =   102.87s     Launch jobs.aitraining.app
+    t =   106.32s         Setting up automation session
+    t =   112.46s         Wait for jobs.aitraining.app to idle
+    t =   121.06s Checking existence of `"Forklift driver" StaticText`
+    t =   121.58s Tear Down
+Test Case '-[AITrainingJobsUITests.ScreensTests test6NewRolesLinkAndOwnWordsKept]' passed (122.660 seconds).
+Test Suite 'ScreensTests' passed at 2026-12-29 16:14:43.109.
+	 Executed 1 test, with 0 failures (0 unexpected) in 122.660 (122.667) seconds
+Test Suite 'AITrainingJobsUITests.xctest' passed at 2026-12-29 16:14:43.111.
+	 Executed 1 test, with 0 failures (0 unexpected) in 122.660 (122.669) seconds
+Test Suite 'Selected tests' passed at 2026-12-29 16:14:43.112.
+	 Executed 1 test, with 0 failures (0 unexpected) in 122.660 (122.672) seconds
+2026-12-29 16:14:44.017 xcodebuild[32942:95472] [MT] IDETestOperationsObserverDebug: 136.240 elapsed -- Testing started completed.
+2026-12-29 16:14:44.017 xcodebuild[32942:95472] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-29 16:14:44.017 xcodebuild[32942:95472] [MT] IDETestOperationsObserverDebug: 136.240 sec, +136.240 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/test6NewRolesLinkAndOwnWordsKept.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

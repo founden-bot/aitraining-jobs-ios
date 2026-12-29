@@ -1,0 +1,16 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -project AITrainingJobs.xcodeproj -scheme AITrainingJobs -destination id=4F60AE27-106E-4044-91EA-CF82B8ACCBAB -derivedDataPath /tmp/dd "-only-testing:AITrainingJobsUITests/ScreensTests/test4SpecialistLinksOne" -resultBundlePath /tmp/test4SpecialistLinksOne.xcresult test-without-building
+
+Writing result bundle at path:
+	/tmp/test4SpecialistLinksOne.xcresult
+
+2026-12-29 16:16:51.699666+0000 AITrainingJobsUITests-Runner[39482:112332] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-29 16:16:58.744.
+Test Suite 'AITrainingJobsUITests.xctest' started at 2026-12-29 16:16:58.748.
+Test Suite 'ScreensTests' started at 2026-12-29 16:16:58.754.
+Test Case '-[AITrainingJobsUITests.ScreensTests test4SpecialistLinksOne]' started.
+    t =     0.01s Start Test at 2026-12-29 16:16:58.769
+    t =     0.17s Set Up
+    t =     0.19s Open jobs.aitraining.app
+    t =     0.20s     Launch jobs.aitraining.app

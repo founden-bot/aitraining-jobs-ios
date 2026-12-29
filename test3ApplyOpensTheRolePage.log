@@ -1,0 +1,83 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -project AITrainingJobs.xcodeproj -scheme AITrainingJobs -destination id=4F60AE27-106E-4044-91EA-CF82B8ACCBAB -derivedDataPath /tmp/dd "-only-testing:AITrainingJobsUITests/ScreensTests/test3ApplyOpensTheRolePage" -resultBundlePath /tmp/test3ApplyOpensTheRolePage.xcresult test-without-building
+
+Writing result bundle at path:
+	/tmp/test3ApplyOpensTheRolePage.xcresult
+
+2026-12-29 16:10:09.200412+0000 AITrainingJobsUITests-Runner[29967:87462] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-29 16:10:16.199.
+Test Suite 'AITrainingJobsUITests.xctest' started at 2026-12-29 16:10:16.201.
+Test Suite 'ScreensTests' started at 2026-12-29 16:10:16.204.
+Test Case '-[AITrainingJobsUITests.ScreensTests test3ApplyOpensTheRolePage]' started.
+    t =     0.01s Start Test at 2026-12-29 16:10:16.219
+    t =     0.04s Set Up
+    t =     0.05s Open jobs.aitraining.app
+    t =     0.05s     Launch jobs.aitraining.app
+    t =    11.05s         Setting up automation session
+    t =    17.52s         Wait for jobs.aitraining.app to idle
+    t =    21.85s Waiting 60.0s for Cell (Element at index 3) to exist
+    t =    22.87s     Checking `Expect predicate `existsNoRetry == 1` for object Cell (Element at index 3)`
+    t =    22.87s         Checking existence of `Cell (Element at index 3)`
+    t =    23.55s Tap Cell (Element at index 2)
+    t =    23.56s     Wait for jobs.aitraining.app to idle
+    t =    23.68s     Find the Cell (Element at index 2)
+    t =    24.04s     Check for interrupting elements affecting Cell
+    t =    24.27s     Synthesize event
+    t =    24.63s     Wait for jobs.aitraining.app to idle
+    t =    26.29s Tap "apply" Button
+    t =    26.29s     Wait for jobs.aitraining.app to idle
+    t =    27.04s     Find the "apply" Button
+    t =    28.20s     Check for interrupting elements affecting "apply" Button
+    t =    28.70s     Synthesize event
+    t =    29.08s     Wait for jobs.aitraining.app to idle
+    t =    29.12s Wait for com.apple.mobilesafari to become Running Foreground
+    t =    44.79s Added attachment named '10-role-page'
+    t =    44.87s Open jobs.aitraining.app
+    t =    44.87s     Activate jobs.aitraining.app
+    t =    48.28s         Wait for jobs.aitraining.app to idle
+    t =    54.38s Added attachment named '13-back-from-one'
+    t =    54.39s Tap Button (Element at index 0)
+    t =    54.39s     Wait for jobs.aitraining.app to idle
+    t =    54.40s     Find the Button (Element at index 0)
+    t =    55.61s     Check for interrupting elements affecting "BackButton" Button
+    t =    55.87s     Synthesize event
+    t =    56.41s     Wait for jobs.aitraining.app to idle
+    t =    58.62s Tap Cell (Element at index 3)
+    t =    58.63s     Wait for jobs.aitraining.app to idle
+    t =    59.30s     Find the Cell (Element at index 3)
+    t =    59.82s     Check for interrupting elements affecting Cell
+    t =    61.35s     Synthesize event
+    t =    62.07s     Wait for jobs.aitraining.app to idle
+    t =    62.61s Waiting 10.0s for "apply" Button to exist
+    t =    63.61s     Checking `Expect predicate `existsNoRetry == 1` for object "apply" Button`
+    t =    63.61s         Checking existence of `"apply" Button`
+    t =    65.16s Tap "apply" Button
+    t =    65.16s     Wait for jobs.aitraining.app to idle
+    t =    65.32s     Find the "apply" Button
+    t =    66.07s     Check for interrupting elements affecting "apply" Button
+    t =    66.84s     Synthesize event
+    t =    67.20s     Wait for jobs.aitraining.app to idle
+    t =    68.48s Wait for com.apple.mobilesafari to become Running Foreground
+    t =    71.80s Open jobs.aitraining.app
+    t =    71.80s     Activate jobs.aitraining.app
+    t =    76.70s         Wait for jobs.aitraining.app to idle
+    t =    87.90s Added attachment named '14-back-from-two'
+    t =    87.93s Tear Down
+Test Case '-[AITrainingJobsUITests.ScreensTests test3ApplyOpensTheRolePage]' passed (98.642 seconds).
+Test Suite 'ScreensTests' passed at 2026-12-29 16:11:54.859.
+	 Executed 1 test, with 0 failures (0 unexpected) in 98.642 (98.656) seconds
+Test Suite 'AITrainingJobsUITests.xctest' passed at 2026-12-29 16:11:54.861.
+	 Executed 1 test, with 0 failures (0 unexpected) in 98.642 (98.660) seconds
+Test Suite 'Selected tests' passed at 2026-12-29 16:11:54.863.
+	 Executed 1 test, with 0 failures (0 unexpected) in 98.642 (98.664) seconds
+2026-12-29 16:11:55.805 xcodebuild[28855:84679] [MT] IDETestOperationsObserverDebug: 120.835 elapsed -- Testing started completed.
+2026-12-29 16:11:55.805 xcodebuild[28855:84679] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-29 16:11:55.805 xcodebuild[28855:84679] [MT] IDETestOperationsObserverDebug: 120.835 sec, +120.835 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/test3ApplyOpensTheRolePage.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
