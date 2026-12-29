@@ -64,6 +64,7 @@ for r in sorted(d, reverse=True):
         if 'iOS' in r and x['name'].startswith('iPad Pro 13'): print(x['udid']); sys.exit()")
 xcrun simctl boot "$DEV"; xcrun simctl bootstatus "$DEV" -b > /dev/null
 xcrun simctl status_bar "$DEV" override --time 9:41 --batteryState charged --batteryLevel 100 --wifiBars 3
+xcrun simctl uninstall "$DEV" jobs.aitraining.app # a new person here too
 mkdir -p /tmp/out/ipad
 for t in test1RolesThatFitThenAlertsThenApply test4SpecialistLinksOne test5SpecialistLinksTwo test6NewRolesLinkAndOwnWordsKept test3ApplyOpensTheRolePage; do
   rm -rf "/tmp/ipad-$t.xcresult" "/tmp/ipad-att-$t"
