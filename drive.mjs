@@ -3,6 +3,7 @@
 //   node drive.mjs offer "<what the person does>" searches for it and turns alerts on where the list of roles ends
 //   node drive.mjs open for-you|role|search|jobs   opens the page a store picture shows
 //   node drive.mjs page "<path>"                   opens a page of the site; first: the first role listed on it
+//   node drive.mjs private                         hides who referred you, for a picture
 //   node drive.mjs push '<message>'                hands the app's own worker a message as our server words it (a store picture)
 //   node drive.mjs clear                           closes the app's notifications
 //   node drive.mjs change "<what the person does>" changes what the alerts are for, on /apps
@@ -58,6 +59,8 @@ if (what === "say") {
   console.log("list:", await run(`(() => { const s = document.getElementById("live-roles"); return s ? s.innerText.replace(/\\s+/g, " ").slice(0, 700) + " | top of the list on screen: " + Math.round(s.getBoundingClientRect().top) : "no list"; })()`));
 } else if (what === "forget") {
   console.log("forgotten by the site:", await run(`navigator.serviceWorker.ready.then((r) => r.pushManager.getSubscription()).then(async (s) => { if (!s) return "no address"; const r = await fetch("/api/v1/app/alerts", { method: "DELETE", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ endpoint: s.endpoint }) }); await s.unsubscribe(); return r.status; })`));
+} else if (what === "private") { // a store picture names no person: the note of who referred you leaves the screen
+  console.log("notes hidden:", await run(`(() => { const says = (e) => /^\\S.{0,40} will ask if .{0,60}referred you/.test(e.textContent.trim()); const l = [...document.querySelectorAll("main *")].filter((e) => says(e) && !says(e.parentElement)); l.forEach((e) => (e.style.display = "none")); return l.length; })()`)); await wait(500);
 } else if (what === "page") {
   await run(`location.assign(${JSON.stringify(arg)})`); await wait(11000);
   console.log("page:", await until(`(document.querySelectorAll('#live-roles a[href^="/jobs/"]').length > 3) && document.getElementById("live-roles").innerText.replace(/\\s+/g, " ").slice(0, 160)`, 40), "|", await run("Math.round(scrollY)"));
@@ -88,7 +91,9 @@ if (what === "say") {
   if (href) { await run(`location.assign(${JSON.stringify(href)})`); await wait(9000); }
   if (arg === "search") {
     const box = `[...document.querySelectorAll("input,textarea")].find((e) => /^Describe the job you want/.test(e.getAttribute("aria-label") ?? e.labels?.[0]?.textContent ?? ""))`;
-    await press(box); await wait(800); await send("Input.insertText", { text: words || "Registered nurse, 8 years in intensive care" }); await wait(1500);
+    const said = words || "Registered nurse, 8 years in intensive care";
+    for (let i = 0; i < 4 && (await run(`${box}?.value`)) !== said; i++) { await press(box); await wait(2500); await run(`${box}?.focus()`); await run(`${box}?.select()`); await send("Input.insertText", { text: said }); await wait(1500); }
+    console.log("typed:", await run(`${box}?.value`));
   }
   if (arg === "jobs") {
     console.log("list:", await run(`(() => { const e = document.getElementById("live-roles")?.querySelector("ul li, ol li"); if (!e) return "none"; window.scrollTo(0, e.getBoundingClientRect().top + scrollY - 200); return e.textContent.slice(0, 60); })()`)); await wait(1500);

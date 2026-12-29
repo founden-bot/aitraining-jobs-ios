@@ -35,7 +35,7 @@ if [ "${GITHUB_REF_NAME:-}" = android-fields ]; then # the screens of each speci
   tap '^(Not now|No thanks|Close)$'
   while IFS='|' read -r key words; do
     page=$(curl -s -X POST -H "Content-Type: application/json" -d "{\"said\":\"$words\",\"country\":\"US\",\"limit\":1}" https://aitraining.jobs/api/v1/app/roles | python3 -c "import sys,json; print(json.load(sys.stdin)['page'])")
-    node drive.mjs page "$page" < /dev/null; sleep 4; shot "$key-you"; node drive.mjs first < /dev/null; sleep 4; shot "$key-role"; node drive.mjs open search "$words" < /dev/null; sleep 3; shot "$key-say"
+    node drive.mjs page "$page" < /dev/null; sleep 4; node drive.mjs private < /dev/null; shot "$key-you"; node drive.mjs first < /dev/null; sleep 4; node drive.mjs private < /dev/null; shot "$key-role"; node drive.mjs open search "$words" < /dev/null; sleep 3; shot "$key-say"
     bash send.sh "$key" < /dev/null
   done < fields.txt
   bash send.sh done; exit 0
