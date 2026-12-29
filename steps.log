@@ -1,0 +1,98 @@
+15
+    versionName=124.0.6367.219
+Wed Dec 30 00:59:42 JST 2026
+Performing Streamed Install
+Success
+package:jobs.aitraining.twa
+/tmp/flags: 1 file pushed, 0 skipped. 1.1 MB/s (63 bytes in 0.000s)
+    ID: 13f99c9c-d778-4dbd-bbc9-c948a7b4ce49
+    Signatures: [06:41:A5:D2:AB:F8:A2:C2:9D:D1:EB:37:BB:B3:09:5F:29:88:FD:95:6B:B4:AB:B6:CD:51:73:5E:37:32:BC:D5]
+    Domain verification state:
+      aitraining.jobs: verified
+picture 0-opened
+9222
+page: Registered Nurse (opens the job details) micro1 · Remote Nursing · Details Apply for Registered Nurse at micro1 (opens in new tab) $60–$70/hr Above-typical pay  | 1026
+notes hidden: 3
+picture medicine-you
+first role: /jobs/registered-nurse-f55d0a9959a3
+notes hidden: 1
+picture medicine-role
+search opens /?src=installed-app 
+typed: Physician or nurse
+picture medicine-say
+on screen: AI Training Jobs &amp; Remote AI Trainer Roles ($20-$200/hr) https://aitraining.jobs/?src=android-app
+field medicine ok
+Warning: Detected unsettled top-level await at file:///home/runner/work/aitraining-jobs-ios/aitraining-jobs-ios/drive.mjs:66
+  const list = await until(`(document.querySelectorAll('#live-roles a[href^="/jobs/"]').length > 3) && document.getElementById("live-roles").innerText.replace(/\\s+/g, " ").slice(0, 160)`, 40);
+               ^
+
+
+
+field law stopped, try 1
+12-30 01:02:21.598  6427  6550 E AndroidRuntime: 	at btvn.a(:com.google.android.gms@264934038@26.49.34 (260800-1044288524):415)
+12-30 01:02:21.598  6427  6550 E AndroidRuntime: 	at com.google.android.gms.common.analytics.CoreAnalyticsInitHandler.b(:com.google.android.gms@264934038@26.49.34 (260800-1044288524):91)
+12-30 01:02:21.598  6427  6550 E AndroidRuntime: 	at bnii.l(:com.google.android.gms@264934038@26.49.34 (260800-1044288524):43)
+12-30 01:02:21.598  6427  6550 E AndroidRuntime: 	at bnii.onHandleIntent(:com.google.android.gms@264934038@26.49.34 (260800-1044288524):1)
+12-30 01:02:21.598  6427  6550 E AndroidRuntime: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@264934038@26.49.34 (260800-1044288524):1)
+12-30 01:02:21.598  6427  6550 E AndroidRuntime: 	at bnpa.onHandleIntent(:com.google.android.gms@264934038@26.49.34 (260800-1044288524):88)
+12-30 01:02:21.598  6427  6550 E AndroidRuntime: 	at agjw.run(:com.google.android.gms@264934038@26.49.34 (260800-1044288524):58)
+12-30 01:02:21.598  6427  6550 E AndroidRuntime: 	at agjv.run(:com.google.android.gms@264934038@26.49.34 (260800-1044288524):138)
+12-30 01:02:21.598  6427  6550 E AndroidRuntime: 	at imjf.run(:com.google.android.gms@264934038@26.49.34 (260800-1044288524):23)
+12-30 01:02:21.598  6427  6550 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-30 01:02:21.598  6427  6550 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-30 01:02:21.598  6427  6550 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+page: Paralegal Expert (opens the job details) AfterQuery · Remote · 9mo ago · Details AfterQuery will ask if Yuma Heymans referred you: that’s this site. Apply for P | 976
+notes hidden: 3
+picture law-you
+first role: /jobs/paralegal-expert-f19a6d3d0e07
+notes hidden: 0
+picture law-role
+search opens /?src=installed-app 
+typed: Attorney or paralegal
+picture law-say
+on screen: AI Training Jobs &amp; Remote AI Trainer Roles ($20-$200/hr) https://aitraining.jobs/?src=android-app
+field law ok
+page: Fund Accountant Expert (Private Equity, Hedge Funds, Fund Administration) (opens the job details) AfterQuery · Remote Accounting · 2w ago · Details AfterQuery w | 1026
+notes hidden: 3
+picture finance-you
+first role: /jobs/fund-accountant-expert-private-equity-hedge-funds-fund-administration-6c8d48463b3e
+notes hidden: 0
+picture finance-role
+search opens /?src=installed-app 
+typed: Accountant or financial analyst
+picture finance-say
+on screen: AI Training Jobs &amp; Remote AI Trainer Roles ($20-$200/hr) https://aitraining.jobs/?src=android-app
+field finance ok
+page: Biology Expert (opens the job details) AfterQuery · Remote · 4mo ago · Details AfterQuery will ask if Yuma Heymans referred you: that’s this site. Apply for Bio | 1014
+notes hidden: 3
+picture science-you
+first role: /jobs/biology-expert-725dd0be9e2f
+notes hidden: 0
+picture science-role
+search opens /?src=installed-app 
+typed: Biologist, chemist, physicist or mathematician
+picture science-say
+on screen: AI Training Jobs &amp; Remote AI Trainer Roles ($20-$200/hr) https://aitraining.jobs/?src=android-app
+field science ok
+page: Linguistics Expert (opens the job details) AfterQuery · Remote · 4mo ago · Details AfterQuery will ask if Yuma Heymans referred you: that’s this site. Apply for | 976
+notes hidden: 3
+picture languages-you
+first role: /jobs/linguistics-expert-3869fee6b263
+notes hidden: 0
+picture languages-role
+search opens /?src=installed-app 
+typed: Translator or linguist
+picture languages-say
+on screen: AI Training Jobs &amp; Remote AI Trainer Roles ($20-$200/hr) https://aitraining.jobs/?src=android-app
+field languages ok
+page: Software/ML Engineer (opens the job details) AfterQuery · Remote · 5mo ago · Details AfterQuery will ask if Yuma Heymans referred you: that’s this site. Apply f | 976
+notes hidden: 3
+picture coding-you
+first role: /jobs/software-ml-engineer-6e5c84f13aca
+notes hidden: 0
+picture coding-role
+search opens /?src=installed-app 
+typed: Software engineer
+picture coding-say
+on screen: AI Training Jobs &amp; Remote AI Trainer Roles ($20-$200/hr) https://aitraining.jobs/?src=android-app
+field coding ok
